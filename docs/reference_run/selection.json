@@ -1,0 +1,8 @@
+{
+  "selected_epoch": 17,
+  "validation_accuracy": 0.8532,
+  "validation_loss": 0.46435625,
+  "train_samples": 45000,
+  "validation_samples": 5000,
+  "rule": "highest validation accuracy, then lowest validation loss, then earliest epoch"
+}

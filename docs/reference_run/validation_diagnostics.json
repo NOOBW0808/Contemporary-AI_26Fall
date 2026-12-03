@@ -1,0 +1,19 @@
+{
+  "selected_epoch": 17,
+  "clean_train_loss": 0.31461260850694445,
+  "clean_train_accuracy": 0.89,
+  "clean_validation_loss": 0.46435625,
+  "clean_validation_accuracy": 0.8532,
+  "accuracy_gap": 0.036800000000000055,
+  "brightness_validation": {
+    "0.7": {
+      "loss": 0.46801171875,
+      "accuracy": 0.848
+    },
+    "1.3": {
+      "loss": 0.498827587890625,
+      "accuracy": 0.8374
+    }
+  },
+  "note": "validation diagnostics only; never used to select settings automatically"
+}

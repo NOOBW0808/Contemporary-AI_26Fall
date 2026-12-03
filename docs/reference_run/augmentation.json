@@ -1,0 +1,23 @@
+{
+  "strategy": "both",
+  "crop_flip": {
+    "padding": 4,
+    "crop_size": 32,
+    "horizontal_flip_probability": 0.5
+  },
+  "color_jitter": {
+    "brightness": [
+      0.8,
+      1.2
+    ],
+    "contrast": [
+      0.8,
+      1.2
+    ],
+    "saturation": [
+      0.8,
+      1.2
+    ]
+  },
+  "applied_to": "training only, before normalization"
+}

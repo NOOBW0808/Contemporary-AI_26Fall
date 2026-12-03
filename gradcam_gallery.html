@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>model_1.2 · 全部 10,000 张模型关注区域图集</title>
+<style>
+:root{color-scheme:light;--bg:#f2f5f5;--paper:#fff;--ink:#18323e;--muted:#526b76;--line:#d7e2e5;--teal:#087d81;--warm:#a64f35}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Microsoft YaHei','PingFang SC',sans-serif;font-size:15px;line-height:1.65}button,input,select{font:inherit;color:inherit}button,a.button{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:8px 14px;cursor:pointer;text-decoration:none}button:hover,a.button:hover{border-color:var(--teal);color:var(--teal)}button:disabled{opacity:.45;cursor:default}.primary,button.active{background:var(--teal);color:white;border-color:var(--teal)}button.active:hover{color:white}header{padding:36px max(24px,calc((100vw - 1480px)/2));background:#17323f;color:#fff}header h1{font-size:32px;line-height:1.25;margin:6px 0 16px}header p{margin:6px 0;color:#cee1e4;max-width:1150px}.eyebrow{font-size:13px;letter-spacing:2px;color:#83cbcd}main{max-width:1528px;padding:24px;margin:auto}.toolbar{position:sticky;top:0;z-index:2;background:rgba(242,245,245,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 0;display:flex;gap:12px;align-items:end;flex-wrap:wrap}.field{display:grid;gap:4px}.field span{font-size:12px;color:var(--muted)}select,input[type=search]{border:1px solid var(--line);background:#fff;border-radius:7px;padding:8px 10px;max-width:210px}input[type=search]{width:190px}.modes{display:flex;gap:6px}.status{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0;flex-wrap:wrap}.status p{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.sample{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.sample .imagebtn{display:block;border:0;border-radius:0;padding:0;width:100%;line-height:0}.sample img{width:100%;display:block;image-rendering:pixelated;aspect-ratio:3/1;object-fit:contain}.sample .labels{display:flex;justify-content:space-around;color:var(--muted);font-size:11px;padding:5px 0;border-bottom:1px solid #edf1f2}.sample .info{padding:12px 14px}.sample .row{display:flex;justify-content:space-between;align-items:center;gap:8px}.sample strong{font-size:17px}.small{font-size:12px;color:var(--muted)}.sample .row button{padding:4px 9px;font-size:13px}.correct{color:var(--teal)}.wrong{color:var(--warm)}.sample p{margin:5px 0}.empty{padding:70px 0;text-align:center;color:var(--muted)}.pagination{display:flex;justify-content:center;align-items:center;gap:16px;margin:26px 0}.pagination input{width:76px;padding:6px;border:1px solid var(--line);border-radius:5px}details{background:#fff;border-radius:9px;padding:16px 20px;margin-top:25px}summary{cursor:pointer;font-weight:600}details p{color:var(--muted);max-width:1100px}code{font-size:13px;word-break:break-all}dialog{border:none;border-radius:14px;width:min(1460px,96vw);max-height:94vh;padding:20px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#122a36bd}.dialogtools{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.dialogtools p{margin:0}.dialogimage{width:100%;height:auto;display:block}.dialogbottom{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}.dialogbottom a{color:var(--teal)}.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.contact{display:block;text-decoration:none;color:var(--ink);background:#fff;border-radius:10px;overflow:hidden}.contact img{width:100%;display:block;aspect-ratio:7/6;object-fit:cover}.contact p{padding:0 14px}.notices{margin-bottom:8px;color:var(--muted)}.notices strong{color:var(--ink)}a{color:var(--teal)}footer{margin:26px 0 10px;color:var(--muted);font-size:13px}#favCount{font-variant-numeric:tabular-nums}.largebutton{white-space:nowrap}@media(max-width:1050px){.grid,.contacts{grid-template-columns:repeat(2,1fr)}header h1{font-size:27px}}@media(max-width:650px){.grid,.contacts{grid-template-columns:1fr}main{padding:12px}.toolbar{gap:7px}.field select{max-width:160px}.dialogtools{gap:6px}header{padding:25px 16px}header h1{font-size:24px}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<div id="methodHeading" class="eyebrow">MODEL 1.2 / CIFAR-10 / LAYERCAM + GRAD-CAM</div>
+<h1>模型判断这张图时，哪些区域响应更强？</h1>
+<p id="atlasSize">全部 10,000 张测试图 · 6,000 张动物 · 两种方法 × 两个卷积层 · 1,496 张误分类的真实类别对照 · 共 240 张报告候选高清图</p>
+<p>解释固定最终模型的预测，不更新权重。热图按每张、每层独立归一化，适合查看响应分布；不能用颜色亮度比较两张图的绝对证据强度。</p>
+</header>
+<main>
+<div class="toolbar">
+<div class="field"><span>解释方法</span><select id="method"><option value="layercam">LayerCAM · 保留空间梯度</option><option value="gradcam">Grad-CAM · 梯度空间平均</option></select></div>
+<div class="field"><span>范围</span><select id="scope"><option value="animals">动物 · 6,000 张</option><option value="all">全部 · 10,000 张</option><option value="candidates">报告候选 · 120 张</option><option value="favorites">我的收藏</option></select></div>
+<div class="field"><span>真实类别</span><select id="class"><option value="all">全部类别</option></select></div>
+<div class="field"><span>预测结果</span><select id="correctness"><option value="all">全部</option><option value="correct">预测正确</option><option value="wrong">误分类</option></select></div>
+<div class="field"><span>正向响应</span><select id="positive"><option value="all">全部（包含空热图）</option><option value="both">两个层都有响应</option><option value="empty">存在空热图</option></select></div>
+<div class="field"><span>排序</span><select id="sort"><option value="id">原始索引</option><option value="high">预测分数从高到低</option><option value="low">预测分数从低到高</option></select></div>
+<div class="field"><span>查找图像编号</span><input id="search" type="search" placeholder="例如 43 或 00217" inputmode="numeric"></div>
+<div class="field"><span>查看方式</span><div class="modes"><button id="gridMode" class="active">单张筛选</button><button id="contactMode">缩略总览</button></div></div>
+</div>
+<div class="status"><p id="status" aria-live="polite"></p><div><button id="export">导出收藏编号 <span id="favCount">0</span></button></div></div>
+<p class="notices"><strong>点击缩略图</strong>查看原图、4×4 热图及叠加、8×8 热图及叠加。收藏可导出给后续排版使用。</p>
+<section id="grid" class="grid" aria-label="模型关注区域样本图集"></section>
+<section id="contacts" class="contacts" aria-label="按类别排列的缩略总览" hidden></section>
+<div id="pagination" class="pagination"><button id="prev">上一页</button><label>第 <input id="page" type="number" value="1" min="1"> 页 / <span id="pages">1</span></label><button id="next">下一页</button></div>
+<details>
+<summary>怎样解读这些图？</summary>
+<p>LayerCAM 对各位置的正梯度与激活相乘后跨通道求和，再取 ReLU，保留空间梯度。Grad-CAM 先把梯度按空间位置平均为每个通道一个权重。当前分类器使用 Flatten 和全连接，两个方法可能给出很不一样的响应；本图集提供切换，方便观察这些差异，不以“热区看起来像物体”代替定位验证。</p>
+<p>主方法是 Grad-CAM：对目标类别的原始 logit 求导，对每个通道的空间梯度求平均作为权重，加权求和后取 ReLU。最后卷积层 <code>features.17</code> 的响应是 4×4；辅助层 <code>features.12</code> 是 8×8。两者均双线性上采样到 32×32，然后放大展示。8×8 的图通常更细，但与最后卷积层解释的层次不同。</p>
+<p>主图解释“预测类别”。误分类样本另外提供“真实类别”目标，点击图片后可切换。没有正向响应的 CAM 保留为零图并标注，不能据此宣称模型没有使用任何信息。Grad-CAM 的 4×4 层有 2,708 张空响应、8×8 层有 78 张；LayerCAM 的计数见其单独记录。颜色只是本张图的相对正响应，不是物体分割，也不直接证明因果关系。</p>
+<p>最终模型来自 <code>results_20261202_185005_381588/final_model.pt</code>，全量重训 17 轮。模型的原有测试准确率为 85.04%（8,504/10,000），本图集全部预测与保存的总体、每类正确数一致。热图不用于重新挑选模型或超参数。</p>
+<p>“报告候选”每类选 12 张正确且双层均有正响应的图片，覆盖一段预测分数区间。这只是减少初筛量的规则，未把热区是否落在动物上当作已验证结论；全部测试图均在图集中保留。</p>
+<p>收藏默认保存在本浏览器本地。若本地存储受限，当前页面仍可收藏并导出。最稳妥的留存方式是点击“导出收藏编号”。原始响应见 <a href="raw_gradcam.npz">raw_gradcam.npz</a> / <a href="raw_layercam.npz">raw_layercam.npz</a>；索引见 <a href="samples.csv">samples.csv</a>；算法与来源见 <a href="manifest.json">Grad-CAM 记录</a> / <a href="layercam_manifest.json">LayerCAM 记录</a>。</p>
+</details>
+<footer>可直接双击此文件离线浏览，无需启动服务。所有图片位于同级目录中，请保留完整目录。<a href="README.md">使用说明</a></footer>
+</main>
+<dialog id="viewer">
+<div class="dialogtools"><p id="viewTitle"></p><button id="close">关闭（Esc）</button></div>
+<img id="viewImage" class="dialogimage" alt="模型关注区域五联图">
+<div class="dialogbottom"><button id="previousImage">上一张</button><button id="nextImage">下一张</button><button id="toggleTarget">切换解释目标</button><button id="toggleFav">收藏</button><a id="openImage" target="_blank" rel="noopener">打开原尺寸 PNG</a><a id="openHigh" target="_blank" rel="noopener" hidden>报告候选高清 PNG</a></div>
+</dialog>
+<script src="atlas_data.js"></script>
+<script>
+(()=>{
+'use strict';
+const data=window.ATLAS_DATA, $=id=>document.getElementById(id), pageSize=60;
+let favorites=new Set(), filtered=[],page=1,mode='grid',activeIndex=0,trueTarget=false;
+const storageKey='cifar-gradcam-model12-favorites-v1';
+try{favorites=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch(e){}
+const classes=data.classes, zh=data.zh;
+if(!data.layercam_manifest){$('method').value='gradcam';$('method').querySelector('option[value=layercam]').disabled=true;$('methodHeading').textContent='MODEL 1.2 / CIFAR-10 / GRAD-CAM';$('atlasSize').textContent='全部 10,000 张测试图 · 6,000 张动物 · 两个卷积层 · 1,496 张误分类的真实类别对照 · 120 张报告候选高清图'}
+const isLayer=()=>$('method').value==='layercam';
+const selectedList=()=>new Set(isLayer()?data.layercam_shortlist:data.shortlist);
+const displayItem=item=>isLayer()?{image:item.layercam_image,thumbnail:item.layercam_thumbnail,alternative:item.layercam_alternative,positive4:item.layercam_positive4,positive8:item.layercam_positive8}:item;
+for(let i=0;i<classes.length;i++){const option=document.createElement('option');option.value=String(i);option.textContent=zh[i]+' / '+classes[i];$('class').append(option)}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify([...favorites]))}catch(e){}$('favCount').textContent=favorites.size}
+function probability(x){return x>.9999?'>99.99%':(x*100).toFixed(2)+'%'}
+function favorite(id){const viewing=$('viewer').open,viewed=viewing?filtered[activeIndex].id:null;favorites.has(id)?favorites.delete(id):favorites.add(id);persist();render();if(viewing){activeIndex=filtered.findIndex(item=>item.id===viewed);if(activeIndex<0)$('viewer').close();else updateViewer()}}
+function getFiltered(){
+ const scope=$('scope').value,cls=$('class').value,correctness=$('correctness').value,positive=$('positive').value,search=$('search').value.trim();
+ const shortlist=selectedList();
+ let result=data.items.filter(item=>{
+  const display=displayItem(item);
+  if(scope==='animals'&&![2,3,4,5,6,7].includes(item.label))return false;
+  if(scope==='candidates'&&!shortlist.has(item.id))return false;
+  if(scope==='favorites'&&!favorites.has(item.id))return false;
+  if(cls!=='all'&&item.label!==Number(cls))return false;
+  if(correctness==='correct'&&!item.correct||correctness==='wrong'&&item.correct)return false;
+  if(positive==='both'&&!(display.positive4&&display.positive8)||positive==='empty'&&display.positive4&&display.positive8)return false;
+  if(search&&(!/^#?\d+$/.test(search)||item.id!==Number(search.replace('#',''))))return false;
+  return true;
+ });
+ if($('sort').value==='high')result.sort((a,b)=>b.confidence-a.confidence||a.id-b.id);
+ if($('sort').value==='low')result.sort((a,b)=>a.confidence-b.confidence||a.id-b.id);
+ return result;
+}
+function render(){
+ filtered=getFiltered();const totalPages=Math.max(1,Math.ceil(filtered.length/pageSize));page=Math.min(Math.max(1,page),totalPages);
+ $('pages').textContent=totalPages;$('page').value=page;$('page').max=totalPages;$('prev').disabled=page===1;$('next').disabled=page===totalPages;
+ $('grid').hidden=mode!=='grid';$('contacts').hidden=mode!=='contacts';$('pagination').hidden=mode!=='grid';
+ if(mode==='contacts'){renderContacts();return}
+ $('status').textContent=`符合条件 ${filtered.length.toLocaleString()} 张 · 当前 ${(page-1)*pageSize+Number(filtered.length>0)}–${Math.min(page*pageSize,filtered.length)} 张`;
+ const fragment=document.createDocumentFragment(),shortlist=selectedList();
+ for(const item of filtered.slice((page-1)*pageSize,page*pageSize)){
+  const display=displayItem(item);
+  const card=document.createElement('article');card.className='sample';
+  const button=document.createElement('button');button.className='imagebtn';button.setAttribute('aria-label',`查看测试集 ${item.id}，真实${zh[item.label]}，预测${zh[item.prediction]}`);
+  const image=document.createElement('img');image.src=display.thumbnail;image.loading='lazy';image.alt=`原图、4×4叠加、8×8叠加，编号${item.id}`;button.append(image);button.onclick=()=>openViewer(item.id);card.append(button);
+  const labels=document.createElement('div');labels.className='labels';labels.innerHTML='<span>原图</span><span>最后卷积 · 4×4</span><span>前一卷积块 · 8×8</span>';card.append(labels);
+  const info=document.createElement('div');info.className='info';
+  const row=document.createElement('div');row.className='row';
+  const title=document.createElement('strong');title.textContent='#'+String(item.id).padStart(5,'0')+' · '+zh[item.label];row.append(title);
+  const fav=document.createElement('button');fav.textContent=favorites.has(item.id)?'已收藏':'收藏';fav.setAttribute('aria-pressed',favorites.has(item.id));fav.onclick=()=>favorite(item.id);row.append(fav);info.append(row);
+  const result=document.createElement('p');result.className=item.correct?'correct':'wrong';result.textContent=`预测 ${zh[item.prediction]} · ${probability(item.confidence)} · ${item.correct?'正确':'误分类'}`;info.append(result);
+  const note=document.createElement('div');note.className='small';note.textContent=(!display.positive4||!display.positive8)?`正向响应：4×4 ${display.positive4?'有':'无'} / 8×8 ${display.positive8?'有':'无'}`:shortlist.has(item.id)?'含报告候选高清图':'点击查看五联图';info.append(note);
+  card.append(info);fragment.append(card);
+ }
+ $('grid').replaceChildren(fragment);if(!filtered.length)$('grid').innerHTML='<p class="empty">没有符合当前条件的图片。</p>';
+}
+function renderContacts(){
+ let list=isLayer()?data.layercam_contacts:data.contacts;const cls=$('class').value,scope=$('scope').value;
+ if(cls!=='all')list=list.filter(item=>item.class_id===Number(cls));
+ else if(scope==='animals')list=list.filter(item=>[2,3,4,5,6,7].includes(item.class_id));
+ $('status').textContent=`${list.length} 张缩略总览，每页 100 个原始测试样本。总览按真实类别与原索引排列，不应用“预测结果/正向响应/排序/编号”筛选。`;
+ const fragment=document.createDocumentFragment();for(const sheet of list){const a=document.createElement('a');a.className='contact';a.href=sheet.path;a.target='_blank';a.rel='noopener';const img=document.createElement('img');img.loading='lazy';img.src=sheet.path;img.alt=`${zh[sheet.class_id]}第${sheet.page}页`;const p=document.createElement('p');p.textContent=`${zh[sheet.class_id]} / ${classes[sheet.class_id]} · 第 ${sheet.page}/10 页`;a.append(img,p);fragment.append(a)}$('contacts').replaceChildren(fragment);
+}
+function openViewer(id){activeIndex=filtered.findIndex(item=>item.id===id);trueTarget=false;updateViewer();$('viewer').showModal()}
+function updateViewer(){
+ const item=filtered[activeIndex];if(!item)return;
+ const display=displayItem(item),shortlist=selectedList();
+ const path=trueTarget&&display.alternative?display.alternative:display.image;
+ $('viewTitle').textContent=`${isLayer()?'LayerCAM':'Grad-CAM'} · 测试集 #${String(item.id).padStart(5,'0')} · 真实 ${zh[item.label]} · 预测 ${zh[item.prediction]} · 解释目标 ${zh[trueTarget?item.label:item.prediction]}`;
+ $('viewImage').src=path;$('openImage').href=path;$('toggleTarget').hidden=item.correct;
+ $('toggleTarget').textContent=trueTarget?'改为解释预测类别':'改为解释真实类别';
+ $('toggleFav').textContent=favorites.has(item.id)?'已收藏 · 点击取消':'收藏此图';
+ $('openHigh').hidden=!shortlist.has(item.id)||trueTarget;$('openHigh').href=`${isLayer()?'layercam/':''}report_candidates/${classes[item.label]}/test_${String(item.id).padStart(5,'0')}.png`;
+ $('previousImage').disabled=activeIndex===0;$('nextImage').disabled=activeIndex===filtered.length-1;
+}
+for(const id of ['method','scope','class','correctness','positive','sort'])$(id).addEventListener('change',()=>{page=1;render()});
+$('search').addEventListener('input',()=>{page=1;render()});$('page').onchange=()=>{page=Number($('page').value)||1;render();window.scrollTo({top:100,behavior:'smooth'})};
+$('prev').onclick=()=>{page--;render();window.scrollTo({top:100,behavior:'smooth'})};$('next').onclick=()=>{page++;render();window.scrollTo({top:100,behavior:'smooth'})};
+$('gridMode').onclick=()=>{mode='grid';$('gridMode').classList.add('active');$('contactMode').classList.remove('active');render()};
+$('contactMode').onclick=()=>{mode='contacts';$('contactMode').classList.add('active');$('gridMode').classList.remove('active');render()};
+$('close').onclick=()=>$('viewer').close();$('viewer').addEventListener('click',event=>{if(event.target===$('viewer'))$('viewer').close()});
+$('previousImage').onclick=()=>{if(activeIndex>0){activeIndex--;trueTarget=false;updateViewer()}};$('nextImage').onclick=()=>{if(activeIndex<filtered.length-1){activeIndex++;trueTarget=false;updateViewer()}};
+$('toggleTarget').onclick=()=>{trueTarget=!trueTarget;updateViewer()};$('toggleFav').onclick=()=>favorite(filtered[activeIndex].id);
+document.addEventListener('keydown',event=>{if(!$('viewer').open)return;if(event.key==='ArrowRight')$('nextImage').click();if(event.key==='ArrowLeft')$('previousImage').click()});
+$('export').onclick=()=>{const selected=[...favorites].sort((a,b)=>a-b).map(id=>{const item=data.items[id];return {test_index:id,true_class:classes[item.label],predicted_class:classes[item.prediction],image:displayItem(item).image}});const blob=new Blob([JSON.stringify({source_run:'results_20261202_185005_381588',method:isLayer()?'LayerCAM':'Grad-CAM',selected},null,2)],{type:'application/json'});const a=document.createElement('a');const url=URL.createObjectURL(blob);a.href=url;a.download='model12_attention_favorites.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+persist();render();
+})();
+</script>
+</body>
+</html>
