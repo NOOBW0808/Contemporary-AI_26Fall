@@ -1,0 +1,409 @@
+{
+  "heldout": {
+    "4": {
+      "Minimax": {
+        "speedup": 0.13974744487022195,
+        "faster_maps": 0,
+        "ms": 3.68475,
+        "calls": 2081.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "Alpha-Beta": {
+        "speedup": 0.719785500399029,
+        "faster_maps": 2,
+        "ms": 0.6512,
+        "calls": 288.5,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "收益排序 Alpha-Beta": {
+        "speedup": 1.0,
+        "faster_maps": 0,
+        "ms": 0.49424999999999997,
+        "calls": 169.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "未来增量缓存 Minimax": {
+        "speedup": 0.12591502653047323,
+        "faster_maps": 0,
+        "ms": 4.00545,
+        "calls": 2081.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "置换表 Alpha-Beta": {
+        "speedup": 0.6134445274968839,
+        "faster_maps": 2,
+        "ms": 0.75325,
+        "calls": 288.5,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "收益排序+置换表": {
+        "speedup": 0.8863129889308639,
+        "faster_maps": 0,
+        "ms": 0.5405,
+        "calls": 169.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0,
+        "median_wins": 0,
+        "map_interval": [
+          0.8667993439626952,
+          0.9066974319875521
+        ]
+      },
+      "排序+置换表+PVS": {
+        "speedup": 0.8343791529838513,
+        "faster_maps": 0,
+        "ms": 0.5908500000000001,
+        "calls": 172.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      }
+    },
+    "6": {
+      "Minimax": {
+        "speedup": 0.04559681363651053,
+        "faster_maps": 0,
+        "ms": 50.46795,
+        "calls": 28961.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "Alpha-Beta": {
+        "speedup": 0.5759103288253293,
+        "faster_maps": 3,
+        "ms": 4.0319,
+        "calls": 1855.5,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "收益排序 Alpha-Beta": {
+        "speedup": 1.0,
+        "faster_maps": 0,
+        "ms": 2.32625,
+        "calls": 888.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "未来增量缓存 Minimax": {
+        "speedup": 0.11778907401321628,
+        "faster_maps": 0,
+        "ms": 19.27705,
+        "calls": 8801.0,
+        "tt_hits": 3080.0,
+        "exact_hits": 3080.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "置换表 Alpha-Beta": {
+        "speedup": 0.6145200669563474,
+        "faster_maps": 2,
+        "ms": 3.60055,
+        "calls": 1302.0,
+        "tt_hits": 262.0,
+        "exact_hits": 35.5,
+        "lower_hits": 89.0,
+        "upper_hits": 144.0,
+        "bound_cutoffs": 152.0
+      },
+      "收益排序+置换表": {
+        "speedup": 0.981824874738131,
+        "faster_maps": 4,
+        "ms": 2.2359999999999998,
+        "calls": 721.0,
+        "tt_hits": 115.0,
+        "exact_hits": 4.0,
+        "lower_hits": 14.0,
+        "upper_hits": 91.5,
+        "bound_cutoffs": 96.0,
+        "median_wins": 8,
+        "map_interval": [
+          0.9605039975087227,
+          1.0056544840467365
+        ]
+      },
+      "排序+置换表+PVS": {
+        "speedup": 0.9418446307645394,
+        "faster_maps": 3,
+        "ms": 2.3595,
+        "calls": 715.0,
+        "tt_hits": 118.0,
+        "exact_hits": 2.0,
+        "lower_hits": 15.5,
+        "upper_hits": 96.0,
+        "bound_cutoffs": 97.0
+      }
+    },
+    "8": {
+      "Minimax": {
+        "speedup": 0.029030688228504586,
+        "faster_maps": 0,
+        "ms": 201.1866,
+        "calls": 109601.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "Alpha-Beta": {
+        "speedup": 0.4798648419903903,
+        "faster_maps": 2,
+        "ms": 11.874099999999999,
+        "calls": 5819.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "收益排序 Alpha-Beta": {
+        "speedup": 1.0,
+        "faster_maps": 0,
+        "ms": 5.5508500000000005,
+        "calls": 2322.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "未来增量缓存 Minimax": {
+        "speedup": 0.2193774668761811,
+        "faster_maps": 0,
+        "ms": 26.227449999999997,
+        "calls": 10817.0,
+        "tt_hits": 6944.0,
+        "exact_hits": 6944.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "置换表 Alpha-Beta": {
+        "speedup": 0.8594548553028208,
+        "faster_maps": 4,
+        "ms": 7.4331499999999995,
+        "calls": 2525.0,
+        "tt_hits": 1174.0,
+        "exact_hits": 282.5,
+        "lower_hits": 453.5,
+        "upper_hits": 438.0,
+        "bound_cutoffs": 548.5
+      },
+      "收益排序+置换表": {
+        "speedup": 1.302182997971376,
+        "faster_maps": 12,
+        "ms": 4.0912500000000005,
+        "calls": 1256.0,
+        "tt_hits": 445.5,
+        "exact_hits": 43.5,
+        "lower_hits": 145.0,
+        "upper_hits": 253.5,
+        "bound_cutoffs": 318.0,
+        "median_wins": 12,
+        "map_interval": [
+          1.2458773079285375,
+          1.3656252947770553
+        ]
+      },
+      "排序+置换表+PVS": {
+        "speedup": 1.321402074272754,
+        "faster_maps": 12,
+        "ms": 4.1568000000000005,
+        "calls": 1262.0,
+        "tt_hits": 448.5,
+        "exact_hits": 17.5,
+        "lower_hits": 166.5,
+        "upper_hits": 287.5,
+        "bound_cutoffs": 338.0
+      }
+    }
+  },
+  "ablation": {
+    "6": {
+      "off": {
+        "speedup": 1.0,
+        "faster_maps": 0,
+        "ms": 0.6312,
+        "calls": 268.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "write_only": {
+        "speedup": 0.787836841791598,
+        "faster_maps": 0,
+        "ms": 0.7397,
+        "calls": 268.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "exact": {
+        "speedup": 0.859364414184283,
+        "faster_maps": 0,
+        "ms": 0.7152000000000001,
+        "calls": 256.0,
+        "tt_hits": 7.5,
+        "exact_hits": 7.5,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "bounds": {
+        "speedup": 0.896122399438418,
+        "faster_maps": 1,
+        "ms": 0.6589499999999999,
+        "calls": 232.0,
+        "tt_hits": 34.5,
+        "exact_hits": 0.0,
+        "lower_hits": 9.0,
+        "upper_hits": 25.0,
+        "bound_cutoffs": 27.0
+      },
+      "all": {
+        "speedup": 0.9161029698885648,
+        "faster_maps": 0,
+        "ms": 0.6395,
+        "calls": 224.5,
+        "tt_hits": 37.0,
+        "exact_hits": 6.5,
+        "lower_hits": 9.0,
+        "upper_hits": 22.5,
+        "bound_cutoffs": 24.0
+      }
+    },
+    "8": {
+      "off": {
+        "speedup": 1.0,
+        "faster_maps": 0,
+        "ms": 5.6247,
+        "calls": 2322.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "write_only": {
+        "speedup": 0.8006885152761937,
+        "faster_maps": 0,
+        "ms": 6.8106,
+        "calls": 2322.0,
+        "tt_hits": 0.0,
+        "exact_hits": 0.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "exact": {
+        "speedup": 0.8680386363766551,
+        "faster_maps": 0,
+        "ms": 6.513,
+        "calls": 2158.0,
+        "tt_hits": 93.0,
+        "exact_hits": 93.0,
+        "lower_hits": 0.0,
+        "upper_hits": 0.0,
+        "bound_cutoffs": 0.0
+      },
+      "bounds": {
+        "speedup": 1.304829979333248,
+        "faster_maps": 12,
+        "ms": 4.303599999999999,
+        "calls": 1357.0,
+        "tt_hits": 453.0,
+        "exact_hits": 0.0,
+        "lower_hits": 194.0,
+        "upper_hits": 280.5,
+        "bound_cutoffs": 352.0
+      },
+      "all": {
+        "speedup": 1.4294714763797316,
+        "faster_maps": 12,
+        "ms": 3.9960500000000003,
+        "calls": 1260.5,
+        "tt_hits": 446.5,
+        "exact_hits": 43.5,
+        "lower_hits": 145.5,
+        "upper_hits": 256.5,
+        "bound_cutoffs": 316.0
+      }
+    }
+  },
+  "paths": {
+    "1": {
+      "astar_ms": 0.0819,
+      "reverse_ms": 0.1585,
+      "reverse_wins": 1
+    },
+    "4": {
+      "astar_ms": 0.25155,
+      "reverse_ms": 0.2459,
+      "reverse_wins": 6
+    },
+    "16": {
+      "astar_ms": 0.79935,
+      "reverse_ms": 0.2818,
+      "reverse_wins": 12
+    },
+    "32": {
+      "astar_ms": 1.5735000000000001,
+      "reverse_ms": 0.32445,
+      "reverse_wins": 12
+    }
+  },
+  "heldout_speedup": {
+    "Minimax": 0.056978616618690234,
+    "Alpha-Beta": 0.5837483030569453,
+    "收益排序 Alpha-Beta": 1.0,
+    "未来增量缓存 Minimax": 0.14818066136071667,
+    "置换表 Alpha-Beta": 0.6868229707664931,
+    "收益排序+置换表": 1.0425519905391296,
+    "排序+置换表+PVS": 1.0126496844902035
+  },
+  "ordering": {
+    "fewer": 20257,
+    "equal": 253,
+    "more": 226,
+    "max_delta": 9
+  }
+}

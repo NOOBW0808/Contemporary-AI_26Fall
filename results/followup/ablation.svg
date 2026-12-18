@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="315" viewBox="0 0 1000 315">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="30" y="30" text-anchor="start" font-size="21" fill="#1a3549">八宝藏完整搜索</text>
+<text x="355" y="30" text-anchor="middle" font-size="19" fill="#186393">调用次数</text>
+<text x="790" y="30" text-anchor="middle" font-size="19" fill="#bf541f">搜索中位耗时 / ms</text>
+<text x="153" y="82" text-anchor="end" font-size="18" fill="#1a3549">无表</text>
+<path d="M185,76 L450.0,76" stroke="#186393" stroke-width="15"/>
+<text x="462.0" y="82" text-anchor="start" font-size="18" fill="#186393">2,322.0</text>
+<path d="M604,76 L822.8567086600299,76" stroke="#bf541f" stroke-width="15"/>
+<text x="834.8567086600299" y="82" text-anchor="start" font-size="18" fill="#bf541f">5.625</text>
+<text x="153" y="131" text-anchor="end" font-size="18" fill="#1a3549">禁用命中</text>
+<path d="M185,125 L450.0,125" stroke="#186393" stroke-width="15"/>
+<text x="462.0" y="131" text-anchor="start" font-size="18" fill="#186393">2,322.0</text>
+<path d="M604,125 L869.0,125" stroke="#bf541f" stroke-width="15"/>
+<text x="881.0" y="131" text-anchor="start" font-size="18" fill="#bf541f">6.811</text>
+<text x="153" y="180" text-anchor="end" font-size="18" fill="#1a3549">仅精确值</text>
+<path d="M185,174 L431.2833763996555,174" stroke="#186393" stroke-width="15"/>
+<text x="443.2833763996555" y="180" text-anchor="start" font-size="18" fill="#186393">2,158.0</text>
+<path d="M604,174 L857.4204034886794,174" stroke="#bf541f" stroke-width="15"/>
+<text x="869.4204034886794" y="180" text-anchor="start" font-size="18" fill="#bf541f">6.513</text>
+<text x="153" y="229" text-anchor="end" font-size="18" fill="#1a3549">仅上下界</text>
+<path d="M185,223 L339.8686477174849,223" stroke="#186393" stroke-width="15"/>
+<text x="351.8686477174849" y="229" text-anchor="start" font-size="18" fill="#186393">1,357.0</text>
+<path d="M604,223 L771.4527941737879,223" stroke="#bf541f" stroke-width="15"/>
+<text x="783.4527941737879" y="229" text-anchor="start" font-size="18" fill="#bf541f">4.304</text>
+<text x="153" y="278" text-anchor="end" font-size="18" fill="#1a3549">全部类型</text>
+<path d="M185,272 L328.85551248923343,272" stroke="#186393" stroke-width="15"/>
+<text x="340.85551248923343" y="278" text-anchor="start" font-size="18" fill="#186393">1,260.5</text>
+<path d="M604,272 L759.4860438140546,272" stroke="#bf541f" stroke-width="15"/>
+<text x="771.4860438140546" y="278" text-anchor="start" font-size="18" fill="#bf541f">3.996</text>
+</svg>

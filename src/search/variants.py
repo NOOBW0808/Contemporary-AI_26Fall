@@ -22,6 +22,10 @@ class VariantStats:
     tt_stores: int = 0
     pvs_researches: int = 0
     ordering_ns: int = 0
+    exact_hits: int = 0
+    lower_hits: int = 0
+    upper_hits: int = 0
+    bound_cutoffs: int = 0
 
 
 @dataclass
@@ -61,12 +65,20 @@ def search_variant(
     *,
     start_a: str = "A",
     start_b: str = "B",
+    tt_policy: str = "all",
+    tt_move_first: bool = True,
+    root_trace: Optional[list[dict]] = None,
 ) -> VariantResult:
-    """对任意宝藏规模搜索相对收益；置换表只缓存与历史得分无关的未来增量。"""
+    """对任意宝藏规模搜索未来收益。消融模式只过滤读取，所有表项照常写入。
+
+    root_trace 记录各首步在实际窗口下的返回值，截断值不能当作精确首步值。
+    """
     if variant_name not in BASELINES and variant_name not in VARIANTS:
         raise ValueError(f"unknown variant: {variant_name}")
     if depth < 0 or depth > len(names):
         raise ValueError("depth must be between zero and the number of targets")
+    if tt_policy not in ("all", "write_only", "exact", "bounds"):
+        raise ValueError("unknown transposition-table policy")
     if depth == 0 or not names:
         return VariantResult(None, 0, VariantStats(calls=1, leaves=1))
     config = BASELINES[variant_name] if variant_name in BASELINES else VARIANTS[variant_name]
@@ -98,20 +110,30 @@ def search_variant(
             return 0
 
         original_alpha, original_beta = alpha, beta
-        key = (position_a, position_b, remaining, maximizing, remaining_depth)
         cached = None
         if use_tt:
+            key = (position_a, position_b, remaining, maximizing, remaining_depth)
             stats.tt_lookups += 1
             cached = table.get(key)
+            if cached is not None and (
+                tt_policy == "write_only"
+                or (tt_policy == "exact" and cached.bound != "EXACT")
+                or (tt_policy == "bounds" and cached.bound == "EXACT")
+            ):
+                cached = None
             if cached is not None:
                 stats.tt_hits += 1
                 if cached.bound == "EXACT":
+                    stats.exact_hits += 1
                     return cached.value
                 if use_pruning and cached.bound == "LOWER":
+                    stats.lower_hits += 1
                     alpha = max(alpha, cached.value)
                 elif use_pruning and cached.bound == "UPPER":
+                    stats.upper_hits += 1
                     beta = min(beta, cached.value)
                 if use_pruning and alpha >= beta:
+                    stats.bound_cutoffs += 1
                     return cached.value
 
         actor_position = position_a if maximizing else position_b
@@ -119,7 +141,7 @@ def search_variant(
         started_order = time.perf_counter_ns()
         if ordering == "greedy":
             move_list.sort(key=lambda action: (-action[1], action[0]))
-        if cached is not None and cached.best_target is not None:
+        if tt_move_first and cached is not None and cached.best_target is not None:
             cached_move = next((action for action in move_list if action[0] == cached.best_target), None)
             if cached_move is not None:
                 move_list.remove(cached_move)
@@ -192,11 +214,17 @@ def search_variant(
     for index, (target, gain) in enumerate(root_moves):
         next_remaining = tuple(item for item in names if item != target)
         delta = gain
+        before = stats.calls
         next_value = delta + visit(
             target, start_b, next_remaining, False, depth - 1,
             alpha - delta if use_pruning else -math.inf,
             beta - delta if use_pruning else math.inf,
         )
+        if root_trace is not None:
+            root_trace.append(dict(target=target, gain=gain, calls=stats.calls - before,
+                                   alpha_in=None if not use_pruning or alpha == -math.inf else int(alpha),
+                                   returned=next_value,
+                                   bound="UPPER" if use_pruning and next_value <= alpha else "EXACT"))
         if next_value > best_value:
             best_value, best_target = next_value, target
         alpha = max(alpha, best_value)

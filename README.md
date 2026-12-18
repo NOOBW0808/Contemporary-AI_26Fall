@@ -17,12 +17,16 @@ submission/
 │   ├── question4.py                # 距离矩阵与宝藏博弈
 │   ├── path_search.py              # 寻路拓展接口
 │   └── variants.py                 # 排序、置换表与 PVS 变体
-├── tests/test_search_lab.py        # 样例、边界条件与独立求解对照
+├── tests/
+│   ├── test_search_lab.py          # 样例、边界条件与独立求解对照
+│   └── test_followup.py            # 新布局、缓存策略、访问窗口与并列首步
 ├── experiments/
 │   ├── search_experiments.py        # 基础对照实验与图表
 │   ├── measure_samples.py           # 两道寻路题的样例配对计时
 │   ├── run_path_experiments.py      # 寻路拓展实验
 │   ├── run_extensions.py            # 博弈变体对照与选型
+│   ├── run_followup.py              # 新布局复测、缓存消融与价值扫描
+│   ├── summarize_followup.py        # 从逐轮记录核验统计并绘制图 11–13
 │   ├── draw_maze_process.py         # 迷宫搜索过程图与逐步演示
 │   └── draw_weighted_cost.py        # 加权路径费用累计图
 └── results/                        # 随附的实验记录、图表与入选配置
@@ -30,7 +34,7 @@ submission/
 
 ## 环境与安装
 
-使用 Python 3.10 或更新版本。求解、测试、计时和 SVG 绘图均使用标准库，可直接运行。各批次的运行环境和参数见对应的 'metadata.json'。
+使用 Python 3.10 或更新版本。求解、测试、计时和 SVG 绘图均使用标准库，可直接运行。各批次的运行环境和参数见对应的 `metadata.json`。
 
 ## 快速运行
 
@@ -78,6 +82,7 @@ move = treasure_search(treasure_distance_matrix(), 4, use_alpha_beta=True)
 | [extensions/variant_rounds.csv](results/extensions/variant_rounds.csv) 与 [extensions/variant_summary.csv](results/extensions/variant_summary.csv) | 分场景结果与综合排名，分批排名见 [batch_summary.csv](results/extensions/batch_summary.csv) |
 | [extensions/selected_config.json](results/extensions/selected_config.json) | `selected_search.py` 默认读取的入选配置 |
 | [results/maze_process/](results/maze_process/) 与 [results/weighted_cost/](results/weighted_cost/) | 迷宫搜索轨迹、加权费用明细与对应图表 |
+| [results/followup/](results/followup/) | 12 个新布局、两组缓存消融、T3 价值扫描与四宝藏价值穷举 |
 
 ## 实验设计与命令
 
@@ -87,17 +92,35 @@ move = treasure_search(treasure_distance_matrix(), 4, use_alpha_beta=True)
 | 样例计时 | 在迷宫与加权地形的官方样例上，对照零启发和各自的默认启发 | 2／15 |
 | 寻路拓展 | 同分规则消融、单向与双向 BFS，以及逐起点 A* 与一次反向 Dijkstra | 3／21 |
 | 博弈变体 | 4／6／8 个宝藏的五个场景，比较两个基线与五种优化变体 | 每批 3／25，共 3 批 |
+| 独立布局与缓存消融 | 同一批 12 个布局，独立计时寻路、八宝藏三种深度、六与八宝藏完整搜索 | 2／11 |
+| 价值变化 | 原图 T3 面值 0 至 20，另穷举四个宝藏面值均为 1 至 12 的组合 | 只记录分差和调用次数 |
 
 ```powershell
 python main.py experiments --repeats 15 --warmups 2
 python -m experiments.measure_samples --repeats 15 --warmups 2
 python -m experiments.run_path_experiments --repeats 21 --warmups 3
 python -m experiments.run_extensions --batches 3 --repeats 25 --warmups 3
+python -m experiments.run_followup --warmups 2 --repeats 11
+python -m experiments.summarize_followup
 python -m experiments.draw_maze_process
 python -m experiments.draw_weighted_cost
 ```
 
 重跑默认写入 `results_reproduced/`，可用 `--output` 指定位置。用 `python selected_search.py --targets 4 --depth 4 --results results_reproduced/extensions` 调用重跑选出的变体。两项过程绘图读取随包保存的样例路径图并生成 SVG，高清 PNG 随原始结果提供。
+
+## V5 补充实验的复现与核验
+
+重新采集时，依次执行上面的 `run_followup` 和 `summarize_followup`。指定其他输出目录时，两个命令分别用 `--output` 和 `--input` 指向同一目录。只核验随附数据并重建该目录的汇总与图 11–13，可直接运行下列命令，原始计时记录保持不变。
+
+```powershell
+python -m experiments.summarize_followup --input results/followup
+```
+
+- **7.6 跨地图复测**　[地图、位置与距离](results/followup/cases.json) 由固定种子 20261218 至 20261229 生成。[博弈逐轮计时](results/followup/heldout_raw.csv) 以纯收益排序为基准，逐轮相除后取几何平均。图中每个点对应一个布局，区间在三类地图内分层重采样 5,000 次。[同终点查询](results/followup/paths_raw.csv) 按各布局的耗时中位数统计胜出次数。
+- **7.7 置换表消融**　[五组记录](results/followup/ablation_raw.csv) 中所有方法都关闭缓存行动优先。`off` 不使用表，`write_only` 仍查表和写表但忽略命中。`exact`、`bounds`、`all` 分别允许读取精确值、上下界和全部类型，统一与同批次的无表组比较。
+- **7.8 价值扫描与反例**　从[原题距离矩阵](results/base/treasure_distance_matrix.csv) 独立枚举行动序列，核对 [42 组 T3 扫描](results/followup/t3_sweep.csv) 和 [20,736 组面值组合](results/followup/value_grid.csv) 的四个首步分差、最优集合及两种顺序的调用次数。[反例记录](results/followup/counterexample.json) 中的 `returned` 可能只是上界，精确分差见 `U_T1` 至 `U_T4`。
+
+[统计汇总](results/followup/summary.json) 中的 `heldout_speedup` 给三个深度相同权重。[采集参数](results/followup/metadata.json) 记录预热、轮数和本批次源文件哈希。
 
 ## 算法约定
 
@@ -117,7 +140,7 @@ A* 的 `expanded` 统计实际扫描后继的节点，终点只出队。宝藏�
 
 ## 测试范围与预期结果
 
-现有 14 项测试覆盖官方样例、无解、零费用、随机地图和博弈树，并用 Bellman–Ford 或穷举验证求解结果。
+现有 19 项测试覆盖官方样例、无解、零费用、随机地图、博弈树、缓存读取策略与等值首步，并用 Bellman–Ford 或穷举验证求解结果。
 
 | 任务 | 官方样例预期 |
 | --- | --- |
@@ -136,3 +159,4 @@ A* 的 `expanded` 统计实际扫描后继的节点，终点只出队。宝藏�
 | [加权费用累计图](results/weighted_cost/weighted_cost_accumulation.png) | 逐格费用与进入终点免费的表现 |
 | [Alpha-Beta 剪枝图](results/base/tree_alpha_beta_trace.svg) | 界限更新、数值回传与被剪分支 |
 | [博弈变体结果索引](results/extensions/index.html) | 综合加速比、递归调用数与五个场景的耗时 |
+| [跨图复测](results/followup/heldout.svg) · [缓存消融](results/followup/ablation.svg) · [价值扫描](results/followup/sweep.svg) | 报告图 11–13 |
