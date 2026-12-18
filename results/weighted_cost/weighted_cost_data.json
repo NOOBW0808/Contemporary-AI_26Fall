@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "source": "D:\\大学\\大三\\大三上\\大三上专业课\\当代人工智能\\实验课\\A2\\code\\results\\weighted_sample_path.svg",
+    "source_sha256": "af4a7478f3fbd91ff0fff14d13f35527cd21e8b15146adf2dbeab53421196436",
+    "grid": [
+      "S1181",
+      "18311",
+      "18181",
+      "11181",
+      "8811E"
+    ],
+    "path": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "moves": 8,
+    "total_cost": 7,
+    "rule": "每步支付进入目的格的费用；初始起点不收费；E 的进入费用为 0",
+    "start_initial_cost": 0,
+    "goal_entry_cost": 0,
+    "verification": {
+      "saved_path_matches_astar": true,
+      "cost_matches_h0": true
+    }
+  },
+  "steps": [
+    {
+      "step": 0,
+      "row": 0,
+      "col": 0,
+      "coordinate": "(0,0)",
+      "terrain": "S",
+      "entry_cost": 1,
+      "added_cost": 0,
+      "cumulative_cost": 0,
+      "note": "起点初始值，不收费"
+    },
+    {
+      "step": 1,
+      "row": 1,
+      "col": 0,
+      "coordinate": "(1,0)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 1,
+      "note": "进入普通格"
+    },
+    {
+      "step": 2,
+      "row": 2,
+      "col": 0,
+      "coordinate": "(2,0)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 2,
+      "note": "进入普通格"
+    },
+    {
+      "step": 3,
+      "row": 3,
+      "col": 0,
+      "coordinate": "(3,0)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 3,
+      "note": "进入普通格"
+    },
+    {
+      "step": 4,
+      "row": 3,
+      "col": 1,
+      "coordinate": "(3,1)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 4,
+      "note": "进入普通格"
+    },
+    {
+      "step": 5,
+      "row": 3,
+      "col": 2,
+      "coordinate": "(3,2)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 5,
+      "note": "进入普通格"
+    },
+    {
+      "step": 6,
+      "row": 4,
+      "col": 2,
+      "coordinate": "(4,2)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 6,
+      "note": "进入普通格"
+    },
+    {
+      "step": 7,
+      "row": 4,
+      "col": 3,
+      "coordinate": "(4,3)",
+      "terrain": "1",
+      "entry_cost": 1,
+      "added_cost": 1,
+      "cumulative_cost": 7,
+      "note": "进入普通格"
+    },
+    {
+      "step": 8,
+      "row": 4,
+      "col": 4,
+      "coordinate": "(4,4)",
+      "terrain": "E",
+      "entry_cost": 0,
+      "added_cost": 0,
+      "cumulative_cost": 7,
+      "note": "终点 E 免费"
+    }
+  ]
+}

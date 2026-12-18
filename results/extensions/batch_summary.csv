@@ -1,0 +1,22 @@
+﻿batch,variant,geometric_speedup,selected_in_batch
+1,收益排序+置换表,7.679834594036205,True
+1,收益排序 Alpha-Beta,7.640805299473947,False
+1,排序+置换表+PVS,7.160474828427094,False
+1,置换表 Alpha-Beta,5.175909249848635,False
+1,Alpha-Beta,4.99674337145134,False
+1,未来增量缓存 Minimax,1.8947528717150415,False
+1,Minimax,1.0,False
+2,收益排序+置换表,7.70035414053783,True
+2,收益排序 Alpha-Beta,7.6239824735108925,False
+2,排序+置换表+PVS,7.335758389586727,False
+2,置换表 Alpha-Beta,5.223051425626898,False
+2,Alpha-Beta,5.084416631003202,False
+2,未来增量缓存 Minimax,1.9248874871372588,False
+2,Minimax,1.0,False
+3,收益排序+置换表,7.491377272564423,True
+3,排序+置换表+PVS,7.4392025834701165,False
+3,收益排序 Alpha-Beta,7.209508428995156,False
+3,置换表 Alpha-Beta,5.113930946538226,False
+3,Alpha-Beta,4.827342207864582,False
+3,未来增量缓存 Minimax,1.8509400252725636,False
+3,Minimax,1.0,False
