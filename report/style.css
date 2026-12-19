@@ -40,9 +40,6 @@ mtd{text-align:left;padding:.25em .42em}
 math[display=inline]{white-space:nowrap}
 caption{caption-side:top;padding:0 0 .45em}
 .group{margin:.8em 0}
-#tab-12 table,#tab-25 table{table-layout:fixed}
-#tab-12 td,#tab-25 td{vertical-align:top}
-#tab-18 table,#tab-19 table{font-size:9pt}
 @media screen and (max-width:810px){
  article{padding:18px;width:100%;margin:12px auto}
  nav{padding:0 18px}
@@ -53,9 +50,16 @@ caption{caption-side:top;padding:0 0 .45em}
  math[display=block]{width:max-content;margin:auto}
 }
 @media print{
- html{background:white}
+ html{background:white;font-size:10.5pt;line-height:1.48}
  article{margin:0;padding:0;width:180mm}
  nav{display:none}
- p:has(+.equation),p:has(+ #tab-20){break-after:avoid}
- h3:has(+ p + #tab-25){break-before:page}
+ h1{font-size:18pt;padding-bottom:4px}
+ h2{margin:0 0 6px;font-size:15pt;padding-bottom:3px}
+ h2:not(:first-of-type){break-before:page}
+ h3{font-size:12pt;margin:9px 0 4px}
+ p{margin:5px 0}
+ table{font-size:9.5pt;line-height:1.38}
+ th,td{padding:.2em .45em}
+ .group,figure{margin:6px 0}
+ caption,figcaption{margin:3px 0;font-size:9pt;line-height:1.35;padding:0}
 }

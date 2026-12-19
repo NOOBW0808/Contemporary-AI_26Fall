@@ -81,7 +81,7 @@ def print_report():
         stats = {k: page.locator(sel).count() for k, sel in
                  [("chapters", "h2"), ("figures", "figure"), ("tables", "table"),
                   ("display_math", "math[display=block]"), ("formulas", "math")]}
-        if (stats["chapters"], stats["figures"], stats["tables"], stats["display_math"]) != (8, 10, 25, 9):
+        if (stats["chapters"], stats["figures"], stats["tables"], stats["display_math"]) != (5, 3, 10, 0):
             raise ValueError(stats)
         for width in (390, 1280):
             page.set_viewport_size({"width": width, "height": 900})
@@ -101,8 +101,11 @@ def print_report():
         browser.close()
     with pymupdf.open(stream=data, filetype="pdf") as doc:
         stats.update(pages=len(doc), bookmarks=len(doc.get_toc()))
-        if sum(level == 2 for level, _, _ in doc.get_toc()) != stats["chapters"]:
-            raise ValueError("PDF 章节书签不完整")
+        if len(doc) > 5:
+            raise ValueError(f"报告超过五页，共 {len(doc)} 页")
+        chapter_pages = [page for level, _, page in doc.get_toc() if level == 2]
+        if chapter_pages != list(range(1, stats["chapters"] + 1)):
+            raise ValueError("PDF 各章应依次从第 1 至 5 页开始")
         for p in doc:
             text = p.get_text().strip()
             if len(text) < 60 or "$" in text or "FORMULA" in text or "\ufffd" in text:

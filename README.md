@@ -2,7 +2,7 @@
 
 [正式报告（PDF）](report/report.pdf) · [离线 HTML](report/report.html) · [Markdown 源稿](report/report.md) · [核验记录](report/verification.json)
 
-报告共 8 章，包含 10 张图、25 张表。第 3–6 章分析迷宫寻路、加权地形、博弈树剪枝和竞争取宝，第 7 章用四组对照实验分析各项优化何时有效。HTML 内嵌插图与公式，可单独打开；阅读 Markdown 时请保留同级 [figures 目录](report/figures/)。
+报告共 5 页，含 3 张图、10 张表。第 1–3 页分析两道寻路题、博弈树剪枝和竞争取宝。同分规则的对照紧接寻路实验，第 4–5 页分析未来增量缓存、上下界和分层排序。HTML 内嵌插图与公式，可单独打开；阅读 Markdown 时请保留同级 [figures 目录](report/figures/)。
 
 ## 快速核验
 
@@ -17,18 +17,18 @@ python report/replay.py
 
 四题样例分别得到最短 7 步、最低费用 7、根值 5，以及 H=2 选 T2 得 −1、H=4 选 T3 得 3。21 项测试覆盖无解、零费用、随机图、随机树、有向费用博弈、缓存及分层排序。[基础实验](results/base/index.html)与[样例计时](results/sample_comparison_verified/summary.csv)可供核对。
 
-## 第 7 章：四项拓展实验
+## 四项拓展实验与原始记录
 
 | 章节 | 实验与结论 | 随附记录 |
 |---|---|---|
-| 7.1 启发函数与同分规则 | 开放图上固定曼哈顿距离，把 FIFO 改为小 h 优先，扩展数从 960 降到 60。 | [交叉对照](results/research/tie_break.csv) |
-| 7.2 未来增量缓存与搜索深度 | 12 个布局在 H=4、6、8 的配对加速比分别为 0.886、0.982、1.302。H=6 的区间跨过 1。补测单独控制表内行动优先，H=8 时关闭该功能仍在全部布局提速。 | [分布局结果](results/research/heldout.csv)、[配对统计](results/research/heldout_comparison.csv)、[三组补测](results/research/cache_move_order.csv) |
-| 7.3 精确值与上下界 | 关闭表内推荐行动优先，比较五种配置；八宝藏组仅复用上下界时，调用中位数由 2,322 降至 1,357。 | [五组对照](results/research/cache_ablation.csv)、[逐轮记录](results/followup/ablation_raw.csv) |
-| 7.4 即时净收益排序 | 穷举 20,736 组面值，再分别改变根节点和内部顺序。反例中四种配置依次调用 41、44、41、47 次。 | [面值组合](results/followup/value_grid.csv)、[分层对照](results/research/ordering_factorial.csv)、[搜索轨迹](results/research/ordering_traces.json) |
+| 2.1 启发函数与同分规则 | 开放图上固定曼哈顿距离，把 FIFO 改为小 h 优先，扩展数从 960 降到 60。 | [交叉对照](results/research/tie_break.csv) |
+| 4 未来增量缓存与搜索深度 | 12 个布局在 H=4、6、8 的配对加速比分别为 0.886、0.982、1.302。H=6 的区间跨过 1。补测单独控制表内行动优先，H=8 时关闭该功能仍在全部布局提速。 | [分布局结果](results/research/heldout.csv)、[配对统计](results/research/heldout_comparison.csv)、[三组补测](results/research/cache_move_order.csv) |
+| 5.1 精确值与上下界 | 关闭表内推荐行动优先，比较五种配置；八宝藏组仅复用上下界时，调用中位数由 2,322 降至 1,357。 | [五组对照](results/research/cache_ablation.csv)、[逐轮记录](results/followup/ablation_raw.csv) |
+| 5.2 即时净收益排序 | 穷举 20,736 组面值，再分别改变根节点和内部顺序。反例中四种配置依次调用 41、44、41、47 次。 | [面值组合](results/followup/value_grid.csv)、[分层对照](results/research/ordering_factorial.csv)、[搜索轨迹](results/research/ordering_traces.json) |
 
 `experiments.research build` 读取随附记录，将重建结果写入 `results_reproduced/research/`，不重新计时。[汇总文件](results/research/summary.json)保存原始记录的 SHA-256。补充的历史实验数据一并核验。[重放脚本](report/replay.py)用于核对缓存窗口、收益增量、反例和配对统计。
 
-如需重新计时，以下命令采用表 2 对应的预热和正式轮数，结果写入 `results_reproduced/`。硬件与系统负载会影响计时。
+如需重新计时，以下命令采用第 2.1、4、5 节的实验设置，结果写入 `results_reproduced/`。硬件与系统负载会影响计时。
 
 ~~~powershell
 python -m experiments.run_path_experiments --studies tie_break --warmups 3 --repeats 21
@@ -67,7 +67,7 @@ A* expanded 只统计实际扫描邻居的格子，终点仅出队。博弈 call
 
 报告中的运行时间取自随附的原始实验记录。代码整理后已重新验证搜索结果、节点计数及统计汇总的一致性，实际运行时间可能随运行环境而变化。
 
-表 17 的三组补测使用原 12 个布局。运行 `python -m experiments.cache_move_order` 可重新计时，结果写入 `results_reproduced/cache_move_order/`。[逐轮记录](results/research/cache_move_order_raw.csv)可用于复算表 17。
+表 8 的三组补测使用原 12 个布局。运行 `python -m experiments.cache_move_order` 可重新计时，结果写入 `results_reproduced/cache_move_order/`。[逐轮记录](results/research/cache_move_order_raw.csv)可用于复算表 8。
 
 ## 构建报告与打包
 
@@ -80,7 +80,7 @@ python report/build.py
 python report/package.py
 ~~~
 
-构建脚本使用 [10 张 SVG 插图](report/figures/) 生成 HTML 和带书签的 A4 PDF，将检查结果写入 [build_check.json](report/build_check.json)。如需同时更新上一级目录的阅读副本，用 `python report/build.py --export-root ..` 替代普通构建命令；它会同步覆盖上一级的 report.md、report.html 和 report.pdf，并调整 Markdown 图片路径。
+构建脚本将正文引用的 [3 张 SVG 插图](report/figures/) 嵌入 HTML，生成带书签的 A4 PDF，检查五页上限及各章分页，将检查结果写入 [build_check.json](report/build_check.json)。如需同时更新上一级目录的阅读副本，用 `python report/build.py --export-root ..` 替代普通构建命令；它会同步覆盖上一级的 report.md、report.html 和 report.pdf，并调整 Markdown 图片路径。
 
 打包脚本核对正文、样式、插图、成品与原始记录的哈希，在临时副本中运行单元测试并逐字节比对 11 个重建文件，更新核验记录，最后生成 `../实验二_正式提交版.zip`。压缩包只保留一套报告，包含完整代码和数据。
 
