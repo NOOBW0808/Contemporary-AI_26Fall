@@ -17,12 +17,12 @@ Contemporary-AI_26Fall/
 └── README.md
 ```
 
-| 目录 | 实验内容 | 原仓库 |
+| 目录 | 实验内容 | 原仓库名称 |
 | --- | --- | --- |
-| [Project1](Project1/README.md) | 文本分类：TF-IDF 与传统机器学习 | [text-classification-experiment](https://github.com/NOOBW0808/text-classification-experiment) |
-| [Project2](Project2/README.md) | 搜索算法：路径搜索与博弈树 | [search-algorithms](https://github.com/NOOBW0808/search-algorithms) |
-| [Project3](Project3/README.md) | 图像分类：CNN 与 CIFAR-10 | [Image-Classification](https://github.com/NOOBW0808/Image-Classification) |
-| [Project4](Project4/README.md) | 机器翻译：Multi30k、GRU 与 Transformer | [multi30k-seq2seq](https://github.com/NOOBW0808/multi30k-seq2seq) |
+| [Project1](Project1/README.md) | 文本分类：TF-IDF 与传统机器学习 | `text-classification-experiment` |
+| [Project2](Project2/README.md) | 搜索算法：路径搜索与博弈树 | `search-algorithms` |
+| [Project3](Project3/README.md) | 图像分类：CNN 与 CIFAR-10 | `Image-Classification` |
+| [Project4](Project4/README.md) | 机器翻译：Multi30k、GRU 与 Transformer | `multi30k-seq2seq` |
 
 ## 使用
 
@@ -49,4 +49,4 @@ python -m unittest discover -s tests -v
 
 原有文本分类复现检查和图像分类 CPU 测试已适配到根目录 `.github/workflows/`，分别在对应 `Project` 目录中运行。项目目录内的原始工作流文件保留用于追溯。
 
-由于机器翻译源仓库为私有仓库，合并仓库初始设为私有。四个源仓库继续保留。
+本仓库现已公开。四个源仓库的内容与完整提交历史均已迁入相应的 `Project` 目录，原仓库名称和来源提交见 [SOURCES.md](SOURCES.md)。
