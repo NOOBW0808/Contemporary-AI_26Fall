@@ -1,0 +1,3 @@
+﻿model,n,above_mean,exact,nonpositive,positive_exact,median_margin
+rnn_attention,128,87,76,29,75,1.81773337
+transformer,128,104,93,24,93,2.07058425

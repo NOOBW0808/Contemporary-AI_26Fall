@@ -1,0 +1,112 @@
+{
+  "systems": {
+    "joint_42": {
+      "family": "joint",
+      "seeds": [
+        42
+      ],
+      "mode": "avg5",
+      "policy": "lp1.4",
+      "validation_bleu4": 43.81923055837973,
+      "n": 3
+    },
+    "joint_43": {
+      "family": "joint",
+      "seeds": [
+        43
+      ],
+      "mode": "avg5",
+      "policy": "lp1.4",
+      "validation_bleu4": 43.81923055837973,
+      "n": 3
+    },
+    "joint_44": {
+      "family": "joint",
+      "seeds": [
+        44
+      ],
+      "mode": "avg5",
+      "policy": "lp1.4",
+      "validation_bleu4": 43.81923055837973,
+      "n": 3
+    },
+    "transformer_42": {
+      "family": "transformer",
+      "seeds": [
+        42
+      ],
+      "mode": "original",
+      "policy": "lp0.6",
+      "validation_bleu4": 38.65125165201023,
+      "n": 3
+    },
+    "transformer_43": {
+      "family": "transformer",
+      "seeds": [
+        43
+      ],
+      "mode": "original",
+      "policy": "lp0.6",
+      "validation_bleu4": 38.65125165201023,
+      "n": 3
+    },
+    "transformer_44": {
+      "family": "transformer",
+      "seeds": [
+        44
+      ],
+      "mode": "original",
+      "policy": "lp0.6",
+      "validation_bleu4": 38.65125165201023,
+      "n": 3
+    },
+    "rnn_attention_42": {
+      "family": "rnn_attention",
+      "seeds": [
+        42
+      ],
+      "mode": "original",
+      "policy": "mbr",
+      "validation_bleu4": 36.584326685987975,
+      "n": 3
+    },
+    "rnn_attention_43": {
+      "family": "rnn_attention",
+      "seeds": [
+        43
+      ],
+      "mode": "original",
+      "policy": "mbr",
+      "validation_bleu4": 36.584326685987975,
+      "n": 3
+    },
+    "rnn_attention_44": {
+      "family": "rnn_attention",
+      "seeds": [
+        44
+      ],
+      "mode": "original",
+      "policy": "mbr",
+      "validation_bleu4": 36.584326685987975,
+      "n": 3
+    },
+    "ensemble": {
+      "family": "joint",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "mode": "avg5",
+      "policy": "lp1.4",
+      "validation_bleu4": 45.42340371860276,
+      "n": 1
+    }
+  },
+  "source": "f6ea30b06418b83b178ded43e29f4d184275d437068839669a79015f3d2b89de",
+  "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c",
+  "training": "c7faf1985efff829fe72039bbaae54171815b9f05a619282763933d57459f577",
+  "beam": 8,
+  "limit": 64,
+  "batch_size": 64
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+code/*.py -text
+code/extension/*.py -text
+results/**/*.json -text
+*.png binary
+*.pdf binary
+*.csv -text

@@ -1,0 +1,28 @@
+{
+  "rnn": [
+    "runs/rnn_trial0_seed42",
+    "runs/rnn_selected_seed43",
+    "runs/rnn_selected_seed44"
+  ],
+  "rnn_attention": [
+    "runs/rnn_attention_trial0_seed42",
+    "runs/rnn_attention_selected_seed43",
+    "runs/rnn_attention_selected_seed44"
+  ],
+  "transformer": [
+    "runs/transformer_trial1_seed42",
+    "runs/transformer_selected_seed43",
+    "runs/transformer_selected_seed44"
+  ],
+  "rnn_narrow": [
+    "runs/rnn_narrow_trial0_seed42",
+    "runs/rnn_narrow_selected_seed43",
+    "runs/rnn_narrow_selected_seed44"
+  ],
+  "bigru": [
+    "runs/bigru_trial0_seed42"
+  ],
+  "luong": [
+    "runs/luong_trial0_seed42"
+  ]
+}

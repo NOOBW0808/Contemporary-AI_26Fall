@@ -1,0 +1,15 @@
+{
+  "winner": {
+    "mode": "avg5",
+    "policy": "mbr",
+    "validation_bleu4": 42.176822493635285,
+    "n": 3
+  },
+  "training": "c7faf1985efff829fe72039bbaae54171815b9f05a619282763933d57459f577",
+  "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c",
+  "source": "f6ea30b06418b83b178ded43e29f4d184275d437068839669a79015f3d2b89de",
+  "script": "fef2975be7f0eae4c06524c5baf0f324c7c73584770941712a0512975372738b",
+  "beam": 8,
+  "limit": 64,
+  "batch": 64
+}

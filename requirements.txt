@@ -1,0 +1,9 @@
+torch>=2.1
+numpy>=1.23
+datasets>=2.14
+nltk>=3.8
+matplotlib>=3.7
+bert-score>=0.3.13
+transformers>=4.25,<5
+sentencepiece==0.2.3
+sacrebleu==2.5.1

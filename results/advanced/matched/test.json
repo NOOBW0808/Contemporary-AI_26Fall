@@ -1,0 +1,68 @@
+{
+  "selection": "b1a6ecc198c32d319ef45f9860cce7598c0aab4d8290a18d2b71f703087a7cf4",
+  "systems": {
+    "joint_42": {
+      "parameters": 6315520,
+      "seconds": 2.292736414819956,
+      "scores": {
+        "BLEU-1": 71.44444165724236,
+        "BLEU-2": 59.19487778172082,
+        "BLEU-4": 41.41601396945085,
+        "ROUGE-L": 71.57291176793932,
+        "repeated_3gram": 18,
+        "unk_sentences": 0,
+        "length_ratio": 0.9637977614820533,
+        "BERTScore-F1": 0.862592875957489
+      },
+      "original_protocol": {
+        "BLEU-1": 71.43834112664229,
+        "BLEU-2": 59.23710732450893,
+        "BLEU-4": 41.49971599924388,
+        "ROUGE-L": 71.61948786217886
+      }
+    },
+    "joint_43": {
+      "parameters": 6315520,
+      "seconds": 1.736359999049455,
+      "scores": {
+        "BLEU-1": 71.15406169072698,
+        "BLEU-2": 58.76407537234792,
+        "BLEU-4": 41.20142746454675,
+        "ROUGE-L": 71.1116818338841,
+        "repeated_3gram": 26,
+        "unk_sentences": 0,
+        "length_ratio": 0.9648012350443844,
+        "BERTScore-F1": 0.859164297580719
+      },
+      "original_protocol": {
+        "BLEU-1": 71.23829048796796,
+        "BLEU-2": 58.90957716021942,
+        "BLEU-4": 41.42686034697202,
+        "ROUGE-L": 71.20955104347082
+      }
+    },
+    "joint_44": {
+      "parameters": 6315520,
+      "seconds": 1.765121093019843,
+      "scores": {
+        "BLEU-1": 71.44194920799214,
+        "BLEU-2": 59.16056028931582,
+        "BLEU-4": 41.429005383744496,
+        "ROUGE-L": 71.18324784611168,
+        "repeated_3gram": 24,
+        "unk_sentences": 0,
+        "length_ratio": 0.9688151292937089,
+        "BERTScore-F1": 0.8606993556022644
+      },
+      "original_protocol": {
+        "BLEU-1": 71.47614249620004,
+        "BLEU-2": 59.2595472921951,
+        "BLEU-4": 41.600173714904734,
+        "ROUGE-L": 71.26860177695528
+      }
+    }
+  },
+  "bert_signature": "microsoft/deberta-large-mnli_L18_no-idf_version=0.3.12(hug_trans=4.49.0)",
+  "samples": 1000,
+  "test": "e07428e0a829effc5bdded5de07989f91b0720b5912969c59e4d91073c834003"
+}

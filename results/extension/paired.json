@@ -1,0 +1,32 @@
+{
+  "seed": 20261219,
+  "draws": 2000,
+  "unit": "paired sentence, fixed trained systems",
+  "comparisons": {
+    "joint minus transformer": {
+      "delta": 3.756428791904142,
+      "low": 3.034618193731171,
+      "high": 4.502423912928941
+    },
+    "joint minus original_greedy": {
+      "delta": 5.073274473530347,
+      "low": 4.226064927562214,
+      "high": 5.946489758577867
+    },
+    "ensemble minus joint": {
+      "delta": 1.2213462999582916,
+      "low": 0.7846274449107874,
+      "high": 1.6801445789896359
+    },
+    "transformer minus original_greedy": {
+      "delta": 1.316845681626205,
+      "low": 0.9152764225499064,
+      "high": 1.8061892204551413
+    },
+    "rnn_attention minus original_gru": {
+      "delta": 2.1024553357069067,
+      "low": 1.6944157264154147,
+      "high": 2.4875311337475643
+    }
+  }
+}

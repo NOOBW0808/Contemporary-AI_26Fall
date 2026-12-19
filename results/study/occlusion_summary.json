@@ -1,0 +1,21 @@
+{
+  "smoke": false,
+  "split": "validation",
+  "sampling_seed": 2026,
+  "rnn_attention": {
+    "seed": 42,
+    "n": 128,
+    "mean_top_drop": 2.4125701678640326,
+    "mean_other_drop": 0.15641617647338535,
+    "mean_gap": 2.2561539706148324,
+    "positive_fraction": 0.6796875
+  },
+  "transformer": {
+    "seed": 42,
+    "n": 128,
+    "mean_top_drop": 2.1605724582768744,
+    "mean_other_drop": 0.05862073000460555,
+    "mean_gap": 2.1019517309832736,
+    "positive_fraction": 0.8125
+  }
+}

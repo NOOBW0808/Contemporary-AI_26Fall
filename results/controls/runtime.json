@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "torch": "2.3.0+cu121",
+  "device": "cuda",
+  "packages": {
+    "datasets": "5.2.0",
+    "sentencepiece": "0.2.3",
+    "nltk": "3.10.4",
+    "sacrebleu": "2.5.1"
+  }
+}

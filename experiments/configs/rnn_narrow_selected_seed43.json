@@ -1,0 +1,12 @@
+{
+  "model": "rnn_narrow",
+  "hidden": 208,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "seed": 43,
+  "epochs": 20,
+  "batch_size": 64,
+  "patience": 5,
+  "label_smoothing": 0.1,
+  "device": "cuda"
+}
