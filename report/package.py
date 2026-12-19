@@ -76,11 +76,21 @@ def package(output):
                      "heldout.svg", "ablation.svg", "sweep.svg", "summary.json"):
             if (folder/"results_reproduced/research"/name).read_bytes() != (folder/"results/research"/name).read_bytes():
                 raise ValueError(("rebuild differs", name))
+        cache_records = folder/"results/research/cache_move_order_raw.csv"
+        cache_output = folder/"results_reproduced/cache_move_order"
+        subprocess.run([sys.executable, "-X", "utf8", "-m", "experiments.cache_move_order",
+                        "--from-raw", str(cache_records), "--output", str(cache_output)],
+                       cwd=folder, check=True)
+        if (cache_output/"cache_move_order.csv").read_bytes() != (
+                folder/"results/research/cache_move_order.csv").read_bytes():
+            raise ValueError("cache move order summary differs")
         print(run.stderr.strip())
         print(rebuilt.stdout.strip())
     report = dict(
         tests=21, clean_copy_passed=True, regenerated_research_files_match=True,
         original_records=records,
+        cache_move_order_records=len(table(ROOT/"results/research/cache_move_order_raw.csv")),
+        cache_move_order_summary_matches=True,
         original_record_hashes_verified=len(json.loads(
             (ROOT/"results/research/summary.json").read_text(encoding="utf8"))["source_records"]),
         build=build,

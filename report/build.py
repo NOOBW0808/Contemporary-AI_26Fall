@@ -81,7 +81,7 @@ def print_report():
         stats = {k: page.locator(sel).count() for k, sel in
                  [("chapters", "h2"), ("figures", "figure"), ("tables", "table"),
                   ("display_math", "math[display=block]"), ("formulas", "math")]}
-        if (stats["chapters"], stats["figures"], stats["tables"], stats["display_math"]) != (8, 10, 24, 9):
+        if (stats["chapters"], stats["figures"], stats["tables"], stats["display_math"]) != (8, 10, 25, 9):
             raise ValueError(stats)
         for width in (390, 1280):
             page.set_viewport_size({"width": width, "height": 900})
