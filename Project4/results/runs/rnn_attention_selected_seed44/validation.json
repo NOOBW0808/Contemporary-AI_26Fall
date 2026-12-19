@@ -1,0 +1,48 @@
+{
+  "config": {
+    "model": "rnn_attention",
+    "hidden": 208,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "seed": 44,
+    "epochs": 20,
+    "batch_size": 64,
+    "patience": 5,
+    "label_smoothing": 0.1,
+    "device": "cuda"
+  },
+  "parameters": 3202924,
+  "training_seconds": 92.75745901465416,
+  "fit_seconds": 94.39153463952243,
+  "best_epoch": 20,
+  "best_valid_loss": 1.7017019777320457,
+  "validation": {
+    "BLEU-1": 64.01800154700794,
+    "BLEU-2": 51.73651470144953,
+    "BLEU-4": 34.46665253884733,
+    "ROUGE-L": 65.41872552070464
+  },
+  "processed_sizes": {
+    "train": 29000,
+    "validation": 1014,
+    "test": 1000
+  },
+  "data": {
+    "direction": "de->en",
+    "split_sizes": {
+      "train": 29000,
+      "validation": 1014,
+      "test": 1000
+    },
+    "arrow_sha256": {
+      "test/data-00000-of-00001.arrow": "a0debc1d47e69a722c248a064abd8496c25e3cf715134ca83d99f26e75536406",
+      "train/data-00000-of-00001.arrow": "49dbca9b8be553ff53e1257999fbeedffa16e562329bd2ee001061768b7c21ba",
+      "validation/data-00000-of-00001.arrow": "9369fd2165afbdd6f3f51f8ba0e1f5dbcf11c7bdaf19d02870b427e0c497dad3"
+    },
+    "vocab_sizes": {
+      "de": 7881,
+      "en": 5948
+    },
+    "preprocessing": "lowercase; Unicode regex; min_freq=2; train vocabulary only"
+  }
+}

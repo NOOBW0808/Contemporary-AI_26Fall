@@ -1,0 +1,98 @@
+{
+  "dataset": "bentrevett/multi30k",
+  "revision": "4589883f3d09d4ef6361784e03f0ead219836469",
+  "suite": true,
+  "model": null,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "trials": 2,
+  "epochs": 20,
+  "batch_size": 64,
+  "patience": 5,
+  "max_len": 60,
+  "runs": [
+    {
+      "run": "rnn_trial0_seed42",
+      "config": "configs/rnn_trial0_seed42.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_trial1_seed42",
+      "config": "configs/rnn_trial1_seed42.json",
+      "tested": false
+    },
+    {
+      "run": "rnn_selected_seed43",
+      "config": "configs/rnn_selected_seed43.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_selected_seed44",
+      "config": "configs/rnn_selected_seed44.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_attention_trial0_seed42",
+      "config": "configs/rnn_attention_trial0_seed42.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_attention_selected_seed43",
+      "config": "configs/rnn_attention_selected_seed43.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_attention_selected_seed44",
+      "config": "configs/rnn_attention_selected_seed44.json",
+      "tested": true
+    },
+    {
+      "run": "transformer_trial0_seed42",
+      "config": "configs/transformer_trial0_seed42.json",
+      "tested": false
+    },
+    {
+      "run": "transformer_trial1_seed42",
+      "config": "configs/transformer_trial1_seed42.json",
+      "tested": true
+    },
+    {
+      "run": "transformer_selected_seed43",
+      "config": "configs/transformer_selected_seed43.json",
+      "tested": true
+    },
+    {
+      "run": "transformer_selected_seed44",
+      "config": "configs/transformer_selected_seed44.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_narrow_trial0_seed42",
+      "config": "configs/rnn_narrow_trial0_seed42.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_narrow_selected_seed43",
+      "config": "configs/rnn_narrow_selected_seed43.json",
+      "tested": true
+    },
+    {
+      "run": "rnn_narrow_selected_seed44",
+      "config": "configs/rnn_narrow_selected_seed44.json",
+      "tested": true
+    },
+    {
+      "run": "bigru_trial0_seed42",
+      "config": "configs/bigru_trial0_seed42.json",
+      "tested": true
+    },
+    {
+      "run": "luong_trial0_seed42",
+      "config": "configs/luong_trial0_seed42.json",
+      "tested": true
+    }
+  ]
+}

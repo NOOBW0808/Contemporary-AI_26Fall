@@ -1,0 +1,314 @@
+[
+  {
+    "index": 639,
+    "pair_sha256": "144874b723cd6c565513f2930e0d511c78b0ed190d88f2c01f4c4debd77d2cc0",
+    "category": "number",
+    "direction": "gain",
+    "reference_terms": {
+      "four": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a family is walking down a street in a city street.",
+    "rnn_attention_42": "a family is sliding across a busy street in this city.",
+    "transformer_42": "in this photo is a four family is taking a busy city street.",
+    "joint_42": "in this photo of a family over a busy city street.",
+    "ensemble": "in this photo eggs a four piece of four family across a busy city street."
+  },
+  {
+    "index": 904,
+    "pair_sha256": "9250610d3a8e70dad82a5812b1e6f55fc01b6fe5cd5ebedd339b76d0eaebc427",
+    "category": "number",
+    "direction": "gain",
+    "reference_terms": {
+      "eight": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "the <unk> of the <unk> is being <unk> by a young boy in the middle of a <unk>.",
+    "rnn_attention_42": "the <unk> <unk> <unk> is stretching the arm in the middle of a field of snowy day to put.",
+    "transformer_42": "the <unk> of 8 <unk> <unk> <unk> is stretching to the football player from the football player in an attempt to the football.",
+    "joint_42": "the #80's armer is stretching the arm towards a game of a game while texas.",
+    "ensemble": "the 8 dowa 8 state state is stretching his arm towards a game in texas."
+  },
+  {
+    "index": 981,
+    "pair_sha256": "34fd91ade75dfb483c636023e89fe0ab0b411d82c67d87f60dfddffbbf6b4555",
+    "category": "number",
+    "direction": "gain",
+    "reference_terms": {
+      "ten": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "the football player in the white uniform is running with the ball in the white and white uniform.",
+    "rnn_attention_42": "the basketball player in white with the number <unk> <unk> is <unk> the player in black with the number <unk>.",
+    "transformer_42": "the basketball player in the white jersey and the number <unk> of the players in the black uniform with the number 10 jersey number <unk>.",
+    "joint_42": "the basketball player in the white uniform with the number 55 in the black jersey with the number 100 jersey.",
+    "ensemble": "the basketball player in the white uniform with the number 55 player in the black jersey and the number 10 jersey."
+  },
+  {
+    "index": 194,
+    "pair_sha256": "5ae023389fb45c27e781bed8b69e0aa7277092223372bfa7cb2f1f26ec35da81",
+    "category": "color",
+    "direction": "gain",
+    "reference_terms": {
+      "purple": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a young woman with a pink scarf on her head on a bridge in the rain.",
+    "rnn_attention_42": "a young woman with a <unk> - cloth on her face relaxing on a wooden deck.",
+    "transformer_42": "a young woman with a <unk> tattoo on a wooden dock relaxing on a deck.",
+    "joint_42": "a young woman with a light cloth over her face relaxing on a wooden deck.",
+    "ensemble": "a young woman with a purple cloth on her face is relaxing on a wooden deck."
+  },
+  {
+    "index": 873,
+    "pair_sha256": "7bd44d4ce81e6737458642fdfbf7b39f7a83bfe06404b05bddd0952b7ebd70eb",
+    "category": "color",
+    "direction": "gain",
+    "reference_terms": {
+      "gray": 1,
+      "blue": 1,
+      "green": 1,
+      "white": 2
+    },
+    "single_hits": 3,
+    "ensemble_hits": 4,
+    "rnn_42": "a man in a white shirt and black pants is standing in a crowd with a red and white <unk> on the sidewalk.",
+    "rnn_attention_42": "a man in a gray shirt, blue jeans, and <unk> safety vest is standing in the background with a white or building in the background.",
+    "transformer_42": "a man in a gray shirt, blue jeans, and a white safety vest is standing with a white van in the background.",
+    "joint_42": "a man wearing a gray shirt, blue jeans, and new safety vest stands with a white van in the background.",
+    "ensemble": "a man wearing a gray shirt, blue jeans, and neon green safety vest stands with a white van in the background."
+  },
+  {
+    "index": 979,
+    "pair_sha256": "58c0d36e04e3cada3f2b992cbc4cfb56bbc8116767bcb75d28d33789c992a8da",
+    "category": "color",
+    "direction": "gain",
+    "reference_terms": {
+      "black": 1,
+      "white": 1
+    },
+    "single_hits": 1,
+    "ensemble_hits": 2,
+    "rnn_42": "four football players in white uniforms are in a game of football players in white.",
+    "rnn_attention_42": "four football players in black are swimming in the rain in the rain, the opposing team in white.",
+    "transformer_42": "four football players in black in the rain with a football players in white.",
+    "joint_42": "four football players in black tackles a player in the rain.",
+    "ensemble": "four football players in black tackles a player in white in the rain."
+  },
+  {
+    "index": 1,
+    "pair_sha256": "db80ed78ed62d7492d8c6b726987819ff8acbe785c081f931c2c127347b6906f",
+    "category": "color",
+    "direction": "loss",
+    "reference_terms": {
+      "green": 1,
+      "white": 1
+    },
+    "single_hits": 2,
+    "ensemble_hits": 1,
+    "rnn_42": "a crowd of people are standing in front of a white building with a white shovel.",
+    "rnn_attention_42": "a brown, dog runs across the <unk> green grass in front of a white fence.",
+    "transformer_42": "a boston <unk> runs across the <unk> green grass in front of a white fence.",
+    "joint_42": "a boston terrier runs across saw green grass in front of a white fence.",
+    "ensemble": "a boston terrier runs across a white fence in front of a white fence."
+  },
+  {
+    "index": 687,
+    "pair_sha256": "81330830e0ebbfb7030b7626a1367fb626ce9a24e0f56afed11d4c113fa85f79",
+    "category": "color",
+    "direction": "loss",
+    "reference_terms": {
+      "orange": 1
+    },
+    "single_hits": 1,
+    "ensemble_hits": 0,
+    "rnn_42": "two men in orange vests are standing next to a large rock and <unk>.",
+    "rnn_attention_42": "two men in <unk> clothing and sandals stand next to a large reflective reflective sculpture.",
+    "transformer_42": "two men in <unk> clothing and sandals stand next to a large sculpture.",
+    "joint_42": "two men in dark orange outfits and sandals stand next to a large reflective sculpture.",
+    "ensemble": "two men in dark clothes and sandals stand next to a large reflective sculpture."
+  },
+  {
+    "index": 915,
+    "pair_sha256": "eaf72f7cf465a108e8314b43f79815a3be52b8177e51f9eaf46f35cb81433757",
+    "category": "color",
+    "direction": "loss",
+    "reference_terms": {
+      "blue": 1,
+      "black": 1,
+      "red": 1,
+      "white": 1
+    },
+    "single_hits": 4,
+    "ensemble_hits": 3,
+    "rnn_42": "a lone skier in blue and blue shorts playing with a white ball.",
+    "rnn_attention_42": "an african american boy in blue shorts, a black and red shirt and white sneakers plays tennis.",
+    "transformer_42": "an african american boy in blue shorts, a black and white sneakers playing tennis.",
+    "joint_42": "an african american boy in blue shorts, a black and red shirt, and white sneakers is playing tennis.",
+    "ensemble": "an african american boy in blue shorts, a black and red shirt, is playing tennis."
+  },
+  {
+    "index": 555,
+    "pair_sha256": "e4e34bd9b0035da652cbc858ae16c1795260978f4d5cd59c009d8567f760a313",
+    "category": "person",
+    "direction": "gain",
+    "reference_terms": {
+      "person": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a large crowd of people are sitting in a circle playing a game of instruments.",
+    "rnn_attention_42": "a large crowd of people are standing around instruments in a park, some playing instruments.",
+    "transformer_42": "a large crowd of people are standing around and some instruments at a park.",
+    "joint_42": "a large crowd is standing around and some instruments in a park.",
+    "ensemble": "a large crowd of people are standing around some instruments in a park."
+  },
+  {
+    "index": 725,
+    "pair_sha256": "f7c9f5fc67bafa31e4bbb75129a9800acff60f6c00b310c32cb3b54aae309331",
+    "category": "person",
+    "direction": "gain",
+    "reference_terms": {
+      "person": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a person wearing a red shirt and blue shorts is walking on a street in a green shirt.",
+    "rnn_attention_42": "a person is taking a picture of a red shirt and black pants is squatting over a large concrete.",
+    "transformer_42": "a person in an oriental wearing a red shirt and black pants crouches over a concrete handbag on the concrete.",
+    "joint_42": "an oriental view of a concrete in a red shirt and black pants squatting over a purse on the concrete.",
+    "ensemble": "an oriental person in a red shirt and black pants squatting over a purse on the concrete."
+  },
+  {
+    "index": 923,
+    "pair_sha256": "3cf6286f2de9480de09d09e717ac3dd7d5dc5b4f0166cad190ec5c27c1c4d949",
+    "category": "person",
+    "direction": "gain",
+    "reference_terms": {
+      "woman": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "the <unk> is looking at the camera in the middle of a street.",
+    "rnn_attention_42": "the gentleman is picking the picture with the woman in the blue shirt points to.",
+    "transformer_42": "the gentleman is showing the picture of the woman in the blue shirt points.",
+    "joint_42": "the gentleman in the blue shirt is showing the picture of him in the blue shirt.",
+    "ensemble": "the gentleman's scan the picture is showing the woman in the blue shirt."
+  },
+  {
+    "index": 934,
+    "pair_sha256": "22c9895a03865b3bfacbf7f3c61c7885519d7cc8a96becf58d355b91ac44eb4d",
+    "category": "person",
+    "direction": "loss",
+    "reference_terms": {
+      "boy": 1
+    },
+    "single_hits": 1,
+    "ensemble_hits": 0,
+    "rnn_42": "two soccer teams are playing soccer on the beach.",
+    "rnn_attention_42": "two football teams playing football in the sand.",
+    "transformer_42": "two football players play football in the sand.",
+    "joint_42": "two young boys are playing football in the sand.",
+    "ensemble": "two young teams playing football in the sand."
+  },
+  {
+    "index": 337,
+    "pair_sha256": "8fb3a9c849dd69d8e37afc39d2c40667424531997b403ae0b9439d9559f17d32",
+    "category": "object",
+    "direction": "gain",
+    "reference_terms": {
+      "car": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a girl in red and a blue dress is walking in a parking lot.",
+    "rnn_attention_42": "a girl in white and a green shirt walking past a blue <unk> wall.",
+    "transformer_42": "a girl in white and a green dress walking past a blue <unk>.",
+    "joint_42": "a girl in white and one in green walking past a blue autumn show.",
+    "ensemble": "a girl in white and one in green walk past a blue car show."
+  },
+  {
+    "index": 449,
+    "pair_sha256": "b7bbfb254eb9ec0dd95515cf3f3fea194e5dae87703b81b68f94b41017e4eadd",
+    "category": "object",
+    "direction": "gain",
+    "reference_terms": {
+      "bike": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "the little boy is wearing a helmet and is doing his work.",
+    "rnn_attention_42": "the little boy is learning down a father.",
+    "transformer_42": "the little boy is learning to his father ride.",
+    "joint_42": "the little boy learning with his father to ride.",
+    "ensemble": "the little boy learning with his father riding a bike."
+  },
+  {
+    "index": 953,
+    "pair_sha256": "0d17f54eb6aff9fae7fa1fee73aa2cd34a40de183a2ad86bd819c716841b29fb",
+    "category": "object",
+    "direction": "gain",
+    "reference_terms": {
+      "hat": 1
+    },
+    "single_hits": 0,
+    "ensemble_hits": 1,
+    "rnn_42": "a street performer with many people in the background are sitting down and talking to two people in the background.",
+    "rnn_attention_42": "a <unk> <unk> in full uniform is waving to the hat with his hat sitting in the background and looking at the canal.",
+    "transformer_42": "a military man in military uniform waves with his hat on and a canal with people sitting in the background looking at the canal.",
+    "joint_42": "a british gentleman in full military uniform waves to people with a cap sitting in the background looking at the canal.",
+    "ensemble": "a british gentleman in full military uniform waves to his hat while people sit in the background looking at the canal."
+  },
+  {
+    "index": 623,
+    "pair_sha256": "4b44bfd8d1ebdeec437542df4f739c9288168bc4bd6c227fe04f390a6f50231c",
+    "category": "object",
+    "direction": "loss",
+    "reference_terms": {
+      "bus": 1
+    },
+    "single_hits": 1,
+    "ensemble_hits": 0,
+    "rnn_42": "a man in a suit is holding a microphone on a sidewalk while others watch.",
+    "rnn_attention_42": "a man in a suit is holding a drink in a cup while he walks by a city bus outside.",
+    "transformer_42": "a man in a suit is holding a drink in a cup while walking on the sidewalk.",
+    "joint_42": "a man in a suit holds a drink in a cup while walking on the sidewalk past an urban bus.",
+    "ensemble": "a man in a suit holds a drink in a cup as he walks past a city sidewalk."
+  },
+  {
+    "index": 709,
+    "pair_sha256": "8c12fa28a4f3b727ffb23c311b1ff2b4787e6b71e551e61a031e4169a17b2ac7",
+    "category": "object",
+    "direction": "loss",
+    "reference_terms": {
+      "bike": 2
+    },
+    "single_hits": 2,
+    "ensemble_hits": 1,
+    "rnn_42": "four people riding on a motorcycle along a street with a large sign.",
+    "rnn_attention_42": "four people are riding bikes on a track next to a pile of horses.",
+    "transformer_42": "four people riding a bike on a trail next to a busy street.",
+    "joint_42": "four people riding bikes on a bike path next to a busy street.",
+    "ensemble": "four people are riding bikes on a path next to a lot of street."
+  },
+  {
+    "index": 876,
+    "pair_sha256": "2befc0f025f938add54765f1167f0d4dcc41fe6c11e71f2f5d0f3bec5107d76c",
+    "category": "object",
+    "direction": "loss",
+    "reference_terms": {
+      "shirt": 1
+    },
+    "single_hits": 1,
+    "ensemble_hits": 0,
+    "rnn_42": "a white man and a girl playing guitar for a picture.",
+    "rnn_attention_42": "a shirtless player is singing into a microphone while the drums plays drums.",
+    "transformer_42": "a <unk> without a shirt singing into a microphone while playing the drums.",
+    "joint_42": "a rock without a shirt is singing into a microphone while playing the drums.",
+    "ensemble": "a shirtless rocker is singing into a microphone while playing the drums."
+  }
+]

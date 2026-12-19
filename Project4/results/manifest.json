@@ -1,0 +1,36 @@
+{
+  "data": {
+    "direction": "de->en",
+    "split_sizes": {
+      "train": 29000,
+      "validation": 1014,
+      "test": 1000
+    },
+    "arrow_sha256": {
+      "test/data-00000-of-00001.arrow": "a0debc1d47e69a722c248a064abd8496c25e3cf715134ca83d99f26e75536406",
+      "train/data-00000-of-00001.arrow": "49dbca9b8be553ff53e1257999fbeedffa16e562329bd2ee001061768b7c21ba",
+      "validation/data-00000-of-00001.arrow": "9369fd2165afbdd6f3f51f8ba0e1f5dbcf11c7bdaf19d02870b427e0c497dad3"
+    },
+    "vocab_sizes": {
+      "de": 7881,
+      "en": 5948
+    },
+    "preprocessing": "lowercase; Unicode regex; min_freq=2; train vocabulary only"
+  },
+  "smoke": false,
+  "max_len": 60,
+  "plan": {
+    "suite": true,
+    "model": null,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "trials": 2,
+    "epochs": 20,
+    "batch_size": 64,
+    "patience": 5
+  },
+  "code_sha256": "1c6d8f64922a9cbe4cd9413433aa38e9461013985f54c33df28294f75458b406"
+}

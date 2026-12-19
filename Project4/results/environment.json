@@ -1,0 +1,7 @@
+{
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "torch": "2.3.0+cu121",
+  "platform": "Linux-5.4.0-182-generic-x86_64-with-glibc2.35",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti"
+}

@@ -1,0 +1,5 @@
+﻿stage,name,seed,run,initial_lr,best,valid_nll,original_valid_bleu,lr_changes,final_lr,selected
+base,rnn,42,runs/rnn_trial0_seed42/history.json,0.00100000,19,2.44297930,16.94545550,,0.00100000,True
+base,rnn,42,runs/rnn_trial1_seed42/history.json,0.00050000,20,2.50355824,15.72467814,,0.00050000,False
+base,transformer,42,runs/transformer_trial0_seed42/history.json,0.00050000,19,1.57878950,36.80305486,,0.00050000,False
+base,transformer,42,runs/transformer_trial1_seed42/history.json,0.00100000,17,1.57305857,37.70082981,,0.00100000,True

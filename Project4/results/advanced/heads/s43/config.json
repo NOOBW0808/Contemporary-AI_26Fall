@@ -1,0 +1,23 @@
+{
+  "model": {
+    "seed": 43,
+    "files": {
+      "epoch29.pt": "e61b2874c74cbe1ed7cd609e74ab63df0e9f63211c55bb7b713cd96565a1f8ea",
+      "epoch30.pt": "68bf55974649eb76a72f8b346a5a63122cb2a5dc9bbef3a63e00a184f74a0862",
+      "epoch31.pt": "9fc1b054a4e202d8edae6b2debc967a3b5c1f922c67f697a814d1f26737c9d0e",
+      "epoch32.pt": "d14e56fe0076f003da3d9ee32b35f7ef2fedf2b113387e495487f483f1292b47",
+      "epoch28.pt": "f735ef1d5d0d56975ad95ea0a59bec04971736b01aa750725a2ff859edf0acde"
+    },
+    "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c",
+    "digest": "a224f6167cb99fc0be69ebfa12c5dca01096cba882bc13b2a53b3fdfe0d212ca",
+    "tokenizer": {
+      "train": "c7faf1985efff829fe72039bbaae54171815b9f05a619282763933d57459f577",
+      "model": "13c4bcca967c285cf517d32339331e08b69dc7d9b66844ce4e0addcdefb76d4a"
+    }
+  },
+  "source": "9d53a597d72982075804544b60aacf9b821e3aea256a44e6fc95f71047ed4fee",
+  "decode_source": "f6ea30b06418b83b178ded43e29f4d184275d437068839669a79015f3d2b89de",
+  "torch": "2.3.0+cu121",
+  "device": "cuda",
+  "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c"
+}

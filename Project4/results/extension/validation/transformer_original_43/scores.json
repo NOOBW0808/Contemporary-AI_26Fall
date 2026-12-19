@@ -1,0 +1,67 @@
+{
+  "spec": {
+    "source": "f6ea30b06418b83b178ded43e29f4d184275d437068839669a79015f3d2b89de",
+    "family": "transformer",
+    "seeds": [
+      43
+    ],
+    "mode": "original",
+    "weights": [
+      {
+        "best.pt": "8bbd0600f786eb928f2de1002d070a4cc6208f66b8fbf0ac2d9da3a4fb9c0732"
+      }
+    ],
+    "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c"
+  },
+  "scores": {
+    "greedy": {
+      "BLEU-1": 67.69174311926602,
+      "BLEU-2": 54.977609178096785,
+      "BLEU-4": 36.8313698733798,
+      "ROUGE-L": 67.59803680187049,
+      "repeated_3gram": 93,
+      "unk_sentences": 213,
+      "length_ratio": 1.0252840695311911
+    },
+    "beam": {
+      "BLEU-1": 69.83913206135426,
+      "BLEU-2": 57.099943024201735,
+      "BLEU-4": 38.79560087307774,
+      "ROUGE-L": 68.81350038409619,
+      "repeated_3gram": 64,
+      "unk_sentences": 204,
+      "length_ratio": 1.0057190157272933
+    },
+    "lp0.6": {
+      "BLEU-1": 69.52782042253581,
+      "BLEU-2": 56.8424438340789,
+      "BLEU-4": 38.5857333231065,
+      "ROUGE-L": 68.6534329366651,
+      "repeated_3gram": 57,
+      "unk_sentences": 211,
+      "length_ratio": 0.990217473098051
+    },
+    "lp1.4": {
+      "BLEU-1": 69.12771439087231,
+      "BLEU-2": 56.48459874127937,
+      "BLEU-4": 38.3690677789831,
+      "ROUGE-L": 68.71332299728,
+      "repeated_3gram": 72,
+      "unk_sentences": 203,
+      "length_ratio": 1.0222740612536685
+    },
+    "mbr": {
+      "BLEU-1": 69.7471741346528,
+      "BLEU-2": 57.02796446301868,
+      "BLEU-4": 38.66935188038418,
+      "ROUGE-L": 68.90592758454031,
+      "repeated_3gram": 57,
+      "unk_sentences": 201,
+      "length_ratio": 0.9920234780645647
+    }
+  },
+  "seconds": {
+    "greedy": 1.3649961999617517,
+    "beam": 7.661624400061555
+  }
+}

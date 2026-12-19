@@ -1,0 +1,71 @@
+{
+  "spec": {
+    "source": "f6ea30b06418b83b178ded43e29f4d184275d437068839669a79015f3d2b89de",
+    "family": "joint",
+    "seeds": [
+      42
+    ],
+    "mode": "avg5",
+    "weights": [
+      {
+        "epoch25.pt": "2c24f8f0035201058f7dafb730460d78793eed1722ecaa84be5724c80eb928dc",
+        "epoch24.pt": "228c262d395b004c1517bd8caee6608af7eaf06895c884b3a0815aa1a3de36d7",
+        "epoch26.pt": "8d902c040a6033048eb892917254573bbcc17e6ef40fd38a34d4bbc76204270c",
+        "epoch32.pt": "9c2cd3b79dec3523677e36532c6752c458f76ee74e3ce05adac95d73ec2e6e58",
+        "epoch30.pt": "19c699a850111b254a9760b58816a77759b81eac6c9214c4d2c634483a71b09c"
+      }
+    ],
+    "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c"
+  },
+  "scores": {
+    "greedy": {
+      "BLEU-1": 72.04271144370301,
+      "BLEU-2": 60.104614137623706,
+      "BLEU-4": 42.528394331524574,
+      "ROUGE-L": 71.571559251911,
+      "repeated_3gram": 16,
+      "unk_sentences": 0,
+      "length_ratio": 0.9744149296410565
+    },
+    "beam": {
+      "BLEU-1": 72.79047889903845,
+      "BLEU-2": 61.10987285528146,
+      "BLEU-4": 43.82960087834653,
+      "ROUGE-L": 72.69148817384578,
+      "repeated_3gram": 18,
+      "unk_sentences": 0,
+      "length_ratio": 0.9689216645345775
+    },
+    "lp0.6": {
+      "BLEU-1": 72.32917918041986,
+      "BLEU-2": 60.719422047914854,
+      "BLEU-4": 43.53830502445855,
+      "ROUGE-L": 72.59636369532411,
+      "repeated_3gram": 13,
+      "unk_sentences": 0,
+      "length_ratio": 0.9575588832869291
+    },
+    "lp1.4": {
+      "BLEU-1": 73.45785314259939,
+      "BLEU-2": 61.70994565087926,
+      "BLEU-4": 44.19564552480159,
+      "ROUGE-L": 72.81138666498208,
+      "repeated_3gram": 23,
+      "unk_sentences": 0,
+      "length_ratio": 0.9845737075776958
+    },
+    "mbr": {
+      "BLEU-1": 72.68261350397782,
+      "BLEU-2": 61.0396958021439,
+      "BLEU-4": 43.81061716595679,
+      "ROUGE-L": 72.95872814674382,
+      "repeated_3gram": 14,
+      "unk_sentences": 0,
+      "length_ratio": 0.9598916397020092
+    }
+  },
+  "seconds": {
+    "greedy": 3.728473099996336,
+    "beam": 18.33936400001403
+  }
+}

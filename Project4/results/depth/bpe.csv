@@ -1,0 +1,3 @@
+﻿word_output,n,word_f1,bpe_f1,improved,contribution_to_mean
+with_unk,392,0.69815706,0.79565375,345,0.03821870
+without_unk,608,0.88120022,0.88469131,279,0.00212258

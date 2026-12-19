@@ -1,0 +1,15 @@
+{
+  "config": {
+    "model": "transformer",
+    "hidden": 256,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "seed": 44,
+    "epochs": 20,
+    "batch_size": 64,
+    "patience": 5,
+    "label_smoothing": 0.1,
+    "device": "cuda"
+  },
+  "history": null
+}

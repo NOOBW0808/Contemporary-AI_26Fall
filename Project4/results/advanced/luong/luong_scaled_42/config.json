@@ -1,0 +1,18 @@
+{
+  "name": "luong_scaled",
+  "seed": 42,
+  "batch": 256,
+  "warmup": 300,
+  "peak": 0.0015,
+  "epochs": 20,
+  "smoothing": 0.1,
+  "bf16": true,
+  "init": "9a13dd06da2eb7d101acdb01523208d82d91449f87bce28e87e39aa65933cc63",
+  "training": "c7faf1985efff829fe72039bbaae54171815b9f05a619282763933d57459f577",
+  "validation": "76710a55cdb1f51c7419c70ef482c828fd15e46532914402fa1e403bec060b4c",
+  "source": "013e4c3a85c063943fd965be98f2b5503e3a6a264d7bea7e2bdafab395ed2a10",
+  "script": "7d1c795196dc24517c8a49ee3928b878a53d5b9168708ddfd48a493dbb14ec96",
+  "torch": "2.3.0+cu121",
+  "device": "NVIDIA RTX A4000",
+  "parameters": 3243132
+}
