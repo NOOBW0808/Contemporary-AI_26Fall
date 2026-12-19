@@ -100,6 +100,8 @@ def summarize(records):
 
 
 def draw(output, rows, experiment, filename, title, methods, *, timing=False):
+    if not any(row["experiment"] == experiment for row in rows):
+        return
     lookup = {
         (row["scenario"], row["queries"], row["method"]): row
         for row in rows if row["experiment"] == experiment
@@ -131,7 +133,7 @@ def draw(output, rows, experiment, filename, title, methods, *, timing=False):
     (output / filename).write_text(svg, encoding="utf-8")
 
 
-def run(output, warmups, repeats):
+def run(output, warmups, repeats, studies=("tie_break", "bidirectional", "batch")):
     rng = random.Random(SEED)
     records = []
     inputs = {"maze": {}, "batch": {}}
@@ -148,10 +150,12 @@ def run(output, warmups, repeats):
         ("隔墙无解", blocked, (0, 0), (30, 30)),
     ]
     for name, grid, start, goal in maze_cases:
+        if "bidirectional" not in studies and ("tie_break" not in studies or name not in ("官方样例", "开放图", "交错墙")):
+            continue
         expected = astar(grid, start, goal).cost
         inputs["maze"][name] = {"grid": grid, "start": start, "goal": goal, "cost": expected}
         describe = partial(maze_metrics, grid, start, goal, expected)
-        if name in ("官方样例", "开放图", "交错墙"):
+        if "tie_break" in studies and name in ("官方样例", "开放图", "交错墙"):
             methods = {
                 f"{label}_{tie}": partial(astar, grid, start, goal, heuristic, tie_break=tie)
                 for label, heuristic in (("zero", zero_heuristic), ("manhattan", manhattan))
@@ -163,7 +167,8 @@ def run(output, warmups, repeats):
             "bidirectional_bfs": partial(bidirectional_bfs, grid, start, goal),
             "astar": partial(astar, grid, start, goal, manhattan),
         }
-        records.extend(measure("bidirectional", name, 1, methods, describe, rng, warmups, repeats))
+        if "bidirectional" in studies:
+            records.extend(measure("bidirectional", name, 1, methods, describe, rng, warmups, repeats))
 
     grid = random_weighted_grid(41, SEED)
     goal = (40, 40)
@@ -173,6 +178,8 @@ def run(output, warmups, repeats):
         "全图分散": random.Random(SEED + 1).sample(candidates, 64),
     }
     for name, starts in layouts.items():
+        if "batch" not in studies:
+            continue
         costs = [astar(grid, start, goal).cost for start in starts]
         inputs["batch"][name] = {"grid": grid, "goal": goal, "starts": starts, "costs": costs}
         for count in (1, 4, 16, 64):
@@ -191,7 +198,7 @@ def run(output, warmups, repeats):
     (output / "cases.json").write_text(json.dumps(inputs, ensure_ascii=False), encoding="utf-8")
     metadata = {
         "python": platform.python_version(), "os": platform.platform(), "processor": platform.processor(),
-        "seed": SEED, "warmups": warmups, "repeats": repeats, "neighbor_order": "up, left, right, down",
+        "seed": SEED, "warmups": warmups, "repeats": repeats, "studies": list(studies), "neighbor_order": "up, left, right, down",
         "timing": "input validation once per method call, preparation, search, and all returned paths",
         "excluded": "map generation, answer oracle, per-round validation, and CSV/SVG output",
         "expanded": "nodes whose successors are scanned, counting both sides for bidirectional BFS",
@@ -221,10 +228,12 @@ def main():
     parser.add_argument("--warmups", type=int, default=3)
     parser.add_argument("--repeats", type=int, default=21)
     parser.add_argument("--output", type=Path, default=REPRODUCED / "path_extensions")
+    parser.add_argument("--studies", nargs="+", choices=("tie_break", "bidirectional", "batch"),
+                        default=["tie_break", "bidirectional", "batch"])
     args = parser.parse_args()
     if args.warmups < 0 or args.repeats < 1:
         parser.error("warmups 必须非负，repeats 必须为正")
-    run(args.output, args.warmups, args.repeats)
+    run(args.output, args.warmups, args.repeats, args.studies)
 
 
 if __name__ == "__main__":

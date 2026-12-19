@@ -68,10 +68,14 @@ def search_variant(
     tt_policy: str = "all",
     tt_move_first: bool = True,
     root_trace: Optional[list[dict]] = None,
+    root_order: Optional[str] = None,
+    internal_order: Optional[str] = None,
 ) -> VariantResult:
     """对任意宝藏规模搜索未来收益。消融模式只过滤读取，所有表项照常写入。
 
     root_trace 记录各首步在实际窗口下的返回值，截断值不能当作精确首步值。
+    root_order / internal_order 可分别覆盖根与内部顺序，供控制变量实验使用。
+    不传覆盖值时沿用变体原来的排序与缓存行为。
     """
     if variant_name not in BASELINES and variant_name not in VARIANTS:
         raise ValueError(f"unknown variant: {variant_name}")
@@ -79,6 +83,8 @@ def search_variant(
         raise ValueError("depth must be between zero and the number of targets")
     if tt_policy not in ("all", "write_only", "exact", "bounds"):
         raise ValueError("unknown transposition-table policy")
+    if any(order not in (None, "input", "greedy") for order in (root_order, internal_order)):
+        raise ValueError("ordering must be input or greedy")
     if depth == 0 or not names:
         return VariantResult(None, 0, VariantStats(calls=1, leaves=1))
     config = BASELINES[variant_name] if variant_name in BASELINES else VARIANTS[variant_name]
@@ -86,6 +92,8 @@ def search_variant(
     use_tt = bool(config["tt"])
     use_pvs = bool(config["pvs"])
     ordering = str(config["ordering"])
+    root_order = ordering if root_order is None else root_order
+    internal_order = ordering if internal_order is None else internal_order
     stats = VariantStats(calls=1)
     table: dict[tuple[str, str, tuple[str, ...], bool, int], TTEntry] = {}
 
@@ -139,7 +147,7 @@ def search_variant(
         actor_position = position_a if maximizing else position_b
         move_list = [(target, gain_at(actor_position, target)) for target in remaining]
         started_order = time.perf_counter_ns()
-        if ordering == "greedy":
+        if internal_order == "greedy":
             move_list.sort(key=lambda action: (-action[1], action[0]))
         if tt_move_first and cached is not None and cached.best_target is not None:
             cached_move = next((action for action in move_list if action[0] == cached.best_target), None)
@@ -205,7 +213,7 @@ def search_variant(
 
     root_moves = [(target, gain_at(start_a, target)) for target in names]
     started_order = time.perf_counter_ns()
-    if ordering == "greedy":
+    if root_order == "greedy":
         root_moves.sort(key=lambda action: (-action[1], action[0]))
     stats.ordering_ns += time.perf_counter_ns() - started_order
     best_value = -math.inf

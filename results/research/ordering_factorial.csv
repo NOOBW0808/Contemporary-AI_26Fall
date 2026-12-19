@@ -1,0 +1,13 @@
+﻿case,T1,T2,T3,T4,depth,root_order,internal_order,best_target,value,calls,T1_calls,T2_calls,T3_calls,T4_calls
+course,9,6,7,7,4,input,input,T3,3,47,14,14,12,6
+course,9,6,7,7,4,greedy,input,T3,3,39,6,14,12,6
+course,9,6,7,7,4,input,greedy,T3,3,43,12,12,12,6
+course,9,6,7,7,4,greedy,greedy,T3,3,37,6,12,12,6
+counterexample,11,5,1,10,4,input,input,T2,5,41,14,14,6,6
+counterexample,11,5,1,10,4,greedy,input,T2,5,44,11,14,6,12
+counterexample,11,5,1,10,4,input,greedy,T2,5,41,14,14,6,6
+counterexample,11,5,1,10,4,greedy,greedy,T2,5,47,14,14,6,12
+value044,18,15,3,20,4,input,input,T2,14,41,14,14,6,6
+value044,18,15,3,20,4,greedy,input,T2,14,41,6,14,6,14
+value044,18,15,3,20,4,input,greedy,T2,14,43,14,16,6,6
+value044,18,15,3,20,4,greedy,greedy,T2,14,43,6,16,6,14

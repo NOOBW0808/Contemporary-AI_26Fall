@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}</style>
+<circle cx="110" cy="25" r="6" fill="#186393"/>
+<text x="128" y="31" text-anchor="start" font-size="18" fill="#1a3549">开放</text>
+<circle cx="230" cy="25" r="6" fill="#bf541f"/>
+<text x="248" y="31" text-anchor="start" font-size="18" fill="#1a3549">隔墙</text>
+<circle cx="350" cy="25" r="6" fill="#178173"/>
+<text x="368" y="31" text-anchor="start" font-size="18" fill="#1a3549">加权</text>
+<text x="930" y="31" text-anchor="end" font-size="18" fill="#506678">纯排序耗时 / 排序加表耗时</text>
+<path d="M110.0,48 L110.0,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="110.0" y="276" text-anchor="middle" font-size="16" fill="#506678">0.7×</text>
+<path d="M200.55555555555563,48 L200.55555555555563,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="200.55555555555563" y="276" text-anchor="middle" font-size="16" fill="#506678">0.8×</text>
+<path d="M291.11111111111114,48 L291.11111111111114,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="291.11111111111114" y="276" text-anchor="middle" font-size="16" fill="#506678">0.9×</text>
+<path d="M381.6666666666667,48 L381.6666666666667,247" stroke="#506678" stroke-width="1.5"/>
+<text x="381.6666666666667" y="276" text-anchor="middle" font-size="16" fill="#506678">1×</text>
+<path d="M472.2222222222223,48 L472.2222222222223,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="472.2222222222223" y="276" text-anchor="middle" font-size="16" fill="#506678">1.1×</text>
+<path d="M562.7777777777777,48 L562.7777777777777,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="562.7777777777777" y="276" text-anchor="middle" font-size="16" fill="#506678">1.2×</text>
+<path d="M653.3333333333334,48 L653.3333333333334,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="653.3333333333334" y="276" text-anchor="middle" font-size="16" fill="#506678">1.3×</text>
+<path d="M743.8888888888888,48 L743.8888888888888,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="743.8888888888888" y="276" text-anchor="middle" font-size="16" fill="#506678">1.4×</text>
+<path d="M834.4444444444443,48 L834.4444444444443,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="834.4444444444443" y="276" text-anchor="middle" font-size="16" fill="#506678">1.5×</text>
+<path d="M925.0,48 L925.0,247" stroke="#e2e8ef" stroke-width="1.5"/>
+<text x="925.0" y="276" text-anchor="middle" font-size="16" fill="#506678">1.6×</text>
+<text x="76" y="87" text-anchor="end" font-size="18" fill="#1a3549">H=4</text>
+<circle cx="207.4165062098624" cy="81" r="4.7" fill="#bf541f"/>
+<circle cx="248.75145969782875" cy="81" r="4.7" fill="#178173"/>
+<circle cx="251.40825711635804" cy="91" r="4.7" fill="#bf541f"/>
+<circle cx="263.5289745329528" cy="81" r="4.7" fill="#186393"/>
+<circle cx="263.817498230588" cy="91" r="4.7" fill="#186393"/>
+<circle cx="279.72502198865897" cy="81" r="4.7" fill="#178173"/>
+<circle cx="288.83957473205146" cy="91" r="4.7" fill="#178173"/>
+<circle cx="288.9743776894187" cy="71" r="4.7" fill="#bf541f"/>
+<circle cx="294.80297958858716" cy="81" r="4.7" fill="#186393"/>
+<circle cx="313.331178749179" cy="81" r="4.7" fill="#bf541f"/>
+<circle cx="323.88957670234754" cy="81" r="4.7" fill="#186393"/>
+<circle cx="328.54298611708145" cy="91" r="4.7" fill="#178173"/>
+<text x="76" y="152" text-anchor="end" font-size="18" fill="#1a3549">H=6</text>
+<circle cx="311.1886741640061" cy="146" r="4.7" fill="#178173"/>
+<circle cx="318.75983821284444" cy="156" r="4.7" fill="#186393"/>
+<circle cx="320.66094842770934" cy="136" r="4.7" fill="#186393"/>
+<circle cx="332.56975554971143" cy="146" r="4.7" fill="#186393"/>
+<circle cx="339.19948505407524" cy="156" r="4.7" fill="#178173"/>
+<circle cx="352.09046744487136" cy="146" r="4.7" fill="#178173"/>
+<circle cx="366.5816486586846" cy="146" r="4.7" fill="#bf541f"/>
+<circle cx="381.1956281553672" cy="146" r="4.7" fill="#bf541f"/>
+<circle cx="382.1001662346938" cy="156" r="4.7" fill="#186393"/>
+<circle cx="394.4806027665741" cy="146" r="4.7" fill="#bf541f"/>
+<circle cx="411.4045684100952" cy="146" r="4.7" fill="#178173"/>
+<circle cx="487.08135641729274" cy="146" r="4.7" fill="#bf541f"/>
+<text x="76" y="217" text-anchor="end" font-size="18" fill="#1a3549">H=8</text>
+<circle cx="479.0671232548604" cy="211" r="4.7" fill="#186393"/>
+<circle cx="543.8958397316453" cy="211" r="4.7" fill="#186393"/>
+<circle cx="546.0610548359067" cy="221" r="4.7" fill="#bf541f"/>
+<circle cx="554.3827783301183" cy="211" r="4.7" fill="#186393"/>
+<circle cx="649.9571958247093" cy="211" r="4.7" fill="#178173"/>
+<circle cx="651.3105933217147" cy="221" r="4.7" fill="#bf541f"/>
+<circle cx="677.0548719362562" cy="211" r="4.7" fill="#178173"/>
+<circle cx="682.4449307038776" cy="221" r="4.7" fill="#178173"/>
+<circle cx="688.9196973274778" cy="211" r="4.7" fill="#bf541f"/>
+<circle cx="787.4828214148498" cy="211" r="4.7" fill="#186393"/>
+<circle cx="817.0512868602816" cy="211" r="4.7" fill="#178173"/>
+<circle cx="848.7231286026874" cy="211" r="4.7" fill="#bf541f"/>
+</svg>

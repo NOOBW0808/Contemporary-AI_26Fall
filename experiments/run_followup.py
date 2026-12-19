@@ -114,11 +114,13 @@ def paired(methods, run, rng, warmups, repeats):
                 yield method, result, dict(round=rnd, execution_order=pos, ns=elapsed)
 
 
-def measure_game(case, n, depth, ablation, warmups, repeats):
+def measure_game(case, n, depth, ablation, warmups, repeats, primary_only=False):
     names = list(case["values"])[:n]
     values, distances = case["values"], case["distances"]
     roots = root_values(names, values, distances, depth)
     methods = ABLATIONS if ablation else {v: (v, "all") for v in [*BASELINES, *VARIANTS]}
+    if not ablation and primary_only:
+        methods = {v: methods[v] for v in ("Alpha-Beta", GREEDY, SELECTED)}
     rng = random.Random(case["seed"] * 1000 + n * 100 + depth * 10 + int(ablation))
 
     def solve(label):
@@ -220,6 +222,11 @@ def main():
     parser.add_argument("--output", type=Path, default=REPRODUCED/"followup")
     parser.add_argument("--warmups", type=int, default=2)
     parser.add_argument("--repeats", type=int, default=11)
+    parser.add_argument("--studies", nargs="+", choices=("heldout", "ablation", "paths", "values"),
+                        default=["heldout", "ablation", "paths", "values"],
+                        help="选择采集组，报告正文默认只需 heldout ablation values")
+    parser.add_argument("--methods", choices=("all", "primary"), default="all",
+                        help="primary 在独立布局上只比较原顺序、收益排序和排序加表")
     args = parser.parse_args()
     if args.repeats < 3 or args.warmups < 0:
         parser.error("need >=3 repeats and >=0 warmups")
@@ -230,21 +237,27 @@ def main():
     files = [Path(__file__), *(ALGORITHMS/f for f in ("variants.py", "grid_search.py", "question2.py", "question4.py"))]
     save(output/"metadata.json", dict(seed=SEED, warmups=args.warmups, repeats=args.repeats,
          python=platform.python_version(), platform=platform.platform(), source_hashes=source_hashes(*files),
-         selected=SELECTED, baseline=GREEDY, timer="perf_counter_ns", ablation_move_first=False,
+         studies=args.studies, methods=args.methods, selected=SELECTED, baseline=GREEDY, timer="perf_counter_ns", ablation_move_first=False,
          game_timing="Fresh table, ordering and stats included. Matrix and validation excluded.",
          path_timing="Shared input checks, preparation and path recovery included. Validation excluded."))
     records = {k: [] for k in ("heldout", "ablation", "heldout_raw", "ablation_raw", "paths_raw")}
     for case in cases:
         for study, n, depth in (("heldout", 8, 4), ("heldout", 8, 6), ("heldout", 8, 8),
                                 ("ablation", 6, 6), ("ablation", 8, 8)):
-            raw, summary = measure_game(case, n, depth, study == "ablation", args.warmups, args.repeats)
+            if study not in args.studies:
+                continue
+            raw, summary = measure_game(case, n, depth, study == "ablation", args.warmups, args.repeats,
+                                        primary_only=args.methods == "primary")
             records[study].extend(summary)
             records[study+"_raw"].extend(raw)
-        records["paths_raw"].extend(measure_paths(case, args.warmups, args.repeats))
+        if "paths" in args.studies:
+            records["paths_raw"].extend(measure_paths(case, args.warmups, args.repeats))
         print(case["seed"], case["kind"], "passed", flush=True)
     for key, rows in records.items():
-        write_csv(output/(key+".csv"), rows)
-    value_study(output)
+        if rows:
+            write_csv(output/(key+".csv"), rows)
+    if "values" in args.studies:
+        value_study(output)
     print("All comparisons verified:", output)
 
 
