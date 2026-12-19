@@ -1,0 +1,19 @@
+{
+  "data_dir": "data/cifar-10-batches-py",
+  "output_dir": "results/results_20261202_185005_381588",
+  "epochs": 20,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "val_per_class": 500,
+  "seed": 42,
+  "num_workers": 0,
+  "device": "auto",
+  "dropout": 0.5,
+  "weight_decay": 0.0001,
+  "augmentation": "both",
+  "validation_only": false,
+  "scheduler": "cosine",
+  "min_lr": 1e-05,
+  "conv_layers": 8,
+  "initialization": "auto"
+}

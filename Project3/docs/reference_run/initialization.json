@@ -1,0 +1,6 @@
+{
+  "requested": "auto",
+  "resolved": "kaiming",
+  "convolution_and_hidden_linear": "Kaiming normal, fan_in, ReLU; zero bias",
+  "output_linear": "Xavier uniform; zero bias"
+}

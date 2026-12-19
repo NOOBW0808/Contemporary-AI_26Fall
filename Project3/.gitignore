@@ -1,0 +1,44 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset (keep instructions)
+/data/*
+!/data/README.md
+cifar-10-batches-py/
+CIFAR-10数据集/
+data_batch_*
+test_batch
+batches.meta
+*.tar.gz
+*.zip
+
+# Weights, arrays and generated outputs
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+/results*/
+/validation_comparison/
+/gradcam_atlas*/
+/evaluation/
+/tmp/
+*.log

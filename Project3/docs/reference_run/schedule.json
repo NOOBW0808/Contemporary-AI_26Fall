@@ -1,0 +1,8 @@
+{
+  "name": "cosine",
+  "initial_lr": 0.001,
+  "minimum_lr": 1e-05,
+  "T_max": 20,
+  "step_timing": "after each training epoch; history records the lr actually used in that epoch",
+  "refit_policy": "recreate the same schedule and replay its prefix up to selected_epoch"
+}
