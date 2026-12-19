@@ -1,0 +1,40 @@
+{
+  "python": "3.14.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "warmups_per_algorithm_per_scenario": 3,
+  "paired_rounds_per_scenario": 25,
+  "batches": 3,
+  "total_measured_searches": 2625,
+  "round_seed_formula": "20261209 + treasure_count * 100 + depth + batch * 10000 (batch starts at 1)",
+  "timer_includes": "move generation, sorting, recursive search, fresh TT maintenance and instrumentation",
+  "timer_excludes": "distance precomputation, CSV, plotting, reporting",
+  "source_sha256": {
+    "variants.py": "f94e5d375d7b620eb37dfd73c1636dc5254f2723098ce50f5754b93b342b4c51",
+    "search_lab.py": "571577bc1d241e000c57dc08ca7ff5f459d322029bb49ea0ee4fe9aaa89f8a6d",
+    "run_extensions.py": "f1191db219a9a2ec9f60b0dec64c6c9a1152bbc350b5868266cd3809a31704ef"
+  },
+  "scenarios": [
+    "4宝藏/H=4",
+    "6宝藏/H=4",
+    "6宝藏/H=6",
+    "8宝藏/H=6",
+    "8宝藏/H=8"
+  ],
+  "variant_definitions": {
+    "baselines": [
+      "Minimax",
+      "Alpha-Beta"
+    ],
+    "optimization_variants": [
+      "收益排序 Alpha-Beta",
+      "未来增量缓存 Minimax",
+      "置换表 Alpha-Beta",
+      "收益排序+置换表",
+      "排序+置换表+PVS"
+    ]
+  },
+  "selection_rule": "all values must match Minimax, then maximize the geometric mean of paired per-round speedups across all scenario-round pairs",
+  "bootstrap": "95% percentile interval, resampling scenario clusters; 1000 replicates",
+  "selected_variant": "收益排序+置换表"
+}

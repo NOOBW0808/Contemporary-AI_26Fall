@@ -1,0 +1,4 @@
+﻿depth,layouts,off_median_calls,table_median_calls,table_move_first_median_calls,table_paired_speedup,table_faster_layouts,table_move_first_paired_speedup,table_move_first_faster_layouts
+4,12,169.0,169.0,169.0,0.8800277665973575,0,0.9852307482402091,6
+6,12,888.0,721.0,721.0,1.0159081245432606,6,0.9902363629304605,6
+8,12,2322.0,1260.5,1256.0,1.4241838235376536,12,0.9663755989078602,2

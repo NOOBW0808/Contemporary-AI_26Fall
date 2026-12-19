@@ -1,0 +1,48 @@
+{
+  "measurement_started_at": "2026-12-10T12:09:47.924+08:00",
+  "measurement_ended_at": "2026-12-10T12:09:47.926+08:00",
+  "timezone": "UTC+08:00",
+  "python": "3.14.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "seed": 20261210,
+  "warmups_per_case": 2,
+  "paired_rounds": 15,
+  "cases_per_round": 4,
+  "round_order": "random shuffle of all four case/heuristic combinations, using Python random.Random(seed)",
+  "timer": "time.perf_counter_ns",
+  "timer_includes": "heuristic selection and preparation (weighted safe lower-bound scan), A* input validation, search, path reconstruction",
+  "timer_excludes": "one-time grid parsing, post-search path/optimal-cost validation, CSV/JSON writing",
+  "weighted_non_goal_minimum": 1,
+  "weighted_goal_entry_cost": 0,
+  "neighbor_order": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "astar_tie_break": "(f, h, insertion_sequence)",
+  "metrics": {
+    "expanded": "valid popped non-goal nodes expanded",
+    "generated": "successful heap insertions, including start",
+    "popped": "heap removals, including target and stale entries",
+    "iqr_ms": "Q3 minus Q1; inclusive quartiles"
+  },
+  "validation": "each run: expected optimal cost 7, valid endpoints, passable cells, 4-neighbor steps and sum of entry costs",
+  "sha256": {
+    "search_lab.py": "571577bc1d241e000c57dc08ca7ff5f459d322029bb49ea0ee4fe9aaa89f8a6d",
+    "measure_samples.py": "8d36b03857309484a8095f2347c4eb01036858c3a4d505a861843dccc7d1f594"
+  }
+}

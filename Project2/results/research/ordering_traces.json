@@ -1,0 +1,416 @@
+{
+  "course": {
+    "input/input": [
+      {
+        "target": "T1",
+        "gain": -1,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": -5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 2,
+        "calls": 14,
+        "alpha_in": -5,
+        "returned": 1,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -1,
+        "calls": 12,
+        "alpha_in": 1,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T4",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 3,
+        "returned": -1,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/input": [
+      {
+        "target": "T2",
+        "gain": 2,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 1,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 1,
+        "returned": 1,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T3",
+        "gain": -1,
+        "calls": 12,
+        "alpha_in": 1,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T4",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 3,
+        "returned": -1,
+        "bound": "UPPER"
+      }
+    ],
+    "input/greedy": [
+      {
+        "target": "T1",
+        "gain": -1,
+        "calls": 12,
+        "alpha_in": null,
+        "returned": -5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 2,
+        "calls": 12,
+        "alpha_in": -5,
+        "returned": 1,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -1,
+        "calls": 12,
+        "alpha_in": 1,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T4",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 3,
+        "returned": -7,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/greedy": [
+      {
+        "target": "T2",
+        "gain": 2,
+        "calls": 12,
+        "alpha_in": null,
+        "returned": 1,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 1,
+        "returned": -5,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T3",
+        "gain": -1,
+        "calls": 12,
+        "alpha_in": 1,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T4",
+        "gain": -1,
+        "calls": 6,
+        "alpha_in": 3,
+        "returned": -7,
+        "bound": "UPPER"
+      }
+    ]
+  },
+  "counterexample": {
+    "input/input": [
+      {
+        "target": "T1",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": 3,
+        "returned": 5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -7,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": -5,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T4",
+        "gain": 2,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": 3,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/input": [
+      {
+        "target": "T4",
+        "gain": 2,
+        "calls": 12,
+        "alpha_in": null,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": 1,
+        "calls": 11,
+        "alpha_in": 3,
+        "returned": 3,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T2",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": 3,
+        "returned": 5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -7,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": -5,
+        "bound": "UPPER"
+      }
+    ],
+    "input/greedy": [
+      {
+        "target": "T1",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": 3,
+        "returned": 5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -7,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": -5,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T4",
+        "gain": 2,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": 3,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/greedy": [
+      {
+        "target": "T4",
+        "gain": 2,
+        "calls": 12,
+        "alpha_in": null,
+        "returned": 3,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": 3,
+        "returned": 3,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T2",
+        "gain": 1,
+        "calls": 14,
+        "alpha_in": 3,
+        "returned": 5,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -7,
+        "calls": 6,
+        "alpha_in": 5,
+        "returned": -5,
+        "bound": "UPPER"
+      }
+    ]
+  },
+  "value044": {
+    "input/input": [
+      {
+        "target": "T1",
+        "gain": 8,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 8,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 11,
+        "calls": 14,
+        "alpha_in": 8,
+        "returned": 14,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -5,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": -10,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T4",
+        "gain": 12,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": 14,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/input": [
+      {
+        "target": "T4",
+        "gain": 12,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 10,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 11,
+        "calls": 14,
+        "alpha_in": 10,
+        "returned": 14,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": 8,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": 12,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T3",
+        "gain": -5,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": -10,
+        "bound": "UPPER"
+      }
+    ],
+    "input/greedy": [
+      {
+        "target": "T1",
+        "gain": 8,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 8,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 11,
+        "calls": 16,
+        "alpha_in": 8,
+        "returned": 14,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T3",
+        "gain": -5,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": -10,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T4",
+        "gain": 12,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": 14,
+        "bound": "UPPER"
+      }
+    ],
+    "greedy/greedy": [
+      {
+        "target": "T4",
+        "gain": 12,
+        "calls": 14,
+        "alpha_in": null,
+        "returned": 10,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T2",
+        "gain": 11,
+        "calls": 16,
+        "alpha_in": 10,
+        "returned": 14,
+        "bound": "EXACT"
+      },
+      {
+        "target": "T1",
+        "gain": 8,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": 10,
+        "bound": "UPPER"
+      },
+      {
+        "target": "T3",
+        "gain": -5,
+        "calls": 6,
+        "alpha_in": 14,
+        "returned": -10,
+        "bound": "UPPER"
+      }
+    ]
+  }
+}

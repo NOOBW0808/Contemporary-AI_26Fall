@@ -1,0 +1,20 @@
+{
+  "seed": 20261218,
+  "warmups": 2,
+  "repeats": 11,
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_hashes": {
+    "run_followup.py": "8e3d3208c43c4ccad342f6578eab1e382b38f6d02fe1f0fdf329b65c707fb7fd",
+    "variants.py": "4a42a4e9345a8e6191568d227e29687796937862fe87f93b2c1bb5cc5f3e75ce",
+    "grid_search.py": "b368edffbc4a374070b357a800c572cada61c482d7514ba89ef956ac5409ce0f",
+    "question2.py": "1fbdfad8fbcacc8a4f4e949260d9814ae349700345987a6c7a027a0c78d41d7c",
+    "question4.py": "4d68d7904c4f8ce1d96657f9ef3f45b70499422334754ca72b7eb7f45298b036"
+  },
+  "selected": "收益排序+置换表",
+  "baseline": "收益排序 Alpha-Beta",
+  "timer": "perf_counter_ns",
+  "ablation_move_first": false,
+  "game_timing": "Fresh table, ordering and stats included. Matrix and validation excluded.",
+  "path_timing": "Shared input checks, preparation and path recovery included. Validation excluded."
+}

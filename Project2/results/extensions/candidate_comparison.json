@@ -1,0 +1,20 @@
+{
+  "baseline": "收益排序 Alpha-Beta",
+  "candidate": "收益排序+置换表",
+  "metric": "geometric mean of per-round baseline elapsed_ns / candidate elapsed_ns",
+  "paired_samples": 375,
+  "geometric_speedup": 1.0179642338121486,
+  "bootstrap_95ci_low": 0.8630412691094961,
+  "bootstrap_95ci_high": 1.287075106549773,
+  "bootstrap": "1000 scene-cluster resamples, sorted scenarios, seed 42017; percentile indices 25 and 975",
+  "per_scene_geometric_speedup": {
+    "4宝藏/H=4": 0.8376105409333098,
+    "6宝藏/H=4": 0.8608050139552711,
+    "6宝藏/H=6": 0.9210092095089147,
+    "8宝藏/H=6": 1.0426059999284083,
+    "8宝藏/H=8": 1.5788158649637392
+  },
+  "interpretation": "Fixed scenarios only; interval includes 1. No demonstrated general superiority.",
+  "source": "submission/results/extensions/raw_rounds.csv",
+  "source_sha256": "8c7176b20fba8524da29f3d24bb47ad961ed449836cae5ebdbabdf5769cc8da5"
+}

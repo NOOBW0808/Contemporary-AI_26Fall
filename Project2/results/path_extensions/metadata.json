@@ -1,0 +1,18 @@
+{
+  "python": "3.14.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "seed": 20261212,
+  "warmups": 3,
+  "repeats": 21,
+  "neighbor_order": "up, left, right, down",
+  "timing": "input validation once per method call, preparation, search, and all returned paths",
+  "excluded": "map generation, answer oracle, per-round validation, and CSV/SVG output",
+  "expanded": "nodes whose successors are scanned, counting both sides for bidirectional BFS",
+  "peak_frontier": "maximum stored queue or heap entries, sum of both queues for bidirectional BFS",
+  "source_sha256": {
+    "search_lab.py": "88adafeaf7b3724343e674ea1f0e789222fc7022cfad7f2110180b7e7d000a53",
+    "path_search.py": "2dd116fe237a0b1f8d05183cf707cdb642d2c300116f31cfa4604cdcba87e9fe",
+    "run_path_experiments.py": "b6079c29630085186489a72259d343175d64c7b28ca3552158ff9952b870e1ec"
+  }
+}

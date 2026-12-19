@@ -1,0 +1,5 @@
+{
+  "variant": "收益排序+置换表",
+  "selection_metric": "paired geometric mean speedup",
+  "results": "variant_summary.csv"
+}

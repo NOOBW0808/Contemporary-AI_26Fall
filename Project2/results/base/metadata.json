@@ -1,0 +1,37 @@
+{
+  "python": "3.14.7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "seed": 20261209,
+  "repeats": 15,
+  "warmups": 2,
+  "neighbor_order": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "astar_tie_break": "(f, h, insertion_sequence)",
+  "astar_timer_includes": "heuristic preparation, input validation, search, path reconstruction",
+  "game_timer_includes": "move generation, ordering, recursive search, instrumentation",
+  "game_timer_excludes": "distance-matrix preprocessing, output and visualization",
+  "sorting_timer_scope": "order selection / reverse / sorted; excludes common legal-action generation",
+  "metrics": {
+    "expanded": "valid popped non-goal nodes expanded",
+    "generated": "successful heap insertions, including start",
+    "calls": "recursive calls including root and leaves",
+    "pruned_children": "immediate child branches skipped, not all descendants"
+  }
+}

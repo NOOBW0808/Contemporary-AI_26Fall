@@ -1,0 +1,967 @@
+﻿experiment,scenario,queries,method,round,order,elapsed_ns,costs,unreachable,expanded,generated,peak_frontier
+tie_break,官方样例,1,zero_fifo,1,1,34400,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,1,2,21700,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,1,3,33500,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,1,4,31300,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_fifo,2,1,38100,[7],0,13,16,3
+tie_break,官方样例,1,zero_small_h,2,2,34400,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,2,3,21900,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,2,4,32600,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,3,1,35900,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,3,2,33200,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,3,3,21100,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,3,4,31700,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,4,1,35100,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,4,2,32600,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,4,3,21100,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,4,4,31900,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,5,1,34800,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,5,2,21700,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,5,3,30500,[7],0,13,16,3
+tie_break,官方样例,1,zero_small_h,5,4,42400,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,6,1,33000,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,6,2,32600,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,6,3,32100,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,6,4,21100,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,7,1,35000,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,7,2,32000,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,7,3,31300,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,7,4,20500,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,8,1,34100,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,8,2,32100,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,8,3,31300,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,8,4,20500,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_small_h,9,1,22600,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,9,2,33000,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,9,3,32200,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,9,4,30900,[7],0,13,16,3
+tie_break,官方样例,1,zero_small_h,10,1,34800,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,10,2,21100,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,10,3,30400,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,10,4,31400,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,11,1,23300,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,11,2,31900,[7],0,13,16,3
+tie_break,官方样例,1,zero_small_h,11,3,31300,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,11,4,33200,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,12,1,22800,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,12,2,30300,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,12,3,31400,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,12,4,31200,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,13,1,34700,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,13,2,31400,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,13,3,20700,[7],0,7,11,4
+tie_break,官方样例,1,zero_fifo,13,4,32600,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,14,1,33400,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,14,2,21900,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,14,3,32400,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,14,4,32200,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,15,1,34800,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,15,2,31200,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,15,3,20800,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,15,4,32200,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,16,1,35400,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,16,2,32900,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,16,3,20700,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,16,4,30500,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,17,1,23600,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,17,2,33500,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,17,3,33100,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,17,4,32300,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,18,1,35600,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,18,2,31400,[7],0,13,16,3
+tie_break,官方样例,1,manhattan_small_h,18,3,21000,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,18,4,41000,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_fifo,19,1,33200,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,19,2,32200,[7],0,15,17,3
+tie_break,官方样例,1,zero_small_h,19,3,31400,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,19,4,20200,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,20,1,32400,[7],0,13,16,3
+tie_break,官方样例,1,zero_fifo,20,2,31800,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,20,3,22100,[7],0,7,11,4
+tie_break,官方样例,1,zero_small_h,20,4,31600,[7],0,15,17,3
+tie_break,官方样例,1,manhattan_small_h,21,1,22600,[7],0,7,11,4
+tie_break,官方样例,1,manhattan_fifo,21,2,31100,[7],0,13,16,3
+tie_break,官方样例,1,zero_small_h,21,3,32300,[7],0,15,17,3
+tie_break,官方样例,1,zero_fifo,21,4,31400,[7],0,15,17,3
+bidirectional,官方样例,1,bfs,1,1,33300,[7],0,15,17,3
+bidirectional,官方样例,1,astar,1,2,23000,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,1,3,35100,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,2,1,32300,[7],0,15,17,3
+bidirectional,官方样例,1,astar,2,2,24400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,2,3,35800,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,3,1,32400,[7],0,15,17,3
+bidirectional,官方样例,1,astar,3,2,24400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,3,3,34800,[7],0,12,18,6
+bidirectional,官方样例,1,astar,4,1,25400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,4,2,36100,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,4,3,30400,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,5,1,36200,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,5,2,30700,[7],0,15,17,3
+bidirectional,官方样例,1,astar,5,3,303100,[7],0,7,11,4
+bidirectional,官方样例,1,astar,6,1,26400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,6,2,37200,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,6,3,30500,[7],0,15,17,3
+bidirectional,官方样例,1,astar,7,1,25200,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,7,2,36100,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,7,3,30000,[7],0,15,17,3
+bidirectional,官方样例,1,astar,8,1,24600,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,8,2,43900,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,8,3,30900,[7],0,15,17,3
+bidirectional,官方样例,1,bfs,9,1,32200,[7],0,15,17,3
+bidirectional,官方样例,1,astar,9,2,24600,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,9,3,35500,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,10,1,31700,[7],0,15,17,3
+bidirectional,官方样例,1,astar,10,2,24100,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,10,3,34100,[7],0,12,18,6
+bidirectional,官方样例,1,bidirectional_bfs,11,1,35100,[7],0,12,18,6
+bidirectional,官方样例,1,astar,11,2,23700,[7],0,7,11,4
+bidirectional,官方样例,1,bfs,11,3,30800,[7],0,15,17,3
+bidirectional,官方样例,1,bfs,12,1,30200,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,12,2,33500,[7],0,12,18,6
+bidirectional,官方样例,1,astar,12,3,24100,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,13,1,36400,[7],0,12,18,6
+bidirectional,官方样例,1,astar,13,2,24500,[7],0,7,11,4
+bidirectional,官方样例,1,bfs,13,3,31300,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,14,1,36000,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,14,2,30300,[7],0,15,17,3
+bidirectional,官方样例,1,astar,14,3,24400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,15,1,35700,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,15,2,29900,[7],0,15,17,3
+bidirectional,官方样例,1,astar,15,3,23900,[7],0,7,11,4
+bidirectional,官方样例,1,bfs,16,1,31300,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,16,2,33500,[7],0,12,18,6
+bidirectional,官方样例,1,astar,16,3,23900,[7],0,7,11,4
+bidirectional,官方样例,1,bfs,17,1,31100,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,17,2,34300,[7],0,12,18,6
+bidirectional,官方样例,1,astar,17,3,23700,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,18,1,36500,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,18,2,29500,[7],0,15,17,3
+bidirectional,官方样例,1,astar,18,3,24000,[7],0,7,11,4
+bidirectional,官方样例,1,bfs,19,1,31200,[7],0,15,17,3
+bidirectional,官方样例,1,astar,19,2,23400,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,19,3,34000,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,20,1,31000,[7],0,15,17,3
+bidirectional,官方样例,1,bidirectional_bfs,20,2,32500,[7],0,12,18,6
+bidirectional,官方样例,1,astar,20,3,24000,[7],0,7,11,4
+bidirectional,官方样例,1,astar,21,1,22500,[7],0,7,11,4
+bidirectional,官方样例,1,bidirectional_bfs,21,2,35200,[7],0,12,18,6
+bidirectional,官方样例,1,bfs,21,3,29100,[7],0,15,17,3
+tie_break,开放图,1,manhattan_fifo,1,1,2087100,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,1,2,2210300,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,1,3,2147900,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,1,4,261900,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,2,1,2335000,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,2,2,2767600,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,2,3,331300,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,2,4,3007800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,3,1,332500,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,3,2,2997200,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,3,3,3129600,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,3,4,2890200,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,4,1,311100,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,4,2,2737100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,4,3,2464600,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,4,4,2414800,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,5,1,2032300,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,5,2,231600,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,5,3,2207200,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,5,4,2034700,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,6,1,2123100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,6,2,233800,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,6,3,2002400,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,6,4,2050600,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,7,1,2238600,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,7,2,2397100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,7,3,291000,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,7,4,2878400,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,8,1,318100,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,8,2,2766800,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,8,3,2683500,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,8,4,2492700,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,9,1,243800,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,9,2,2073800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,9,3,2096600,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,9,4,2024100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,10,1,2107800,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,10,2,2165200,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,10,3,2019400,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,10,4,230500,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,11,1,1978200,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,11,2,2089100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,11,3,222700,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,11,4,2238100,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,12,1,1966800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,12,2,228500,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,12,3,2177500,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,12,4,1950000,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,13,1,1987200,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,13,2,223100,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,13,3,2060100,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,13,4,2010700,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,14,1,1981800,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,14,2,1990400,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,14,3,2087200,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,14,4,217200,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,15,1,1994300,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,15,2,2113100,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,15,3,2001100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,15,4,230500,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,16,1,2001800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,16,2,221700,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,16,3,1967500,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,16,4,2610300,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,17,1,250900,[60],0,60,119,59
+tie_break,开放图,1,manhattan_fifo,17,2,2160700,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,17,3,2021200,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,17,4,2129100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,18,1,234400,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,18,2,1962800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,18,3,2079400,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,18,4,1970800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,19,1,2451700,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,19,2,2022800,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,19,3,229300,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,19,4,1971600,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,20,1,2151700,[60],0,960,961,31
+tie_break,开放图,1,zero_small_h,20,2,2153300,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,20,3,251800,[60],0,60,119,59
+tie_break,开放图,1,zero_fifo,20,4,2080100,[60],0,960,961,31
+tie_break,开放图,1,manhattan_small_h,21,1,270400,[60],0,60,119,59
+tie_break,开放图,1,zero_small_h,21,2,2067300,[60],0,960,961,31
+tie_break,开放图,1,zero_fifo,21,3,2002000,[60],0,960,961,31
+tie_break,开放图,1,manhattan_fifo,21,4,2153700,[60],0,960,961,31
+bidirectional,开放图,1,bfs,1,1,1582400,[60],0,960,961,31
+bidirectional,开放图,1,astar,1,2,229600,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,1,3,1689900,[60],0,930,992,62
+bidirectional,开放图,1,bidirectional_bfs,2,1,1698100,[60],0,930,992,62
+bidirectional,开放图,1,astar,2,2,218900,[60],0,60,119,59
+bidirectional,开放图,1,bfs,2,3,1508900,[60],0,960,961,31
+bidirectional,开放图,1,bfs,3,1,1491000,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,3,2,1699200,[60],0,930,992,62
+bidirectional,开放图,1,astar,3,3,218500,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,4,1,1692900,[60],0,930,992,62
+bidirectional,开放图,1,bfs,4,2,1509100,[60],0,960,961,31
+bidirectional,开放图,1,astar,4,3,223600,[60],0,60,119,59
+bidirectional,开放图,1,astar,5,1,216800,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,5,2,1718600,[60],0,930,992,62
+bidirectional,开放图,1,bfs,5,3,1554600,[60],0,960,961,31
+bidirectional,开放图,1,bfs,6,1,1605800,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,6,2,1816100,[60],0,930,992,62
+bidirectional,开放图,1,astar,6,3,242500,[60],0,60,119,59
+bidirectional,开放图,1,astar,7,1,227600,[60],0,60,119,59
+bidirectional,开放图,1,bfs,7,2,1591800,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,7,3,1778000,[60],0,930,992,62
+bidirectional,开放图,1,astar,8,1,224600,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,8,2,1772900,[60],0,930,992,62
+bidirectional,开放图,1,bfs,8,3,1554800,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,9,1,1750200,[60],0,930,992,62
+bidirectional,开放图,1,bfs,9,2,1552300,[60],0,960,961,31
+bidirectional,开放图,1,astar,9,3,233100,[60],0,60,119,59
+bidirectional,开放图,1,astar,10,1,224600,[60],0,60,119,59
+bidirectional,开放图,1,bfs,10,2,1549900,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,10,3,1709400,[60],0,930,992,62
+bidirectional,开放图,1,astar,11,1,224100,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,11,2,1720600,[60],0,930,992,62
+bidirectional,开放图,1,bfs,11,3,1568100,[60],0,960,961,31
+bidirectional,开放图,1,astar,12,1,231400,[60],0,60,119,59
+bidirectional,开放图,1,bfs,12,2,1525000,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,12,3,1755300,[60],0,930,992,62
+bidirectional,开放图,1,bfs,13,1,1493700,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,13,2,1739100,[60],0,930,992,62
+bidirectional,开放图,1,astar,13,3,223700,[60],0,60,119,59
+bidirectional,开放图,1,bfs,14,1,1553000,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,14,2,1735200,[60],0,930,992,62
+bidirectional,开放图,1,astar,14,3,228400,[60],0,60,119,59
+bidirectional,开放图,1,bfs,15,1,1525400,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,15,2,1764800,[60],0,930,992,62
+bidirectional,开放图,1,astar,15,3,224300,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,16,1,1760900,[60],0,930,992,62
+bidirectional,开放图,1,astar,16,2,224700,[60],0,60,119,59
+bidirectional,开放图,1,bfs,16,3,1550000,[60],0,960,961,31
+bidirectional,开放图,1,astar,17,1,226400,[60],0,60,119,59
+bidirectional,开放图,1,bfs,17,2,1530300,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,17,3,1744600,[60],0,930,992,62
+bidirectional,开放图,1,bidirectional_bfs,18,1,1720400,[60],0,930,992,62
+bidirectional,开放图,1,astar,18,2,224600,[60],0,60,119,59
+bidirectional,开放图,1,bfs,18,3,1688500,[60],0,960,961,31
+bidirectional,开放图,1,astar,19,1,256000,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,19,2,1814400,[60],0,930,992,62
+bidirectional,开放图,1,bfs,19,3,1555500,[60],0,960,961,31
+bidirectional,开放图,1,bfs,20,1,1568400,[60],0,960,961,31
+bidirectional,开放图,1,bidirectional_bfs,20,2,1752700,[60],0,930,992,62
+bidirectional,开放图,1,astar,20,3,236800,[60],0,60,119,59
+bidirectional,开放图,1,astar,21,1,225000,[60],0,60,119,59
+bidirectional,开放图,1,bidirectional_bfs,21,2,1790300,[60],0,930,992,62
+bidirectional,开放图,1,bfs,21,3,1574900,[60],0,960,961,31
+tie_break,交错墙,1,manhattan_small_h,1,1,999400,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,1,2,918200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,1,3,995400,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,1,4,949700,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,2,1,933100,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,2,2,1092700,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,2,3,989500,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,2,4,1242000,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_small_h,3,1,1053700,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,3,2,947600,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,3,3,952300,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,3,4,988800,[396],0,480,485,6
+tie_break,交错墙,1,manhattan_small_h,4,1,1025000,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_fifo,4,2,1050500,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,4,3,930300,[396],0,485,488,4
+tie_break,交错墙,1,zero_small_h,4,4,906000,[396],0,485,488,4
+tie_break,交错墙,1,zero_small_h,5,1,975700,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,5,2,1021500,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,5,3,920100,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,5,4,1065400,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,6,1,965100,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,6,2,1181700,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_fifo,6,3,1039900,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,6,4,943800,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,7,1,1015100,[396],0,480,485,6
+tie_break,交错墙,1,manhattan_small_h,7,2,1050000,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,7,3,942800,[396],0,485,488,4
+tie_break,交错墙,1,zero_small_h,7,4,928600,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,8,1,1020900,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,8,2,935200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,8,3,992000,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,8,4,932200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,9,1,1036700,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_fifo,9,2,1003100,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,9,3,930100,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,9,4,952400,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,10,1,1052200,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,10,2,956400,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,10,3,1067800,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,10,4,921900,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,11,1,936900,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,11,2,1028100,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,11,3,958600,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,11,4,982400,[396],0,480,485,6
+tie_break,交错墙,1,manhattan_fifo,12,1,987300,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,12,2,928000,[396],0,485,488,4
+tie_break,交错墙,1,zero_small_h,12,3,918700,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,12,4,1004200,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,13,1,940100,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,13,2,1080000,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,13,3,979300,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,13,4,1062500,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_fifo,14,1,1009200,[396],0,480,485,6
+tie_break,交错墙,1,manhattan_small_h,14,2,1030100,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,14,3,945300,[396],0,485,488,4
+tie_break,交错墙,1,zero_small_h,14,4,956800,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,15,1,1113200,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,15,2,1000000,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,15,3,1002800,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,15,4,931500,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,16,1,1037100,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,16,2,947200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,16,3,1030600,[396],0,478,514,32
+tie_break,交错墙,1,zero_fifo,16,4,1030900,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,17,1,952200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,17,2,1020200,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,17,3,945000,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,17,4,995900,[396],0,480,485,6
+tie_break,交错墙,1,manhattan_small_h,18,1,1028600,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,18,2,975900,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,18,3,1011600,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,18,4,948500,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,19,1,958300,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,19,2,1041100,[396],0,478,514,32
+tie_break,交错墙,1,zero_small_h,19,3,965000,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,19,4,1015500,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,20,1,959200,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_fifo,20,2,1013600,[396],0,480,485,6
+tie_break,交错墙,1,zero_fifo,20,3,988700,[396],0,485,488,4
+tie_break,交错墙,1,manhattan_small_h,20,4,1097400,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_small_h,21,1,1065100,[396],0,478,514,32
+tie_break,交错墙,1,manhattan_fifo,21,2,1008500,[396],0,480,485,6
+tie_break,交错墙,1,zero_small_h,21,3,958900,[396],0,485,488,4
+tie_break,交错墙,1,zero_fifo,21,4,1017200,[396],0,485,488,4
+bidirectional,交错墙,1,bfs,1,1,835000,[396],0,485,488,4
+bidirectional,交错墙,1,astar,1,2,1059300,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,1,3,1115700,[396],0,486,491,8
+bidirectional,交错墙,1,astar,2,1,1063400,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,2,2,841100,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,2,3,1088900,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,3,1,821300,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,3,2,1083800,[396],0,486,491,8
+bidirectional,交错墙,1,astar,3,3,1040900,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,4,1,800300,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,4,2,1088900,[396],0,486,491,8
+bidirectional,交错墙,1,astar,4,3,1037600,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,5,1,1067300,[396],0,486,491,8
+bidirectional,交错墙,1,astar,5,2,1026600,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,5,3,821700,[396],0,485,488,4
+bidirectional,交错墙,1,astar,6,1,1059500,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,6,2,1053200,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,6,3,819000,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,7,1,1155700,[396],0,486,491,8
+bidirectional,交错墙,1,astar,7,2,1018700,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,7,3,828700,[396],0,485,488,4
+bidirectional,交错墙,1,astar,8,1,1032200,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,8,2,1062400,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,8,3,807500,[396],0,485,488,4
+bidirectional,交错墙,1,astar,9,1,1041100,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,9,2,799700,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,9,3,1079800,[396],0,486,491,8
+bidirectional,交错墙,1,astar,10,1,1026700,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,10,2,1057900,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,10,3,816300,[396],0,485,488,4
+bidirectional,交错墙,1,bfs,11,1,848300,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,11,2,1073300,[396],0,486,491,8
+bidirectional,交错墙,1,astar,11,3,1023400,[396],0,478,514,32
+bidirectional,交错墙,1,astar,12,1,1027700,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,12,2,1057200,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,12,3,1005300,[396],0,485,488,4
+bidirectional,交错墙,1,bfs,13,1,971300,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,13,2,1105500,[396],0,486,491,8
+bidirectional,交错墙,1,astar,13,3,1130700,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,14,1,845500,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,14,2,1160400,[396],0,486,491,8
+bidirectional,交错墙,1,astar,14,3,1057600,[396],0,478,514,32
+bidirectional,交错墙,1,astar,15,1,1074700,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,15,2,858100,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,15,3,1116000,[396],0,486,491,8
+bidirectional,交错墙,1,astar,16,1,1057100,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,16,2,1174400,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,16,3,816100,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,17,1,1131700,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,17,2,820000,[396],0,485,488,4
+bidirectional,交错墙,1,astar,17,3,1030400,[396],0,478,514,32
+bidirectional,交错墙,1,bidirectional_bfs,18,1,1077500,[396],0,486,491,8
+bidirectional,交错墙,1,bfs,18,2,810400,[396],0,485,488,4
+bidirectional,交错墙,1,astar,18,3,1020200,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,19,1,815600,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,19,2,1074500,[396],0,486,491,8
+bidirectional,交错墙,1,astar,19,3,1080300,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,20,1,811500,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,20,2,1071100,[396],0,486,491,8
+bidirectional,交错墙,1,astar,20,3,1044900,[396],0,478,514,32
+bidirectional,交错墙,1,astar,21,1,1033100,[396],0,478,514,32
+bidirectional,交错墙,1,bfs,21,2,1033900,[396],0,485,488,4
+bidirectional,交错墙,1,bidirectional_bfs,21,3,1217700,[396],0,486,491,8
+bidirectional,内侧开放图,1,bfs,1,1,3483400,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,1,2,429000,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,1,3,2118300,[30],0,842,962,120
+bidirectional,内侧开放图,1,bidirectional_bfs,2,1,1933700,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,2,2,2865700,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,2,3,348800,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,3,1,2826200,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,3,2,339300,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,3,3,1852100,[30],0,842,962,120
+bidirectional,内侧开放图,1,bidirectional_bfs,4,1,1893900,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,4,2,336000,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,4,3,2833800,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,5,1,343100,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,5,2,1896700,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,5,3,2866400,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,6,1,1826300,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,6,2,342400,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,6,3,2831700,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,7,1,1875200,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,7,2,342100,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,7,3,2843900,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,8,1,1868600,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,8,2,594900,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,8,3,3009700,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,9,1,381300,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,9,2,2885900,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,9,3,1876000,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,10,1,2910900,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,10,2,352800,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,10,3,1923800,[30],0,842,962,120
+bidirectional,内侧开放图,1,bidirectional_bfs,11,1,1845600,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,11,2,3192500,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,11,3,438100,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,12,1,1994500,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,12,2,3085500,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,12,3,363400,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,13,1,1994600,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,13,2,349900,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,13,3,2881000,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,14,1,340600,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,14,2,2828300,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,14,3,2014600,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,15,1,370900,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,15,2,3079300,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,15,3,2231800,[30],0,842,962,120
+bidirectional,内侧开放图,1,bidirectional_bfs,16,1,2083500,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,16,2,354500,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,16,3,2841500,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bfs,17,1,2878200,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,17,2,1942200,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,17,3,348500,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,18,1,1859700,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,18,2,2963300,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,18,3,347300,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,19,1,1895600,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,19,2,340200,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,19,3,3151600,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,astar,20,1,399600,[30],0,30,92,62
+bidirectional,内侧开放图,1,bfs,20,2,2944100,[30],0,1605,1696,92
+bidirectional,内侧开放图,1,bidirectional_bfs,20,3,1894600,[30],0,842,962,120
+bidirectional,内侧开放图,1,astar,21,1,347400,[30],0,30,92,62
+bidirectional,内侧开放图,1,bidirectional_bfs,21,2,1874300,[30],0,842,962,120
+bidirectional,内侧开放图,1,bfs,21,3,2855500,[30],0,1605,1696,92
+bidirectional,直走廊,1,astar,1,1,62500,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,1,2,66700,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,1,3,47300,[30],0,30,31,1
+bidirectional,直走廊,1,astar,2,1,63400,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,2,2,50100,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,2,3,68400,[30],0,30,32,2
+bidirectional,直走廊,1,astar,3,1,59400,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,3,2,66100,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,3,3,45600,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,4,1,48400,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,4,2,63800,[30],0,30,32,2
+bidirectional,直走廊,1,astar,4,3,59700,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,5,1,48800,[30],0,30,31,1
+bidirectional,直走廊,1,astar,5,2,58100,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,5,3,65500,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,6,1,48700,[30],0,30,31,1
+bidirectional,直走廊,1,astar,6,2,58400,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,6,3,65400,[30],0,30,32,2
+bidirectional,直走廊,1,bidirectional_bfs,7,1,66800,[30],0,30,32,2
+bidirectional,直走廊,1,astar,7,2,58200,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,7,3,46600,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,8,1,65200,[30],0,30,32,2
+bidirectional,直走廊,1,astar,8,2,58100,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,8,3,46100,[30],0,30,31,1
+bidirectional,直走廊,1,astar,9,1,56700,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,9,2,45400,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,9,3,62100,[30],0,30,32,2
+bidirectional,直走廊,1,astar,10,1,56800,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,10,2,48100,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,10,3,64200,[30],0,30,32,2
+bidirectional,直走廊,1,bidirectional_bfs,11,1,63900,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,11,2,45800,[30],0,30,31,1
+bidirectional,直走廊,1,astar,11,3,58500,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,12,1,65600,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,12,2,44600,[30],0,30,31,1
+bidirectional,直走廊,1,astar,12,3,56200,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,13,1,66200,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,13,2,44900,[30],0,30,31,1
+bidirectional,直走廊,1,astar,13,3,57700,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,14,1,64900,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,14,2,44500,[30],0,30,31,1
+bidirectional,直走廊,1,astar,14,3,57800,[30],0,30,31,1
+bidirectional,直走廊,1,astar,15,1,55900,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,15,2,44800,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,15,3,60500,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,16,1,45100,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,16,2,61300,[30],0,30,32,2
+bidirectional,直走廊,1,astar,16,3,58700,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,17,1,65100,[30],0,30,32,2
+bidirectional,直走廊,1,astar,17,2,56800,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,17,3,45800,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,18,1,65800,[30],0,30,32,2
+bidirectional,直走廊,1,astar,18,2,56400,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,18,3,44200,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,19,1,45400,[30],0,30,31,1
+bidirectional,直走廊,1,astar,19,2,55400,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,19,3,63500,[30],0,30,32,2
+bidirectional,直走廊,1,bidirectional_bfs,20,1,64400,[30],0,30,32,2
+bidirectional,直走廊,1,bfs,20,2,44700,[30],0,30,31,1
+bidirectional,直走廊,1,astar,20,3,56000,[30],0,30,31,1
+bidirectional,直走廊,1,bidirectional_bfs,21,1,67100,[30],0,30,32,2
+bidirectional,直走廊,1,astar,21,2,58800,[30],0,30,31,1
+bidirectional,直走廊,1,bfs,21,3,46600,[30],0,30,31,1
+bidirectional,隔墙无解,1,bfs,1,1,803400,[null],1,465,465,15
+bidirectional,隔墙无解,1,astar,1,2,1510000,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,1,3,1130900,[null],1,570,585,30
+bidirectional,隔墙无解,1,bidirectional_bfs,2,1,1196700,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,2,2,1584200,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,2,3,841100,[null],1,465,465,15
+bidirectional,隔墙无解,1,bfs,3,1,802700,[null],1,465,465,15
+bidirectional,隔墙无解,1,astar,3,2,1527600,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,3,3,1112200,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,4,1,1499200,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,4,2,826500,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,4,3,1144700,[null],1,570,585,30
+bidirectional,隔墙无解,1,bfs,5,1,812000,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,5,2,1204400,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,5,3,1579400,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,6,1,1153100,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,6,2,1537300,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,6,3,810000,[null],1,465,465,15
+bidirectional,隔墙无解,1,bfs,7,1,804400,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,7,2,1107200,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,7,3,1548800,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,8,1,1195600,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,8,2,1733800,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,8,3,1048500,[null],1,465,465,15
+bidirectional,隔墙无解,1,bfs,9,1,1059000,[null],1,465,465,15
+bidirectional,隔墙无解,1,astar,9,2,1990100,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,9,3,1384700,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,10,1,1842900,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,10,2,915400,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,10,3,1271700,[null],1,570,585,30
+bidirectional,隔墙无解,1,bfs,11,1,992600,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,11,2,1299800,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,11,3,1712200,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,12,1,851100,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,12,2,1245500,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,12,3,1516200,[null],1,465,871,407
+bidirectional,隔墙无解,1,astar,13,1,1495500,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,13,2,1095100,[null],1,570,585,30
+bidirectional,隔墙无解,1,bfs,13,3,796200,[null],1,465,465,15
+bidirectional,隔墙无解,1,bfs,14,1,1015900,[null],1,465,465,15
+bidirectional,隔墙无解,1,astar,14,2,1502600,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,14,3,1097700,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,15,1,1462100,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,15,2,766900,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,15,3,1068000,[null],1,570,585,30
+bidirectional,隔墙无解,1,bfs,16,1,783000,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,16,2,1067800,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,16,3,1475400,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,17,1,1066200,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,17,2,1480300,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,17,3,943200,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,18,1,1096900,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,18,2,1578900,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,18,3,811600,[null],1,465,465,15
+bidirectional,隔墙无解,1,astar,19,1,1500800,[null],1,465,871,407
+bidirectional,隔墙无解,1,bidirectional_bfs,19,2,1066700,[null],1,570,585,30
+bidirectional,隔墙无解,1,bfs,19,3,781900,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,20,1,1055900,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,20,2,1466300,[null],1,465,871,407
+bidirectional,隔墙无解,1,bfs,20,3,770700,[null],1,465,465,15
+bidirectional,隔墙无解,1,bfs,21,1,782800,[null],1,465,465,15
+bidirectional,隔墙无解,1,bidirectional_bfs,21,2,1060400,[null],1,570,585,30
+bidirectional,隔墙无解,1,astar,21,3,1426000,[null],1,465,871,407
+batch,终点附近,1,reverse_dijkstra,1,1,114200,[0],0,1,,
+batch,终点附近,1,repeated_astar,1,2,255400,[0],0,1,,
+batch,终点附近,1,repeated_astar,2,1,233200,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,2,2,124000,[0],0,1,,
+batch,终点附近,1,repeated_astar,3,1,237800,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,3,2,114600,[0],0,1,,
+batch,终点附近,1,repeated_astar,4,1,242500,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,4,2,113600,[0],0,1,,
+batch,终点附近,1,repeated_astar,5,1,241600,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,5,2,111300,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,6,1,109300,[0],0,1,,
+batch,终点附近,1,repeated_astar,6,2,231000,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,7,1,112500,[0],0,1,,
+batch,终点附近,1,repeated_astar,7,2,235200,[0],0,1,,
+batch,终点附近,1,repeated_astar,8,1,234400,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,8,2,109600,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,9,1,112000,[0],0,1,,
+batch,终点附近,1,repeated_astar,9,2,233000,[0],0,1,,
+batch,终点附近,1,repeated_astar,10,1,234800,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,10,2,111200,[0],0,1,,
+batch,终点附近,1,repeated_astar,11,1,293900,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,11,2,113400,[0],0,1,,
+batch,终点附近,1,repeated_astar,12,1,237200,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,12,2,114600,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,13,1,113300,[0],0,1,,
+batch,终点附近,1,repeated_astar,13,2,238400,[0],0,1,,
+batch,终点附近,1,repeated_astar,14,1,235100,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,14,2,113100,[0],0,1,,
+batch,终点附近,1,repeated_astar,15,1,233100,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,15,2,114800,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,16,1,111400,[0],0,1,,
+batch,终点附近,1,repeated_astar,16,2,238900,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,17,1,112000,[0],0,1,,
+batch,终点附近,1,repeated_astar,17,2,230000,[0],0,1,,
+batch,终点附近,1,repeated_astar,18,1,229400,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,18,2,114700,[0],0,1,,
+batch,终点附近,1,repeated_astar,19,1,241400,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,19,2,110500,[0],0,1,,
+batch,终点附近,1,repeated_astar,20,1,228200,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,20,2,111200,[0],0,1,,
+batch,终点附近,1,repeated_astar,21,1,230900,[0],0,1,,
+batch,终点附近,1,reverse_dijkstra,21,2,113300,[0],0,1,,
+batch,终点附近,4,reverse_dijkstra,1,1,113900,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,1,2,258400,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,2,1,119500,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,2,2,259200,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,3,1,134400,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,3,2,264900,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,repeated_astar,4,1,264800,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,4,2,123300,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,5,1,273600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,5,2,117400,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,6,1,255900,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,6,2,118800,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,reverse_dijkstra,7,1,117000,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,7,2,261100,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,repeated_astar,8,1,261200,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,8,2,117300,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,reverse_dijkstra,9,1,116300,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,9,2,260300,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,10,1,117600,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,10,2,269100,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,11,1,120800,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,11,2,255900,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,12,1,118700,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,12,2,263600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,repeated_astar,13,1,264500,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,13,2,121800,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,14,1,260300,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,14,2,122500,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,reverse_dijkstra,15,1,126400,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,15,2,266600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,16,1,117700,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,16,2,255600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,repeated_astar,17,1,261800,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,17,2,117800,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,reverse_dijkstra,18,1,118100,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,18,2,259800,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,19,1,119600,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,19,2,258600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,repeated_astar,20,1,260200,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,20,2,118400,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,4,repeated_astar,21,1,261600,"[0, 0, 4, 4]",0,7,,
+batch,终点附近,4,reverse_dijkstra,21,2,122200,"[0, 0, 4, 4]",0,4,,
+batch,终点附近,16,reverse_dijkstra,1,1,207700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,1,2,799300,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,2,1,219400,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,2,2,635500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,3,1,179700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,3,2,627500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,4,1,179700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,4,2,655200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,5,1,620100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,5,2,177500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,6,1,630900,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,6,2,176600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,7,1,178500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,7,2,660000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,8,1,178100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,8,2,658300,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,9,1,619800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,9,2,196700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,10,1,616500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,10,2,182500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,11,1,174200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,11,2,623500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,12,1,174500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,12,2,620800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,13,1,621800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,13,2,175200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,14,1,178000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,14,2,615000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,15,1,624700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,15,2,174200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,16,1,174400,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,16,2,611200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,17,1,618800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,17,2,174800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,18,1,173200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,18,2,686500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,19,1,190900,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,19,2,620600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,repeated_astar,20,1,613000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,16,reverse_dijkstra,20,2,176100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,reverse_dijkstra,21,1,177200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,29,,
+batch,终点附近,16,repeated_astar,21,2,618000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12]",0,127,,
+batch,终点附近,64,repeated_astar,1,1,5393000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,1,2,469400,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,2,1,5180300,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,2,2,445600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,3,1,5693600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,3,2,449100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,reverse_dijkstra,4,1,456000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,4,2,5045000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,5,1,652600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,5,2,4932100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,repeated_astar,6,1,4869800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,6,2,440500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,7,1,4996200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,7,2,455000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,8,1,4890700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,8,2,462700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,reverse_dijkstra,9,1,445100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,9,2,4908800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,repeated_astar,10,1,4981800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,10,2,443200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,11,1,4766600,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,11,2,444200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,reverse_dijkstra,12,1,433100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,12,2,4811500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,repeated_astar,13,1,4696400,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,13,2,425200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,14,1,4775500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,14,2,428500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,15,1,4772800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,15,2,425100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,16,1,4635800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,16,2,427200,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,17,1,4626000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,17,2,420700,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,reverse_dijkstra,18,1,426500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,18,2,4768800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,19,1,444500,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,19,2,5256800,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,repeated_astar,20,1,4884400,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,终点附近,64,reverse_dijkstra,20,2,440100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,reverse_dijkstra,21,1,438100,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,132,,
+batch,终点附近,64,repeated_astar,21,2,4837000,"[0, 0, 4, 4, 4, 12, 7, 7, 13, 13, 11, 11, 14, 14, 17, 12, 12, 16, 16, 17, 21, 13, 13, 16, 22, 23, 24, 27, 18, 14, 14, 17, 26, 26, 30, 31, 21, 17, 16, 16, 20, 33, 33, 33, 33, 29, 25, 17, 17, 17, 26, 40, 41, 41, 41, 32, 28, 25, 20, 20, 20, 32, 39, 47]",0,1721,,
+batch,全图分散,1,repeated_astar,1,1,4228000,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,1,2,3150200,[156],0,1350,,
+batch,全图分散,1,reverse_dijkstra,2,1,3151300,[156],0,1350,,
+batch,全图分散,1,repeated_astar,2,2,4200600,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,3,1,3099200,[156],0,1350,,
+batch,全图分散,1,repeated_astar,3,2,4200700,[156],0,1570,,
+batch,全图分散,1,repeated_astar,4,1,4257300,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,4,2,3125600,[156],0,1350,,
+batch,全图分散,1,repeated_astar,5,1,4187900,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,5,2,3100600,[156],0,1350,,
+batch,全图分散,1,repeated_astar,6,1,4273800,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,6,2,3139500,[156],0,1350,,
+batch,全图分散,1,repeated_astar,7,1,4222200,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,7,2,3134700,[156],0,1350,,
+batch,全图分散,1,repeated_astar,8,1,4243200,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,8,2,3112000,[156],0,1350,,
+batch,全图分散,1,repeated_astar,9,1,4201600,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,9,2,3106400,[156],0,1350,,
+batch,全图分散,1,repeated_astar,10,1,4154600,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,10,2,3109000,[156],0,1350,,
+batch,全图分散,1,repeated_astar,11,1,4154900,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,11,2,3138600,[156],0,1350,,
+batch,全图分散,1,reverse_dijkstra,12,1,3198100,[156],0,1350,,
+batch,全图分散,1,repeated_astar,12,2,4170600,[156],0,1570,,
+batch,全图分散,1,repeated_astar,13,1,4108100,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,13,2,3113800,[156],0,1350,,
+batch,全图分散,1,reverse_dijkstra,14,1,3301700,[156],0,1350,,
+batch,全图分散,1,repeated_astar,14,2,4803700,[156],0,1570,,
+batch,全图分散,1,repeated_astar,15,1,4199600,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,15,2,3437300,[156],0,1350,,
+batch,全图分散,1,repeated_astar,16,1,4403500,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,16,2,3112800,[156],0,1350,,
+batch,全图分散,1,reverse_dijkstra,17,1,3088600,[156],0,1350,,
+batch,全图分散,1,repeated_astar,17,2,4152300,[156],0,1570,,
+batch,全图分散,1,repeated_astar,18,1,5156400,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,18,2,3273200,[156],0,1350,,
+batch,全图分散,1,reverse_dijkstra,19,1,3256900,[156],0,1350,,
+batch,全图分散,1,repeated_astar,19,2,4321700,[156],0,1570,,
+batch,全图分散,1,repeated_astar,20,1,4434300,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,20,2,3451800,[156],0,1350,,
+batch,全图分散,1,repeated_astar,21,1,4393800,[156],0,1570,,
+batch,全图分散,1,reverse_dijkstra,21,2,3189700,[156],0,1350,,
+batch,全图分散,4,reverse_dijkstra,1,1,3312400,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,1,2,12761500,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,2,1,13175800,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,2,2,3243800,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,reverse_dijkstra,3,1,3360200,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,3,2,12199800,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,4,1,12035300,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,4,2,3286000,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,5,1,12147900,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,5,2,3412900,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,6,1,12328900,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,6,2,3967800,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,7,1,12458500,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,7,2,3586000,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,8,1,12036100,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,8,2,3592600,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,reverse_dijkstra,9,1,3204400,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,9,2,12145100,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,10,1,3212700,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,10,2,12124000,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,11,1,12479200,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,11,2,3325200,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,12,1,12000000,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,12,2,3543700,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,reverse_dijkstra,13,1,3202400,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,13,2,12823000,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,14,1,15696200,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,14,2,3307400,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,reverse_dijkstra,15,1,3176300,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,15,2,14096000,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,16,1,3870300,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,16,2,14254100,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,17,1,12167600,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,17,2,3455700,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,18,1,12661200,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,18,2,3218000,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,reverse_dijkstra,19,1,3178900,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,19,2,12874000,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,20,1,3722500,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,4,repeated_astar,20,2,12262900,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,repeated_astar,21,1,12459600,"[156, 96, 137, 119]",0,4622,,
+batch,全图分散,4,reverse_dijkstra,21,2,3189700,"[156, 96, 137, 119]",0,1350,,
+batch,全图分散,16,reverse_dijkstra,1,1,3945300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,1,2,42024900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,repeated_astar,2,1,40675700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,2,2,3988500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,reverse_dijkstra,3,1,3876600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,3,2,48331500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,4,1,5006700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,4,2,41045800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,repeated_astar,5,1,45511200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,5,2,4755600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,reverse_dijkstra,6,1,4011800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,6,2,42229400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,repeated_astar,7,1,43399300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,7,2,5754600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,reverse_dijkstra,8,1,4003800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,8,2,41058400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,9,1,3981800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,9,2,40768300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,10,1,4297300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,10,2,42541100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,11,1,4332800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,11,2,40815300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,repeated_astar,12,1,40706600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,12,2,4187900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,reverse_dijkstra,13,1,4117200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,13,2,40753300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,14,1,4889400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,14,2,40871300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,15,1,4320900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,15,2,43645700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,16,1,4269100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,16,2,51216400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,17,1,5066600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,17,2,53520700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,18,1,5341000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,18,2,45547600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,repeated_astar,19,1,47528300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,19,2,5239200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,20,1,42673500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,16,reverse_dijkstra,20,2,4095900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,reverse_dijkstra,21,1,4456700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,1678,,
+batch,全图分散,16,repeated_astar,21,2,43019100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140]",0,15608,,
+batch,全图分散,64,reverse_dijkstra,1,1,5270200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,1,2,151946200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,2,1,157394300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,2,2,4362400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,3,1,169718100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,3,2,5108600,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,4,1,150546100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,4,2,4326000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,5,1,153578000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,5,2,4235000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,6,1,5411900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,6,2,157397100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,7,1,148549700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,7,2,5214700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,8,1,4855200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,8,2,158566700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,9,1,163056200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,9,2,5988300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,10,1,5313900,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,10,2,156559400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,11,1,148563100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,11,2,4134100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,12,1,4122300,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,12,2,151635800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,13,1,147922100,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,13,2,4501400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,14,1,4116200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,14,2,146676500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,15,1,147989200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,15,2,4329200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,16,1,4404200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,16,2,136102200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,17,1,145288500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,17,2,4137400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,18,1,145511000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,18,2,4298500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,19,1,145822000,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,19,2,4148700,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,reverse_dijkstra,20,1,4073200,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,
+batch,全图分散,64,repeated_astar,20,2,147791400,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,repeated_astar,21,1,162126800,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,55911,,
+batch,全图分散,64,reverse_dijkstra,21,2,4256500,"[156, 96, 137, 119, 99, 68, 169, 149, 63, 145, 217, 157, 144, 103, 152, 140, 165, 175, 155, 184, 137, 48, 68, 131, 106, 65, 154, 123, 55, 42, 166, 143, 171, 70, 123, 16, 153, 80, 161, 176, 144, 139, 195, 161, 13, 136, 82, 54, 37, 107, 160, 131, 196, 102, 158, 145, 103, 138, 118, 51, 71, 136, 194, 151]",0,1678,,

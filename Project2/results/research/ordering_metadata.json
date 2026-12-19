@@ -1,0 +1,9 @@
+{
+  "design": "2x2 root/internal ordering, fixed label ties, H=4, TT and PVS disabled",
+  "timing": false,
+  "reference": "accumulated-score alpha-beta with full-window root",
+  "source_hashes": {
+    "ordering_study.py": "038fd55a78d96e3c9f4d158dfb7d491cfe384c4a7b28ff7ababe32a81f2abd91",
+    "variants.py": "95a2e110f26ad99c7ab300ac45f00f1da216ac8e1cea01161eebbd42f8b6d4cf"
+  }
+}
