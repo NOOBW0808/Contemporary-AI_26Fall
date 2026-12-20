@@ -6,14 +6,18 @@
 
 ```text
 Project2/
-├── main.py                         示例入口和基础实验
-├── requirements.txt                Python 3.10+ 运行环境说明
-├── selected_search.py              宝藏搜索的选定变体
-├── src/search/                     A*、Minimax、Alpha-Beta 和状态搜索
-├── tests/                          功能、边界、缓存和行动顺序测试
-├── experiments/                    实验入口、汇总、绘图和数据回放
-├── results/                        原始记录、核验数据和输出结果
-└── README.md                       使用命令、约定和结果说明
+├── main.py               四道题的样例入口和基础实验
+├── requirements.txt      Python 3.10 及以上版本，仅使用标准库
+├── selected_search.py    宝藏搜索的选定变体
+├── src/
+│   ├── __init__.py
+│   └── search/           A*、Minimax、Alpha-Beta 和宝藏搜索
+├── tests/                自动化测试
+├── experiments/          实验脚本、数据汇总、绘图和回放工具
+├── results/              原始记录、核验数据和输出结果
+├── figures/              搜索过程和实验对比图（SVG）
+├── .gitignore            本地生成文件的忽略规则
+└── README.md             运行方法和实验说明
 ```
 
 ## 快速运行
@@ -62,16 +66,8 @@ python -m experiments.cache_move_order
 - 宝藏评价值为 A 得分减去 B 得分。一次行动的贡献为 `Vi − d(position, Ti)`。未来价值缓存区分 `EXACT`、`LOWER` 和 `UPPER` 条目。
 - `expanded` 统计扫描过的网格节点。博弈树的 `calls` 包含根节点、叶节点和缓存命中。配对加速比与中位计时分别报告。
 
-## 目录说明
+## 实验结果与图表
 
-```text
-src/search/                     核心算法
-experiments/                    实验入口和回放工具
-results/base/                   必做任务输出
-results/research/               已核验的补充实验记录
-results/followup/               后续记录和反例
-results_reproduced/             本地重新运行的输出，已被 Git 忽略
-tests/                          自动化测试
-```
+[基础实验](results/base/)包含四道题的输出。[补充实验](results/research/)汇总了各组对照结果，[原始记录](results/followup/)保留了逐轮数据和排序反例。重新运行产生的 `results_reproduced/` 已由 Git 忽略。
 
-仓库提交源代码、实验记录、结果数据和测试文件。
+[图表目录](figures/)中可以查看[迷宫搜索过程](figures/maze.svg)、[加权路径的累计费用](figures/cost.svg)、[博弈树回传与剪枝](figures/tree_pair.svg)和[各布局的配对加速比](figures/paired.svg)。
