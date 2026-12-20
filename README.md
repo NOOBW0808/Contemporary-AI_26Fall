@@ -2,8 +2,6 @@
 
 当代人工智能课程实验代码 · DaSE · Fall 2026。
 
-参照 [Qiuxulan 的课程仓库](https://github.com/Qiuxulan/Contemporary-Artificial-Intelligence_26Fall)，按实验编号将四个项目组织到同一仓库。
-
 ## 目录
 
 ```text
