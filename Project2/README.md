@@ -1,12 +1,12 @@
 # 当代人工智能实验二 · 搜索算法
 
-[正式报告（PDF）](report/report.pdf) · [离线 HTML](report/report.html) · [Markdown 源稿](report/report.md) · [核验记录](report/verification.json)
+[正式报告（PDF）](report/report.pdf)
 
 姓名：王家晔　　学号：10245501407　　班级：2024
 
 项目仓库：[NOOBW0808/Contemporary-AI_26Fall · Project2](https://github.com/NOOBW0808/Contemporary-AI_26Fall/tree/main/Project2)
 
-报告共 5 页、8 章，含 6 张图和 19 张表。第 3–6 章分析四道必做题，第 7 章分析启发函数、未来增量缓存、置换表和行动排序四项拓展实验。HTML 内嵌插图与公式，可单独打开；阅读 Markdown 时请保留同级 [figures 目录](report/figures/)。
+报告共 5 页、8 章，含 6 张图和 19 张表。第 3–6 章分析四道必做题，第 7 章分析启发函数、未来增量缓存、置换表和行动排序四项拓展实验。图表与公式均已排入 PDF。
 
 ## 快速核验
 
@@ -54,7 +54,7 @@ experiments/research.py         研究数据核验与采集入口
 experiments/ordering_study.py   根/内部排序与独立参考
 experiments/run_followup.py     分组采集复测、消融和价值数据
 experiments/APPENDIX.md         次要拓展与历史变体的复现
-report/                        Markdown、HTML、PDF 和生成脚本
+report/                        正式 PDF 报告及原始记录核验脚本
 results/                       原始记录与主要实验图表
 tests/                         功能与对照核验
 ~~~
@@ -72,20 +72,3 @@ A* expanded 只统计实际扫描邻居的格子，终点仅出队。博弈 call
 报告中的运行时间取自随附的原始实验记录。代码整理后已重新验证搜索结果、节点计数及统计汇总的一致性，实际运行时间可能随运行环境而变化。
 
 表 8 的三组补测使用原 12 个布局。运行 `python -m experiments.cache_move_order` 可重新计时，结果写入 `results_reproduced/cache_move_order/`。[逐轮记录](results/research/cache_move_order_raw.csv)可用于复算表 8。
-
-## 构建报告与打包
-
-编辑 [report/report.md](report/report.md) 后运行以下命令。首次构建需安装报告依赖及 Chromium，随附 PDF 使用 Windows 的宋体、黑体、Times New Roman 和 Cambria Math 排版。
-
-~~~powershell
-python -m pip install -r report/requirements.txt
-python -m playwright install chromium
-python report/build.py
-python report/package.py
-~~~
-
-构建脚本将正文引用的 [6 张 SVG 插图](report/figures/) 嵌入 HTML，生成带书签的 A4 PDF，检查五页上限、章节书签、图表数量和页面溢出，将检查结果写入 [build_check.json](report/build_check.json)。如需同时更新上一级目录的阅读副本，用 `python report/build.py --export-root ..` 替代普通构建命令；它会同步覆盖上一级的 report.md、report.html 和 report.pdf，并调整 Markdown 图片路径。
-
-打包脚本核对正文、样式、插图、成品与原始记录的哈希，在临时副本中运行单元测试并逐字节比对 11 个重建文件，更新核验记录，最后生成 `../实验二_正式提交版.zip`。压缩包只保留一套报告，包含完整代码和数据。
-
-通常无需重绘插图。如需根据随附数据重绘，在构建前安装 matplotlib 和 numpy，再执行 `python report/plots.py`。其他实验的复现方式见[附录](experiments/APPENDIX.md)。
