@@ -6,7 +6,9 @@
 
 **[第四批实验与结论](ADVANCED.md)** · [三种子五指标](results/advanced/averages.csv) · [单头消融](results/advanced/heads.png) · [Luong 训练动态](results/advanced/luong.png)
 
-前三批共 38 次训练、820 轮、43 份测试输出，使用[原均值表](results/controls/averages.csv)。第四批追加 23 次训练、520 轮、23 份测试输出。合计 61 次训练、1,340 轮、66 份测试输出。一次训练可对应多种解码方式。汇总采用小写 SacreBLEU 13a，历史 [NLTK 汇总](results/comparison.csv) 和[早期分析](results/results.md)保留原口径。
+**[第五批实验与复现方法](FACTORS.md)** · [输入馈送与 Transformer 层数、前馈宽度对照](results/factors/averages.csv) · [配对区间](results/factors/paired.json)
+
+前三批共 38 次训练、820 轮、43 份测试输出，使用[原均值表](results/controls/averages.csv)。第四批追加 23 次训练、520 轮、23 份测试输出。第五批在同一设备上重训 18 次、480 轮，增加 18 份测试输出。合计 79 次训练、1,820 轮、84 份测试输出。一次训练可对应多种解码方式。汇总采用小写 SacreBLEU 13a，历史 [NLTK 汇总](results/comparison.csv) 和[早期分析](results/results.md)保留原口径。
 
 ## 统一入口
 
@@ -19,9 +21,10 @@ python main.py prepare
 python main.py audit
 python main.py verify
 python advanced.py verify
+python code/extension/factor_score.py verify
 ```
 
-prepare 检查划分，数据缺失时才下载。main.py 的 audit 和 verify 对应前三批实验，后者包含模型、缓存、同权重映射、分析表和目标词元计数。advanced.py 的 verify 对应第四批实验，包含三种子合并、逐句译文复算、注意力诊断和配对区间核对。两套核验都读取已保存的 BERTScore 记录，无需训练权重。只装了 Python 时，`python experiments/depth.py` 和 `python experiments/budget.py` 可以离线核对前三批的分析表。
+prepare 检查划分，数据缺失时才下载。main.py 的 audit 和 verify 对应前三批实验，后者包含模型、缓存、同权重映射、分析表和目标词元计数。advanced.py 的 verify 对应第四批实验，包含三种子合并、逐句译文复算、注意力诊断和配对区间核对。factor_score.py 的 verify 复核第五批的训练记录、逐句译文及配对比较。三套核验都读取已保存的 BERTScore 记录，无需训练权重。只装了 Python 时，`python experiments/depth.py` 和 `python experiments/budget.py` 可以离线核对前三批的分析表。
 
 保留旧命令 `python main.py evaluate`，未指定分组或工作目录时等同于 audit。单独运行 `python main.py analyze` 会重新导出仓库中的分析表、诊断图和 ANALYSIS.md 成绩区块。要分析自己训练的结果，请显式指定工作目录。
 

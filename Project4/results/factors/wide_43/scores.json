@@ -1,0 +1,26 @@
+{
+  "valid_nll": 1.5385777219991654,
+  "decoding": "greedy",
+  "limit": 60,
+  "device": "cuda",
+  "sacrebleu": "2.5.1",
+  "torch": "2.11.0+cu128",
+  "validation": {
+    "BLEU-1": 71.32936365752121,
+    "BLEU-2": 58.81875820546571,
+    "BLEU-4": 40.751762272015675,
+    "ROUGE-L": 70.30729848573768,
+    "repeated_3gram": 45,
+    "unk_sentences": 0,
+    "length_ratio": 0.9853262096470765
+  },
+  "test": {
+    "BLEU-1": 70.99818662858674,
+    "BLEU-2": 58.31287741331258,
+    "BLEU-4": 40.31726083794657,
+    "ROUGE-L": 70.60262146046252,
+    "repeated_3gram": 44,
+    "unk_sentences": 0,
+    "length_ratio": 0.9741412582014666
+  }
+}

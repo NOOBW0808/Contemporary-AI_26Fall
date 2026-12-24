@@ -1,0 +1,5002 @@
+[
+  {
+    "index": 0,
+    "pair_sha256": "5e90c2df3fe3683d1ca6e321855808030b5e22d98cd7d0f65816e8cddaa92843",
+    "prediction": "a man in an orange hat sidning something."
+  },
+  {
+    "index": 1,
+    "pair_sha256": "db80ed78ed62d7492d8c6b726987819ff8acbe785c081f931c2c127347b6906f",
+    "prediction": "a boulon terrier runs in front of a large fence in front of a white fence."
+  },
+  {
+    "index": 2,
+    "pair_sha256": "2d90e05446c33bf48ad95a93d43e03fc7888d24814ae93ad5215b87fe0b373cb",
+    "prediction": "a girl in a karate uniform is taking a board with a kick."
+  },
+  {
+    "index": 3,
+    "pair_sha256": "03e46a2eb522c4dca3812742f2b71fdab570e565339330a88aa825295229d329",
+    "prediction": "five people wearing winter jackets and helmets are standing in the snow with snow-coben in the background."
+  },
+  {
+    "index": 4,
+    "pair_sha256": "67235d4df11681faab6fac1798bc6e67234edfccebed25a6a70b388764d54bd0",
+    "prediction": "people are fixing the roof of a house."
+  },
+  {
+    "index": 5,
+    "pair_sha256": "5bb9fdea59370d17ee81fcb117c3865bb043e42ec1349af2d2eb73d4b5120392",
+    "prediction": "a man in bright clothes takes a picture of men in dark suits and hats standing around a woman in a tank top of a woman in a tank top."
+  },
+  {
+    "index": 6,
+    "pair_sha256": "4930364c65d678e9b60d454c67b8ff0eab7767c497bcbf68c7c5f6a48add9eea",
+    "prediction": "a group of people standing in front of a iglu."
+  },
+  {
+    "index": 7,
+    "pair_sha256": "2b89a7d55895efae4312862d68b5120acfc9c71284328b15073aae82596ea3ab",
+    "prediction": "a boy in a red jersey is trying to get the home base while the catcher in the blue jersey tries to catch him."
+  },
+  {
+    "index": 8,
+    "pair_sha256": "b446786037b09fb012db6617a9a79db3c261a640a2cd0eabc9b350b7165660f0",
+    "prediction": "a guy working on a building."
+  },
+  {
+    "index": 9,
+    "pair_sha256": "16c58488a64dd58e1530693dd6dcd67a6128f2c616f86861b4b335a3e2234df5",
+    "prediction": "a man in a vest is standing in a chair and holding outside."
+  },
+  {
+    "index": 10,
+    "pair_sha256": "16fe6feaaa3d0152c6c2d0835753e36b17a273224d7490e38a10a7070f147080",
+    "prediction": "a mother and her young son are enjoying a beautiful day outside."
+  },
+  {
+    "index": 11,
+    "pair_sha256": "0d0eff8e646b4f340bfbbc61685a7caca100423ef82361d073956b07094d80e2",
+    "prediction": "men playing volleyball, one man retging to the ball, while his hands in the air with their hands in the air."
+  },
+  {
+    "index": 12,
+    "pair_sha256": "da3927737f0257f003228bef04293c561f62ef02aad6783dd274f553b0dfd951",
+    "prediction": "a woman holding a bowl of food in a kitchen."
+  },
+  {
+    "index": 13,
+    "pair_sha256": "9cb96f8d919406ad4f498d36ea152ce99322fc60643846f41766a64377abf99e",
+    "prediction": "a seated man working on a table in his home with a tool."
+  },
+  {
+    "index": 14,
+    "pair_sha256": "c325acb787718e87934b041f3daaca359b03a85d2bdfd856d5f3e8480647e661",
+    "prediction": "three people sitting in a cave."
+  },
+  {
+    "index": 15,
+    "pair_sha256": "ca979a8d35f26e76770ac077808887929bab42251e1059660172c21a16d72f60",
+    "prediction": "a girl in a denim dress is walking across a raised tube."
+  },
+  {
+    "index": 16,
+    "pair_sha256": "83f6ef1ecd07643b3fefe34a42097a9d491c0e4230369be4fd8889718bea71af",
+    "prediction": "a blond in a pool holding a man in the sand."
+  },
+  {
+    "index": 17,
+    "pair_sha256": "51fa894942e0f6ea7767086fc7827b7dab52740c858c306a51d8f62de9f23d02",
+    "prediction": "a woman in a gray tank top and a black baseball cap stands in line at a store."
+  },
+  {
+    "index": 18,
+    "pair_sha256": "3fcea6cb9ef7143e9e7e549928930ebe76f0ebe55fe42322d397d66d8edbef1a",
+    "prediction": "the person in the striped shirt is climbing a mountain."
+  },
+  {
+    "index": 19,
+    "pair_sha256": "54d31744df21851104d04f32b1401cedd4b7928c84e463749af7ab407b690f24",
+    "prediction": "two men are sorting a statues while women watch them."
+  },
+  {
+    "index": 20,
+    "pair_sha256": "e7a202dde9dcbe07f0d1b2cae4c1f6dc517be814a4e10d88b82772d93a3255cd",
+    "prediction": "people standing outside of a building."
+  },
+  {
+    "index": 21,
+    "pair_sha256": "ffc5d0107fbc95f2f91c9999b61ca10e8db3d55f7a1f1743d8e0d9050e60f582",
+    "prediction": "a teenage girl is playing a trumpet on the field."
+  },
+  {
+    "index": 22,
+    "pair_sha256": "a8c8ab2d78f631a6759454f300393d89f4ab5f6482d19a6126f07b62c29c7955",
+    "prediction": "a woman does a flip on a trampoline on the beach."
+  },
+  {
+    "index": 23,
+    "pair_sha256": "9a361bc4afa8b46bd8c650354b28b42708e9858c28c565f3067f09caeb6c8009",
+    "prediction": "a man is standing at some machines at a bar."
+  },
+  {
+    "index": 24,
+    "pair_sha256": "3d68c1b6049de810a9b2c5fd78e1f0dd2f745b40f1a393850b7882cd5210d93a",
+    "prediction": "a woman using a drill while a man takes a picture of her photo."
+  },
+  {
+    "index": 25,
+    "pair_sha256": "e8d27f77ef657fa296fc390d2fdeca059a6efc8458ea99edbba5ee688748ca90",
+    "prediction": "a woman in a pink tank top and an apron is brushing a table with a crest."
+  },
+  {
+    "index": 26,
+    "pair_sha256": "b860cf0ee178f3ee144df2eccfd5eec268e75f926eb430cfefd1c36c7445bef8",
+    "prediction": "a man is cutting plies of some trees."
+  },
+  {
+    "index": 27,
+    "pair_sha256": "081be760ffdc6eebd5b935edfec48b45d8be64f35c540917d25278d0129f8abb",
+    "prediction": "a group of asian boys wait to get out of meat being gine."
+  },
+  {
+    "index": 28,
+    "pair_sha256": "11d1d5c184059bb19667fbb10a6a6496ded73066b961a638aaba4cda108c8b48",
+    "prediction": "women dressed in traditional clothing play the life open air."
+  },
+  {
+    "index": 29,
+    "pair_sha256": "d5352cc5b25781f0621c68f83f77f0310b080e695b51d543e41c78cc48c6b32d",
+    "prediction": "a man is bent down at another man's head while about to hit his face."
+  },
+  {
+    "index": 30,
+    "pair_sha256": "cfbc53eca8149f950b0ca6eaa4c13adf33e5cd9a256711b28a3f7fbb8b863ac8",
+    "prediction": "six people are riding mountain bikes through a jungle landscape."
+  },
+  {
+    "index": 31,
+    "pair_sha256": "5b84aad289a962ab7eb70c8a3499778c3d45922bed999a598a2b9c7b6550dc58",
+    "prediction": "2 blond girls sit on a ledge in a crowded square."
+  },
+  {
+    "index": 32,
+    "pair_sha256": "a9dabe89048e5f099d799ddc9b2ba120f5e35b883083da7d292147e471dcbd7e",
+    "prediction": "a child splashing in water."
+  },
+  {
+    "index": 33,
+    "pair_sha256": "af0b60458b6d5b699dafbd930e4df63f9922dd2d6067aa034b0897ff2b39ba2f",
+    "prediction": "three people sit at a picnic table in front of a building that is painted on the unilion on."
+  },
+  {
+    "index": 34,
+    "pair_sha256": "af90ac6dfb525620e7a9e28bb168c9ecf8104878740316f8e70ada9df16bd56b",
+    "prediction": "3 boys standing in their swimsuits on a pier."
+  },
+  {
+    "index": 35,
+    "pair_sha256": "dfe8dd88bf3de1182db7de10a77357b6473f46be973977c30a1fd875dbda00df",
+    "prediction": "a woman is mixing a woman in a market, at a woman's market while looking at ice fishes."
+  },
+  {
+    "index": 36,
+    "pair_sha256": "1e3cc205ed34d7ef9e04966c2018395af5a8205335f0d503dbae0358c0c65441",
+    "prediction": "a beautiful woman playing on a harp."
+  },
+  {
+    "index": 37,
+    "pair_sha256": "23cee18d67d9b8e2847e5c35d11c3ba0999dada0f622ca562efa7832fc88850b",
+    "prediction": "a uniformed ested police coach is watching at the camera in front of a fence."
+  },
+  {
+    "index": 38,
+    "pair_sha256": "1dad0cb6da8fc1057134dc63478e6428ce5b0dc748d858f982fb97f1b5094e96",
+    "prediction": "the young lady is looking at the pizza."
+  },
+  {
+    "index": 39,
+    "pair_sha256": "6c2d167bf267b2e0dde078f656453b80b242ad66eb4017b7680474c9190bec06",
+    "prediction": "a shirtless man with shorts is standing on a couple fishing and fishing."
+  },
+  {
+    "index": 40,
+    "pair_sha256": "2ffada231e997b6e85ae83e6666fdb81e53b09a6c7e391218fc0d2cd8a168706",
+    "prediction": "a girl in a life jacket is floating in the water."
+  },
+  {
+    "index": 41,
+    "pair_sha256": "6b11c87ef441d5b152f8bf0b52c78c12c8e3ccf354dfc1053d39c99003ab73ab",
+    "prediction": "a man in a uniform and a man in a blue shirt stand in front of a cart."
+  },
+  {
+    "index": 42,
+    "pair_sha256": "106b22b9bcec39146a9c696fba6d3039a66d6d194b62ce7ce919c0b405179f93",
+    "prediction": "people sitting in a train."
+  },
+  {
+    "index": 43,
+    "pair_sha256": "4ff483fa0c1f8fc2dcefc9f0510ec30a88877af6e5375a77509d1806e566a60f",
+    "prediction": "a boy swings his feet in the air in a forest."
+  },
+  {
+    "index": 44,
+    "pair_sha256": "02252e4f8e994b2ecda892c61a2f12f9a774bc6c55d0ce2ea26007c527e9e629",
+    "prediction": "a man in a red shirt is praying a unxual display of some sort."
+  },
+  {
+    "index": 45,
+    "pair_sha256": "fb52275a33bcdfabb34bb5b3dad6c88462d3c11b5d72dda6d5ca75a37291a096",
+    "prediction": "two men in bathing suits jump into the air on a mowly busy beach."
+  },
+  {
+    "index": 46,
+    "pair_sha256": "dc20dc4e6be0cf2188ef3089ade96c18084f2e68e1c2b06d251836571b7f555c",
+    "prediction": "a young child cooking with another person."
+  },
+  {
+    "index": 47,
+    "pair_sha256": "c53dfb2f364f612222404185200a17beae8af84fa0b5122a057bd4f0b7441f5a",
+    "prediction": "a father crates and two children take ready to ride the lawn with a gardener and a tree in front of her."
+  },
+  {
+    "index": 48,
+    "pair_sha256": "07f8876e05d18e0ae7cbd3318b9679c90cd8dce12ecdc5db3ff921677412a782",
+    "prediction": "a man is preparing food at the stove."
+  },
+  {
+    "index": 49,
+    "pair_sha256": "f5c40aaca13e9109509e3a65a5f64b13fc11055474794c33a811e69689b3cce7",
+    "prediction": "a man in jeans plays with a red ball on a beach."
+  },
+  {
+    "index": 50,
+    "pair_sha256": "3e883583fb12976e7ade27409a6dc2738b51aee4d66b91737c1b522dac7f69ef",
+    "prediction": "people walk on a sidewalk next to a row of stores."
+  },
+  {
+    "index": 51,
+    "pair_sha256": "293245bd24192a87ba717329d9a2f5942942a47388b9c2105a9ac874d27b1b13",
+    "prediction": "a wakeboarder is doing a flip while being pulled by a rope."
+  },
+  {
+    "index": 52,
+    "pair_sha256": "b7a6c27347d288a210fd3f16c15ef52b23a19aeadae390561d6b3e1b075997b1",
+    "prediction": "a large crowd of people filling a street."
+  },
+  {
+    "index": 53,
+    "pair_sha256": "4513dab9853633b83dee56ff6a27a23da111e96cfbb1bf78813084ae8e070874",
+    "prediction": "a man walking in a hooey walking into the water."
+  },
+  {
+    "index": 54,
+    "pair_sha256": "23c2f06d08fca080e9332427b41d195453aedd374f901340af3411a57289f0b3",
+    "prediction": "a woman in jeans walks in front of a bus past a woman who is standing on the side of her sunglasses."
+  },
+  {
+    "index": 55,
+    "pair_sha256": "016d72daf637195b44755f9f21307264e3a657b197b3a0a5347e00b2529512ea",
+    "prediction": "a man in a pink shirt is sitting on the grass and a ball is in the air."
+  },
+  {
+    "index": 56,
+    "pair_sha256": "144d63e0fe1d9ed7f117b0d456e8c5c42a4c0e6fb63adaafb527b2c62830ab60",
+    "prediction": "a man parked on a beach."
+  },
+  {
+    "index": 57,
+    "pair_sha256": "b6675224d34f1172884fc5f9052167282daa650b4b8165a96334e9f25cd1ddd6",
+    "prediction": "two men in black in a city."
+  },
+  {
+    "index": 58,
+    "pair_sha256": "93854ae72d66a436f3fd44ff30c474aff73fef4bcbfb9bdd08a40b40f5306948",
+    "prediction": "the man in yellow pants is raising his arms."
+  },
+  {
+    "index": 59,
+    "pair_sha256": "20912bddf50b1acc78e7cb71a4b4e4fdbe4eae118aa212ddb3a888c133ba65f9",
+    "prediction": "two men wearing hats and walking sticks races next to a body of water at sunset."
+  },
+  {
+    "index": 60,
+    "pair_sha256": "76c09f0918873de0591b4ffd3052f22a2b54050254c66376409ca28f1d50cf82",
+    "prediction": "a cheerleading team is doing a routine on chairs."
+  },
+  {
+    "index": 61,
+    "pair_sha256": "653931155ffeb4ad9925ae4162860c8c6a4684a05c6e4dc6fa89e677d55046e1",
+    "prediction": "a boy plays with an adult by the picture while a girl watches."
+  },
+  {
+    "index": 62,
+    "pair_sha256": "278f651c5ff2a9465d851e1f8e83e53ee366755539e2da1471b9e92aed74f490",
+    "prediction": "a group of people competing in a public park."
+  },
+  {
+    "index": 63,
+    "pair_sha256": "47e086fbe1f51da539cb8672184f09a465db2a6b142de06f3c431e4ee151bdb2",
+    "prediction": "a man sits on a bench while holding his dog and looking at the water."
+  },
+  {
+    "index": 64,
+    "pair_sha256": "b1200b6fe49b9b5f207fa8439a564c227c24670782c79391707134ea543d5c63",
+    "prediction": "a boy and his younger brother are playing together on a playground."
+  },
+  {
+    "index": 65,
+    "pair_sha256": "23a2524e6a57b175db3c4a32b602d3908f88237d39739da9d85fae7132bca55b",
+    "prediction": "a woman dressed in blue looks into a black leather bag while people watch her in a sunny day behind her."
+  },
+  {
+    "index": 66,
+    "pair_sha256": "4f87ac3a6523ef649b82672bd40e9fa77bc9bde9e7097288c6aa11df15c1e70f",
+    "prediction": "the brown dog is standing on the sandy beach."
+  },
+  {
+    "index": 67,
+    "pair_sha256": "4e2d4543f5319c846a2a0074865799b2d4b3149d444bc39085b234e7122ebe56",
+    "prediction": "a woman sits with a basket full of fabric surrounded by fabric."
+  },
+  {
+    "index": 68,
+    "pair_sha256": "f68464bd6d81f2ab45ca138c33fc0d8bc7786ccf7b4aabe987b641cd63e48e48",
+    "prediction": "a man is grilling outside in his yard."
+  },
+  {
+    "index": 69,
+    "pair_sha256": "f25dd9d9cc80a0aa40c5cd47e6b5d7c66b78556bbcd31280e23a440fcc30b56f",
+    "prediction": "a woman sings in a club with a guitar set behind her."
+  },
+  {
+    "index": 70,
+    "pair_sha256": "63a62bff64252595bbbe42fa13f97c142a1f2de1ca31b2f5ffdcc135c0fed64a",
+    "prediction": "guitarist plays a red guitar at night."
+  },
+  {
+    "index": 71,
+    "pair_sha256": "285ef45c1879b5c934d5d3c0b7890dda45b8b7b4ec96fc081a2fc2089dabce47",
+    "prediction": "a child sits in a garden chair and looks at the camera."
+  },
+  {
+    "index": 72,
+    "pair_sha256": "698ed26324fa3bf9391c659e2e38e87de1134d71d779c79c9da15088d1d32091",
+    "prediction": "two women and three men look at the ocean."
+  },
+  {
+    "index": 73,
+    "pair_sha256": "c6b92edbb517fea606e97211ee8f5994163276668d7e861046f85483797f30cf",
+    "prediction": "a musical band with a violin playing the violin while a woman with a blue guitar looks on."
+  },
+  {
+    "index": 74,
+    "pair_sha256": "5f8809a69767c9c1a1a4a433da289e45af76966db431f17f9ccb6bef73d93e43",
+    "prediction": "a young girl swimming in a pool"
+  },
+  {
+    "index": 75,
+    "pair_sha256": "9252628a7073a813a798872bfaad0e0060b432453f84ab70476e5f6e3be67cb9",
+    "prediction": "several children are outside preparing their arm on their boebies outside."
+  },
+  {
+    "index": 76,
+    "pair_sha256": "ac9c6afd3fa587888c7c38a6779ebcfbe17d07056609e0813b76d021a9e9c46a",
+    "prediction": "three teenagers on a subway train being held by."
+  },
+  {
+    "index": 77,
+    "pair_sha256": "b869dc264e36fab22426ef4818d8fec0b70b58fde02b82eacb89458465882069",
+    "prediction": "a brown dog runs through the grass with his tongue hanging out."
+  },
+  {
+    "index": 78,
+    "pair_sha256": "316b4f19f609de30aadab9a47aa4f4c2695fbcf6e75a0f3e99663b03c4b2482f",
+    "prediction": "people sit in the grass, taking break in front of a building."
+  },
+  {
+    "index": 79,
+    "pair_sha256": "ea833a8f3ae9dc9e0654f8dc932431cefeab9c12bf007e74df0fb442672de102",
+    "prediction": "shirtless man in front staring in the distance while three women pass by a crowd in a crowd."
+  },
+  {
+    "index": 80,
+    "pair_sha256": "c5d34d0a88af05ccc8a0e0616a916f75f981ac51c8520a390b90f28f14d2c8aa",
+    "prediction": "two boys are unpacking fruit on the bike."
+  },
+  {
+    "index": 81,
+    "pair_sha256": "710417d7ccff591f8189d6ceb33686022783c189d9cbe4d3d362355c4ab29443",
+    "prediction": "a man in a black t-shirt is playing the drums on an annhed yellow line."
+  },
+  {
+    "index": 82,
+    "pair_sha256": "fcbf761b9c5fbd6333fc2cd44dbebeddf538601e8c9ea4657d3edeb18090f63e",
+    "prediction": "a young artist is painting a picture of a woman on a wall."
+  },
+  {
+    "index": 83,
+    "pair_sha256": "0171b1dc735ba4f71aa8a8336972569abb2381bdbbe46b7ca26c7c0a1daab2aa",
+    "prediction": "two players from the us-fation team of the us team is clapping their off surrounded by two opposing players."
+  },
+  {
+    "index": 84,
+    "pair_sha256": "29fa808aed99cf470ae19e780a555731d211d699386928fd8ccef646c6dfef1e",
+    "prediction": "a man is stirring in a pot in his kitchen."
+  },
+  {
+    "index": 85,
+    "pair_sha256": "481dfd65523492ec64273491f32886509e1c39b18f0d3010ce77449e91314dbf",
+    "prediction": "a boy is wakeboarding on the lake."
+  },
+  {
+    "index": 86,
+    "pair_sha256": "88dda6b32a4bdde320c146b386c01e71a545bf1dd13d39e6990f81a4dac72287",
+    "prediction": "a man is working on a hotdog stand."
+  },
+  {
+    "index": 87,
+    "pair_sha256": "3ba6d44bf524c70fca0911b2f542b153d6d585823da38d84d9f589131806ce6f",
+    "prediction": "a large group of people are various ages and folding sitting together outside."
+  },
+  {
+    "index": 88,
+    "pair_sha256": "e759309c760fd514541ed17e6176445234b5a317564c6fccc04d494564ffbce2",
+    "prediction": "a blond woman is pouring drinks at a bar."
+  },
+  {
+    "index": 89,
+    "pair_sha256": "7b5f2df54e5c7c6ca82ee02b4553f36bbca51924e8cbe3ee0fa0b6542e5952a5",
+    "prediction": "a young child in a blue and white shirt is holding happy a yellow plastic clown."
+  },
+  {
+    "index": 90,
+    "pair_sha256": "a686cf0f6e29e92ebcd5c50170f9e53172d05ade420d46a943f12379ad02c275",
+    "prediction": "a woman in black is talking to a man."
+  },
+  {
+    "index": 91,
+    "pair_sha256": "b7daa69a16d684a73f321b588db4d12721c697ccae8ec4d3819869f06977eba2",
+    "prediction": "the man in the japanese chef is preparing a meal for two people."
+  },
+  {
+    "index": 92,
+    "pair_sha256": "f42eb3463514d0ab59e7227b3435403af68184bd661822f804b5c909651c4b0a",
+    "prediction": "a girl jumps off the rocks to rock over the creek."
+  },
+  {
+    "index": 93,
+    "pair_sha256": "1aff048e6240fd61fec6227b447644fb583e39b95640a699044131d08dd81445",
+    "prediction": "a worker with tools kneeling next to two women."
+  },
+  {
+    "index": 94,
+    "pair_sha256": "87ba356d43f6637da301a1dae9c93199701e15d687d22a458b477e223b90e346",
+    "prediction": "an older man is cutting his arms and looking out at the same time."
+  },
+  {
+    "index": 95,
+    "pair_sha256": "d203cd54ef39f34276ad5d4fde10c898f6c448a8e01a3fac4d4e427631f12edf",
+    "prediction": "a child in a white karate uniform is practicing a move."
+  },
+  {
+    "index": 96,
+    "pair_sha256": "5ab6ab5ed3b85376e874fe7d9d07a77fad6ce2cd81a89ca9d92a7cf9f80fc051",
+    "prediction": "three men in their same vests hold up outside."
+  },
+  {
+    "index": 97,
+    "pair_sha256": "f85a4151acee189aaca74322730a925278eaf0dfd2db3bd3e42ce2984d462bda",
+    "prediction": "a woman is taking a picture of a baby in a pink hat being pulled by a man."
+  },
+  {
+    "index": 98,
+    "pair_sha256": "aa9267c2491394debad0ad23ca084dc06aff3c55ca47a53e41b52ee4eead3276",
+    "prediction": "a group of indian asian children are sitting in blue chairs in a class of workfos."
+  },
+  {
+    "index": 99,
+    "pair_sha256": "d8b11d3f02adb635b81d06afc3b065aa6ef8245b564882eb681ef78463dffa64",
+    "prediction": "a little boy in a soccer uniform holds his face and crying."
+  },
+  {
+    "index": 100,
+    "pair_sha256": "0ce560f51ba39e05fe8ca439fe97d719bdeded67450881bbf1e3c087b0ae3199",
+    "prediction": "a happy woman is preparing a show table in a coffee hall."
+  },
+  {
+    "index": 101,
+    "pair_sha256": "31aff129a312a0966d33c940e8fa99a0ab684b26c6fa9c3429c071680f7d973b",
+    "prediction": "a construction worker is moving some equipment at a construction site."
+  },
+  {
+    "index": 102,
+    "pair_sha256": "53a16a114870d20ced8530c2d2477d7f8904adf93fc8f992f4200948c34a6585",
+    "prediction": "a woman is walking in the softball after a gaonly of freeges."
+  },
+  {
+    "index": 103,
+    "pair_sha256": "80aedc545bd48684939b149b7630943ee5ad5553802d86d2564821504632abdc",
+    "prediction": "a man in work clothes is giving another person to another person."
+  },
+  {
+    "index": 104,
+    "pair_sha256": "a4156d5b9e376c66a1e995cdfc47b3bb9471ebc7133fb62152d825d07d634136",
+    "prediction": "a group of people climbing in a cold race."
+  },
+  {
+    "index": 105,
+    "pair_sha256": "aa39701fb7b79a0a7820a95372ad9af3f8479c1d2088c23fc4f230259d87bc14",
+    "prediction": "a rock climber with a blue helmet begves to free off."
+  },
+  {
+    "index": 106,
+    "pair_sha256": "78e8e47e172c63961bb7fa708686d357a21481c09fd574fa8c403e19c210b93f",
+    "prediction": "a man is performing a handstand on a round sculpture."
+  },
+  {
+    "index": 107,
+    "pair_sha256": "98c63b84ac100277c5db449aa13e2dd87c476426d436774572ba077bf234675d",
+    "prediction": "a child is sitting at a restaurant table holding a paper mask."
+  },
+  {
+    "index": 108,
+    "pair_sha256": "80257c0d863115b68ddad634bb17821f01223b4cf8c36884630d347622f14ca6",
+    "prediction": "a brown dog wading into a lake to get a stick."
+  },
+  {
+    "index": 109,
+    "pair_sha256": "92845adb2081100f9c78ca29f953dee6358fa07c8eae2621e42775ccc2d85e53",
+    "prediction": "a mother is putting her two small sakes from the rocky shore of a rocky shore with very blue water."
+  },
+  {
+    "index": 110,
+    "pair_sha256": "b1c63e582f412efbaed2dfe7ec27947f52db16e9da56a7b71c13d453d5c6cbb8",
+    "prediction": "a young child runs next to red chairs."
+  },
+  {
+    "index": 111,
+    "pair_sha256": "92135627f6b9f6f2592f31be99e1dbe57e9a27744f2d0c7c0fafc192032905ae",
+    "prediction": "a girl is sitting on a decorated bike, with a small boy on a decorated bike while another girl takes a picture."
+  },
+  {
+    "index": 112,
+    "pair_sha256": "3a43510e9a4f5822f2efbeaf3681edd9e3736602577b07638852f797abf8459f",
+    "prediction": "a black dog is hitting a ball in the water."
+  },
+  {
+    "index": 113,
+    "pair_sha256": "9f939f6bc5ea7d77a2527bdc9afbcf864a341e0d3dc71f8464f728a584651543",
+    "prediction": "a man in white pants and a blue shirt kicks a yellow boxing bag."
+  },
+  {
+    "index": 114,
+    "pair_sha256": "f62771ef70308ed3f3fefd6a668ad9ff2f3152fd5044b3970a114e75b82e5c1e",
+    "prediction": "two indian men participate in a ceremony."
+  },
+  {
+    "index": 115,
+    "pair_sha256": "a864fbd0dbc34441f6a44cecd95d8f170b49224635b0f33facb647b41085de1d",
+    "prediction": "a boy with his nose and hands stands in a video gall."
+  },
+  {
+    "index": 116,
+    "pair_sha256": "411a7482ccaaa59e0e77f014c98bf170a2dc49e57cf5379fb39c6a065ff334db",
+    "prediction": "two paddles are paddling on the ocean in a canoe at the ocean."
+  },
+  {
+    "index": 117,
+    "pair_sha256": "2aa44a3a59376b6cdfd91455645ff04399d7013b3794b218d49ca7040f916dcb",
+    "prediction": "people stand outside in a crowded subway platform at the outdoorway."
+  },
+  {
+    "index": 118,
+    "pair_sha256": "a5386ef48c23e762e640605e3adc6e4f0d770f9b70fa3b92b18f1892624451c2",
+    "prediction": "man climbing wall with fire in hand."
+  },
+  {
+    "index": 119,
+    "pair_sha256": "8b688d9c0fedc8143d71700d7a49f9e544de14227d7cc339b24dd40f659be326",
+    "prediction": "two brown dogs run through the snow."
+  },
+  {
+    "index": 120,
+    "pair_sha256": "7e81b41b768bb88cc1773886fb46376727ac6bb28da77e3c416d6f0106b9a622",
+    "prediction": "stage photo of a young band playing for a theaterer."
+  },
+  {
+    "index": 121,
+    "pair_sha256": "af75d2610cd897fe608f29e9d1cc80fb9203f11728fc16b8025d0de1897ea328",
+    "prediction": "a baby in a christmas costume looks at the camera."
+  },
+  {
+    "index": 122,
+    "pair_sha256": "ee209b0f191f652d8da6b2b89f64d6b74c315726dedb66ade05f303a5a523a22",
+    "prediction": "a man sits next to a computer monitor."
+  },
+  {
+    "index": 123,
+    "pair_sha256": "ce40418a972a6bca55b8d0ef4349be5c58735bc9e889b926d9f5b2411c6fa97b",
+    "prediction": "this woman is just while holding a lanty wom is laughing."
+  },
+  {
+    "index": 124,
+    "pair_sha256": "9463916c3ecc02715f7ece28c3ec976dc1d15a515a4b0a976c0620c6895506c9",
+    "prediction": "people in a building, one of them is taking a picture."
+  },
+  {
+    "index": 125,
+    "pair_sha256": "329df92a04de8af4f48d7d9c6c0a7dddb229f0cd689848d8b8215984e29ee147",
+    "prediction": "four white dogs with muzzles jumping over a red wall."
+  },
+  {
+    "index": 126,
+    "pair_sha256": "173ee60dc5f74f9090e16612693acfbdc6fbfa1c697db31aa75e39a90c578be4",
+    "prediction": "the woman in the blue shirt is holding a baby."
+  },
+  {
+    "index": 127,
+    "pair_sha256": "af437d7d72f1d6fe07feb221e4c9d6984b61c7587cccbe7214e8dda91f423593",
+    "prediction": "two people sit on striped chairs chairs in water."
+  },
+  {
+    "index": 128,
+    "pair_sha256": "261c5b1afd2494d06a520e8496aab5132ae1acb85aeb329294c2a7038a03e0c8",
+    "prediction": "an old woman sitting at a loom making fabric."
+  },
+  {
+    "index": 129,
+    "pair_sha256": "51a1edf1cbbd9bad12d31cc9ccf00941a75bc08b618829e901e5bc3c55543e76",
+    "prediction": "a boy looks over other people in a plaza."
+  },
+  {
+    "index": 130,
+    "pair_sha256": "743d5fb3ffb7a3a80d282872b7251f1134f88e760e3207e99f9e4791ffeb7f97",
+    "prediction": "a man in a blue jacket holds a boy's shoulder."
+  },
+  {
+    "index": 131,
+    "pair_sha256": "d20e1b9b0437ac0009283cfb336959fd56b7fafd23002c12b65d1f35dd80eb1d",
+    "prediction": "three brown dogs are jumping up at the blue in blue."
+  },
+  {
+    "index": 132,
+    "pair_sha256": "553bff8c13419439b1b7c4063248b5c328f67d61dd99fca686b09df20c74350d",
+    "prediction": "a boy hangs out the window of a swing at a trail."
+  },
+  {
+    "index": 133,
+    "pair_sha256": "b490f9c5b9cfa0d677478a27e088cd2c30a47ea704f79dac3e94640aa0665a79",
+    "prediction": "a man in a gray shirt jumps over the top of a sand dune in the desert."
+  },
+  {
+    "index": 134,
+    "pair_sha256": "7a181c68e0e966fa71f5b223b7c9ffd39a913915497329e6acde3875ac40b8bc",
+    "prediction": "a child in a yellow shirt jumps and walking."
+  },
+  {
+    "index": 135,
+    "pair_sha256": "64cba22f891647a80bfc4a508bb7b9fc7e056acdb3e350ad4ce06771b762727c",
+    "prediction": "a worker in a yellow jacket is walking to work on a building."
+  },
+  {
+    "index": 136,
+    "pair_sha256": "6433fb521d9d42016953dcfc7d8ed8d14606ab6c3b2e8ca0e07b6a177bee43bf",
+    "prediction": "a man in a bray hat is talking to young adults."
+  },
+  {
+    "index": 137,
+    "pair_sha256": "0eedcc247f44441ea7f4c27102cb3696615c7ab2250031fca48fb2ed50ccfa81",
+    "prediction": "a couple of beer, wearing a christmas, are on the ceiling with christmas cans."
+  },
+  {
+    "index": 138,
+    "pair_sha256": "ba42922f7634c473e82eb305f75431010a76fdc068b34e16df4fac16173d4a41",
+    "prediction": "a man about to board on a cliff above the ocean."
+  },
+  {
+    "index": 139,
+    "pair_sha256": "e471e1aa5adac6d982e2f0c6f0ba3ce4ca37f29b3db9c9e3bd56c693ca96f034",
+    "prediction": "a man in black walking in the snow to his vehicle."
+  },
+  {
+    "index": 140,
+    "pair_sha256": "f79577a2589d2fbb588961efa07458732c0fea3d66481eefc6084a223b2f36b5",
+    "prediction": "a fumbter leaps for a ball."
+  },
+  {
+    "index": 141,
+    "pair_sha256": "dbf4c00c9e1133b89d25a3c8bb3d09bfdc6dbd0eccf1dc3ce6528aec853e8115",
+    "prediction": "a male police officer wearing a blue uniform and a sunglasses smiles outside of a store."
+  },
+  {
+    "index": 142,
+    "pair_sha256": "4bbfe9d1ae01080ace93b3a9c851a13ec8623f343c45df91f281a758033e967b",
+    "prediction": "a family is walking through a park."
+  },
+  {
+    "index": 143,
+    "pair_sha256": "d25be1c798b6dc12d2e2e1de4e0b7ed7fb7814d217b835ffa4cb7ef08a9e490e",
+    "prediction": "a man in a green hard hat and safety vest looks at the seats."
+  },
+  {
+    "index": 144,
+    "pair_sha256": "253143b6cb6f378278b12da85ab9ad497f263d252eaa208407d1e0c035e69143",
+    "prediction": "a child with pink free on his head dances surrounded by confetti and balloons."
+  },
+  {
+    "index": 145,
+    "pair_sha256": "61a0fb7223a2d9d9979cb9e9b996a2b952306e97b65fcc2d258dfac497a1a475",
+    "prediction": "a dog with stigs is sniffing something on a river's edge."
+  },
+  {
+    "index": 146,
+    "pair_sha256": "3f5dd1c747909d148a5ce694821183f616121ebd1ea1b52829c85856b96d0b76",
+    "prediction": "a man prepares his stand for the day."
+  },
+  {
+    "index": 147,
+    "pair_sha256": "99220314e850f223b229c5fd99ff2177db127ef1fbd5fd8303af76dc5bd51adf",
+    "prediction": "a man in a red shirt is looking at a board, at food."
+  },
+  {
+    "index": 148,
+    "pair_sha256": "21c3219494b186260e9487f7755417276db7bc4884edd73365ef5b93d09650a9",
+    "prediction": "a young lady in white is holding a tennis racket."
+  },
+  {
+    "index": 149,
+    "pair_sha256": "834587fcd00662c7c5dc1fded23f5e7cd7c9f92b155bb07b1d31c993d62c73fe",
+    "prediction": "a boy in a red shirt is digging in the sand with a yellow shovel."
+  },
+  {
+    "index": 150,
+    "pair_sha256": "402b5a05bdabe4647745278b2c04ced90b97745bda1595a29065df0755f7eed4",
+    "prediction": "a person in a pink jacket sitting on a wooden bench."
+  },
+  {
+    "index": 151,
+    "pair_sha256": "f10756ab9eef33441a55dea8fa79ab2576e92c2350e4aa5e8776ad907547b933",
+    "prediction": "a man in a white shirt looks through a window of a metal structure."
+  },
+  {
+    "index": 152,
+    "pair_sha256": "c1e5fd004377cf20f649b1149b3b9a7cd4edb11641efc038c2f80c4c5c2fe810",
+    "prediction": "a woman is holding a small white statue."
+  },
+  {
+    "index": 153,
+    "pair_sha256": "dd8543b09eaa3906ed63426b316bab452f174eb3a255972edd2f18f444f1c705",
+    "prediction": "six children without a shirt play in nature water and splashing."
+  },
+  {
+    "index": 154,
+    "pair_sha256": "53d16d8475dd344319cebfbd100f4cc12df693ac78188cd17c3f894f8fa0e9c4",
+    "prediction": "two people riding bicycles through a mountainous landscape."
+  },
+  {
+    "index": 155,
+    "pair_sha256": "c1e5ef25a19128bd55a5414de73b8512ddcf7dfac7bc9faf392461e845863565",
+    "prediction": "a girl is riding a rope race on the sidewalk near a garage."
+  },
+  {
+    "index": 156,
+    "pair_sha256": "7bce6d6e3d4a8e571f9de1bf7ca512f12079a3e23504171f13eb1b58cd8d4703",
+    "prediction": "a man is wearing an orange shirt and helmet."
+  },
+  {
+    "index": 157,
+    "pair_sha256": "820e028f850f167f8e8cb16d33286c88575fc385b767ad63bdb0ac1aad551b16",
+    "prediction": "a little boy is playing with plastic blockss and a adult watching him."
+  },
+  {
+    "index": 158,
+    "pair_sha256": "c5229abc5194fa1221361c66f1cc9f84e980b8889d9a619a05d66f088203da8a",
+    "prediction": "a little girl tending to a christmas plate."
+  },
+  {
+    "index": 159,
+    "pair_sha256": "52e7ad04b54e02e216ba53544c06f7eeb5334ccdb87efa6f55592c18402aa7e6",
+    "prediction": "the woman in blue is operating a camera to two other women."
+  },
+  {
+    "index": 160,
+    "pair_sha256": "b489b195b62eef44fdb61bf5e170984489e56a77686b5a2c6b06cd70343d71b9",
+    "prediction": "a little girl is trying to take a nap on a momemade couch."
+  },
+  {
+    "index": 161,
+    "pair_sha256": "2fe69ec432244ce984b7d632f574e4344397202613f504132a1053c8add3fbc0",
+    "prediction": "a brown and black dog is running on a path in the woods."
+  },
+  {
+    "index": 162,
+    "pair_sha256": "0942e330837833ddfff510e3b7c3a14fb70711e4f2a6f4b882804036bd148c27",
+    "prediction": "two dogs are playing on a tree."
+  },
+  {
+    "index": 163,
+    "pair_sha256": "12b87a1dd5b8402d1e4627b6588aa5df258b4739ecb57441876f8f27870db6a6",
+    "prediction": "a navy blue boy wearing a black coat and pants is climbing the camera while the camera is on the dog's stow."
+  },
+  {
+    "index": 164,
+    "pair_sha256": "33afb6bc7e24b9478cae0874d02115e6453e95bae9cfefaf7d70724b357617b2",
+    "prediction": "two men in green preparing food at a restaurant."
+  },
+  {
+    "index": 165,
+    "pair_sha256": "b409a6c898119c69c444feaa3869c97733872015298c67ddcdcea911cb4e2213",
+    "prediction": "a man in a black leather and cowboy hat strolls on an renaissance festival."
+  },
+  {
+    "index": 166,
+    "pair_sha256": "4199e148659fa3fc60735e5d6df9082257ee7fe8378636ddcdaad47270829db8",
+    "prediction": "a dog running with a yellow toy outdoors."
+  },
+  {
+    "index": 167,
+    "pair_sha256": "ffe8db750a15b48e866b83ca05960c43091ca6737e9df03c90538812cdd3ec0a",
+    "prediction": "a dog is running in the snow carrying a coat."
+  },
+  {
+    "index": 168,
+    "pair_sha256": "7ee8e9f20507fb29005178d3076c8681f49746bdf1c22e983aa1384dea78ffc6",
+    "prediction": "a family playing with her dog on the beach."
+  },
+  {
+    "index": 169,
+    "pair_sha256": "14005a289ca4e22c3834fe2c63eace27da9683258a3fe733d9f2c4e683dfd799",
+    "prediction": "a woman and a child embracing while the child is directing the same to create."
+  },
+  {
+    "index": 170,
+    "pair_sha256": "f8e7842f16eb945dd243d2e7a981e2afed9ee9c1df0b026629145429342b23a2",
+    "prediction": "two men and a lady are standing outside."
+  },
+  {
+    "index": 171,
+    "pair_sha256": "6547dcf085c061afbd6609061e2139673fb4cfd982ed446eae4e37d54101b77a",
+    "prediction": "a group of men using a logs to push a boat out of the water."
+  },
+  {
+    "index": 172,
+    "pair_sha256": "1928a31c08c14fb29c6f2dfbf4a55a5d24b0d89455c27ba99d37bcf9d7aef659",
+    "prediction": "a man drinking out of a winegular while reading a newspaper."
+  },
+  {
+    "index": 173,
+    "pair_sha256": "2897768555e5cf8b86e9533b5b9ef33fafa49ae05230f7d74c95743079b373ba",
+    "prediction": "a man in all black plays a piano."
+  },
+  {
+    "index": 174,
+    "pair_sha256": "c78e5607a654339f24d6eeda062aec664e9009106940bcbc33acc6e2608ee7d0",
+    "prediction": "a boy in a blue jersey and yellow shorts is playing soccer."
+  },
+  {
+    "index": 175,
+    "pair_sha256": "d895ccfc2280bc544712baa7efd9e87a82b579dd67393f1123d81a4791a52139",
+    "prediction": "a man is standing on a rock with his arms spread out of a bird."
+  },
+  {
+    "index": 176,
+    "pair_sha256": "414812ae30084ce84b124659b12c26f51c0262019e763d5da2e4b52c224d2023",
+    "prediction": "a dog is drinking water in the grass."
+  },
+  {
+    "index": 177,
+    "pair_sha256": "0630055d1542d987685f765b8b808f3297883e24c78c05931ff3a453e5d2f047",
+    "prediction": "two women in tank tops looking at the camera."
+  },
+  {
+    "index": 178,
+    "pair_sha256": "53f9c9ad2bc9d847463184efb3b92971d730a5c66bf5d4d66f2cbc19949680ea",
+    "prediction": "a man is sitting in a barber chair, preparing to a shave."
+  },
+  {
+    "index": 179,
+    "pair_sha256": "0eb906f6c880c8a3cceb191542c0e4e3c370afe80adc6c2d3f969155cedc70e1",
+    "prediction": "a small child in green boots plays in a mud puddle."
+  },
+  {
+    "index": 180,
+    "pair_sha256": "21b78a3ff93c682176c3008e96fbffbd041268b8d8d2be3c6f887321de217788",
+    "prediction": "a man is cutting wood with a chainsaw."
+  },
+  {
+    "index": 181,
+    "pair_sha256": "066025f6079561910704b4d572a8f73c935c73476b0130cf7f8a2c5dae1bd748",
+    "prediction": "a man is sitting at a picnic table with a tray and semture beer from the back."
+  },
+  {
+    "index": 182,
+    "pair_sha256": "617cd688ae9a418fc869245a835a7b9b311e0bd27daabe8c175b289b20aafa4b",
+    "prediction": "the boy in the black t-shirt and blue jeans is holding a red baseball bat."
+  },
+  {
+    "index": 183,
+    "pair_sha256": "34ebe76c2a693d152299eeee60b0c60790434ba21f5c7fc4f9e01a8920e82fce",
+    "prediction": "a dark-haired man with a beard, glasses, and a hawaii shirt sits on the grass."
+  },
+  {
+    "index": 184,
+    "pair_sha256": "939d50b27f96cf0999ff6da75da4b958154f0045d3e7eff8ff9d715b8bcf438f",
+    "prediction": "dogs running on a dog track."
+  },
+  {
+    "index": 185,
+    "pair_sha256": "77f437d28b13b85e57be695ad2431fdc93496ff2557f7ee6e56857df6e5cc2f2",
+    "prediction": "a light light-cican biker is fixing a pick up that is fixing a selection of anly as he is fixing a balcony."
+  },
+  {
+    "index": 186,
+    "pair_sha256": "3b8ea82fd2a5c94e5d7770525de4a33c34b9de8a87da69776b43b8a591c75f7f",
+    "prediction": "two german shepherd dogs are on each other."
+  },
+  {
+    "index": 187,
+    "pair_sha256": "d9a0d23928d50aed84197ec525d56b35c91f888ff3fc9a004fca38492da8532f",
+    "prediction": "a group of people standing around at a event."
+  },
+  {
+    "index": 188,
+    "pair_sha256": "2130e7d8f7cec1aa7d7441e26416f90e98680b89ad69e3143cb850ab19bc3fb7",
+    "prediction": "a brown and white dog is taking a toy."
+  },
+  {
+    "index": 189,
+    "pair_sha256": "de1c75614844b09bce94a346304fc1bd9676aac942f06e041b5221b5cb50b8a9",
+    "prediction": "a white-haired man plays the accordion between some buildings."
+  },
+  {
+    "index": 190,
+    "pair_sha256": "6873634bf5269c6cdc6cb0256bf7cefc8e90b9a0c48ff27c7de6e4a07ba9e6fc",
+    "prediction": "a woman with brown hair is sitting on a bench in front of a cafe."
+  },
+  {
+    "index": 191,
+    "pair_sha256": "1146756198752596dc564dbfe220461ae4f5577cbbb31ea3867e13e08304949f",
+    "prediction": "a man is playing next to a bicycle."
+  },
+  {
+    "index": 192,
+    "pair_sha256": "58a957a4b441751c3ce75ea51d91bb032c736e821871c3a89dcea3a491dd565b",
+    "prediction": "two children are on a stall holding a rope."
+  },
+  {
+    "index": 193,
+    "pair_sha256": "2d4d40c41b5a02305f77323307acb222a8bebe7ea37c44d481631671afcc8885",
+    "prediction": "a man on a motorcycle is showing a trick on a racetrack."
+  },
+  {
+    "index": 194,
+    "pair_sha256": "5ae023389fb45c27e781bed8b69e0aa7277092223372bfa7cb2f1f26ec35da81",
+    "prediction": "a young woman with a scrarary cloth is relaxing over the face on a wooden deck."
+  },
+  {
+    "index": 195,
+    "pair_sha256": "5402adf7ca0f9464c99243f4514605ef481d80daaeab6cd8000cf60a45f7a582",
+    "prediction": "the woman in the brown shirt is sitting on a bright red bench."
+  },
+  {
+    "index": 196,
+    "pair_sha256": "0277dfef45927971ed71db2718a3fa52066ae7b7ff100e3a8aa95f36c274a1a7",
+    "prediction": "a dog runs on a log over a small river."
+  },
+  {
+    "index": 197,
+    "pair_sha256": "aa708fed32a62b97a54c9623b05bdd48677714b1fa76f349ca51cac06dbd47e1",
+    "prediction": "a young man in a white t-shirt and green and black shorts is standing on a peer."
+  },
+  {
+    "index": 198,
+    "pair_sha256": "b9a92c11f52ff65a3e2846a0d910d7033aa7c762424be74557a7e23c1ea1bef6",
+    "prediction": "people are all in the group of the group of umbrellas."
+  },
+  {
+    "index": 199,
+    "pair_sha256": "27718e8e18dabbabe63720872a09f912cd93cb60e891d70d071bb442ce82511a",
+    "prediction": "a man is doing advertisements with a giant sign that is hung on his bike."
+  },
+  {
+    "index": 200,
+    "pair_sha256": "378cc84bf4d3b7dcd682e983bd20fe941462f3e71f100fea6064106a50e46f7c",
+    "prediction": "a man is throwing a tree branch into a canal while two dogs watch."
+  },
+  {
+    "index": 201,
+    "pair_sha256": "c622ec51937abe74b79d14d1a68b60b15bd1902c19a21444c3b3c0ec3220970a",
+    "prediction": "group of older people playing instruments in a tent at the water."
+  },
+  {
+    "index": 202,
+    "pair_sha256": "f2b976cbd3609a6327a82fbe16d7b1e96128c86b3526b31cc36bf58d527b0422",
+    "prediction": "a view of a busy city street."
+  },
+  {
+    "index": 203,
+    "pair_sha256": "c2c71928328e8b7a1e2f88d4fbfffc380c733417f99d10af174b78b768b569da",
+    "prediction": "a young blond woman is holding a white rope on a sunny day."
+  },
+  {
+    "index": 204,
+    "pair_sha256": "c8cadf0fead9bdaa49f237bf5b996e9e80e2e3224a410f944292b3bde6bfac46",
+    "prediction": "two people in blue shirts stand with an an-cque outside."
+  },
+  {
+    "index": 205,
+    "pair_sha256": "1a6aaa9b997c96d6a04caf40de8ebad0a33eb63a692bfd8e8e335d7e55ed2583",
+    "prediction": "a black dog jumping into a pool."
+  },
+  {
+    "index": 206,
+    "pair_sha256": "9e239347c0575147db6905068cab26c06acec514ce2366b12d9dc5c21027f55a",
+    "prediction": "a cowboy is riding a wild horse in a competition."
+  },
+  {
+    "index": 207,
+    "pair_sha256": "d3ed7be0ff535da178b359718641ad88716b339d6c136f731d47844e505a970e",
+    "prediction": "a group of railroad workers doing maintenance on railroad tracks."
+  },
+  {
+    "index": 208,
+    "pair_sha256": "51f2c0c5addeaf23bbd6004144503d9a20af1962b454b4321ff18f61feed5ca8",
+    "prediction": "a worker in an orange vest is working with a shovel."
+  },
+  {
+    "index": 209,
+    "pair_sha256": "7c9a5be34c224e3d0807579fdb8ed3e411b186f6dafae030f9de0c966f6ec47e",
+    "prediction": "two construction workers are having a discussion at a construction site."
+  },
+  {
+    "index": 210,
+    "pair_sha256": "a860023c83f3fbee2dc467b8fc7d8975dfbf46a7a868416f9debfc5ba785d4f1",
+    "prediction": "three men are walking on a mountain."
+  },
+  {
+    "index": 211,
+    "pair_sha256": "b8f7863b1041f779b5240686669c6c715b6995261375ad9db9ffb896562100f1",
+    "prediction": "an asian woman in a wedding dress with flowers is posing on a bridge with her bridesmaids."
+  },
+  {
+    "index": 212,
+    "pair_sha256": "892905b7e5c567b9e655dc83e5202ce61be00372c5ee1acb0a4bdaa45777ffab",
+    "prediction": "a young man is taking his guitar in a kitchen."
+  },
+  {
+    "index": 213,
+    "pair_sha256": "43df6e0797da500f21a47e7728485115d7640c9ccd07c91f9bd09271c8f7a802",
+    "prediction": "three boys play with dough and water."
+  },
+  {
+    "index": 214,
+    "pair_sha256": "4ec2f468464051f89b0c1b642a223fb886b63bbca5a2579580188baec5adc3cf",
+    "prediction": "three workers are doing out of a scout stand on the sidewalk."
+  },
+  {
+    "index": 215,
+    "pair_sha256": "18097c32c900ecc72fe03703cc65174abaf5dd84a294f41a189d6c9724c139b2",
+    "prediction": "people relax in a forest next to rawings."
+  },
+  {
+    "index": 216,
+    "pair_sha256": "02aa0aedce86eb2761a7663b3f756208ab65cc533dbcf13803f2b2ca3ec87d9b",
+    "prediction": "a chor gathering in a church."
+  },
+  {
+    "index": 217,
+    "pair_sha256": "4df758b07537ffdd558d1a0344e202077d953a2e488e54c6bc8c999f97b2891b",
+    "prediction": "a group of teens jump in the air at night and making their pose for the camera."
+  },
+  {
+    "index": 218,
+    "pair_sha256": "8084d9ea024b99d1188eb62d7a48e2f4c5874a2bbdffd6282bbac9f93fe2774e",
+    "prediction": "two men are kayaking down a river, in kayaks, one orange and the other blue, are walking down."
+  },
+  {
+    "index": 219,
+    "pair_sha256": "e6bf35f3c2631c3cdb4bcf166313a70cfbcb18d9fd8823f36a88010be6bf7cdf",
+    "prediction": "two workers are painting cement on a brick building."
+  },
+  {
+    "index": 220,
+    "pair_sha256": "4872efc1dde5bbc9cdc7ea5825c9d92d4d5979059bf5ccf03b11bd2fbc028060",
+    "prediction": "a lady in a rushian sweater and jeans is sitting with her hands on her left knee."
+  },
+  {
+    "index": 221,
+    "pair_sha256": "4b14d5e395c20a0d09c8509b3c00e446a497aeb26e2fc9b6b5392b0e51873805",
+    "prediction": "two scastors are in the middle of a match for a honed audience."
+  },
+  {
+    "index": 222,
+    "pair_sha256": "dfdf328f086e5972ea656c96195f43f09feb174f65caff129b936509b1a70512",
+    "prediction": "a soldier relaxing and waits in an airport."
+  },
+  {
+    "index": 223,
+    "pair_sha256": "85c618a748922602b52b8a7342b09a90d7ef81ff90c1b6404100f5c4429ee684",
+    "prediction": "a man in a yellow coat is at a fire, a boy looks on at an oxe."
+  },
+  {
+    "index": 224,
+    "pair_sha256": "342ce2b2cefe89537c83d2fb82b3a4c1a77f1c0b32a23536cf898b44e3b6ddc3",
+    "prediction": "a man and a boy on a rocky beach."
+  },
+  {
+    "index": 225,
+    "pair_sha256": "861a6658a8513ec189fb4cf8060c2e3c9fa9f1f9c1e55e5329d7fb3b45d6d4d8",
+    "prediction": "a woman on a boat name \"elral\" is making the water hanging into the water."
+  },
+  {
+    "index": 226,
+    "pair_sha256": "021307ce2971a21aeebace77373737c8bc9990d80bca2776f0be8c6d2d7eecba",
+    "prediction": "a boy sits on an object and looking at a telescope."
+  },
+  {
+    "index": 227,
+    "pair_sha256": "30a46d98771676fd73bdc21dd8b2cad7246ceec69a5497ec0fa6a6dfbd8465aa",
+    "prediction": "a barefoot young girl in a pink dress jumping outside."
+  },
+  {
+    "index": 228,
+    "pair_sha256": "4ddb7d7c7cefd5b6f6f16e174c773f292bddbbeb03e21498e1a20f306b6e0eac",
+    "prediction": "many people sit around a tent outside."
+  },
+  {
+    "index": 229,
+    "pair_sha256": "a03e0bc5162fe062724ba6f08697f5c801e41d43f31d7b25e4ee104c3eba3958",
+    "prediction": "a teenager in a black shirt with the \"asid of the \"asi-ci-like000s\" is sitting down and playing a drum."
+  },
+  {
+    "index": 230,
+    "pair_sha256": "fae671dd60857d50532ab8cc6b72e463bc04384a83134c8a28b83ec9a270ed80",
+    "prediction": "a man selling goods on the side of the road, performing a large mountain in the canyon."
+  },
+  {
+    "index": 231,
+    "pair_sha256": "7ecc10544de4fa1d4cc67cde5656fc8e9a87eacdbe212eaad72ad205b37f5e09",
+    "prediction": "the girl in yellow is laughing at the girl in orange watches the girl in blue watches."
+  },
+  {
+    "index": 232,
+    "pair_sha256": "f1d275a31c5cfa4434764e9d23158a76f837f75bf5637285134eacaa5698ec6f",
+    "prediction": "a dog jumps over a hurdle outside."
+  },
+  {
+    "index": 233,
+    "pair_sha256": "46de406ef5f76746bc02877ea088e22d494313c5f11a08b3a05b3df3a96b468b",
+    "prediction": "dog with black collar wings in dust and dry leaves."
+  },
+  {
+    "index": 234,
+    "pair_sha256": "6de551566cc5a1a8faff4239a55353f111d63b3f8c35ce63f7fdc1c615cb4f3f",
+    "prediction": "two brown dogs play with each other."
+  },
+  {
+    "index": 235,
+    "pair_sha256": "4303db0d0d6ca2f65e6472664acfebed85d8fff0ed1568f14119ba489a44a7f5",
+    "prediction": "a man with a mustache and beard holds up a pan of fire cream."
+  },
+  {
+    "index": 236,
+    "pair_sha256": "f73b8a635904cbc0dfa3817cd69b7a0fed2489cfbc755cf793eb4c0c1703c559",
+    "prediction": "a man with a clothing out of the unky latad is hitting a bell."
+  },
+  {
+    "index": 237,
+    "pair_sha256": "3e7445deb9ef49cc603fdfb648881d7d4e45518b4e25c8494fe6d4ea1f214ee2",
+    "prediction": "a man in a black shirt fishing on a rocky shore."
+  },
+  {
+    "index": 238,
+    "pair_sha256": "30d2291d8691f7e80e24c0a7ca623320203fcb2a6f79175ec8a6ed72f5a27881",
+    "prediction": "two dogs are trying to put their nose their nose."
+  },
+  {
+    "index": 239,
+    "pair_sha256": "27ef9fa3cee756fff9a78490c2e3ef47c203eb3409a6eb4e9245768de685e10a",
+    "prediction": "two men are talking on the sidewalk while a car passes by."
+  },
+  {
+    "index": 240,
+    "pair_sha256": "85b0e4528a4f7997b9cc5de9b5f31feb31e8531f225e46d82917154ffe65cbf8",
+    "prediction": "a man sits and waits for cowey."
+  },
+  {
+    "index": 241,
+    "pair_sha256": "61f573f4332552413cdd10aaee317a39f112228ed555bb40cdc6f71dc47ae448",
+    "prediction": "people parked with a school bus behind them."
+  },
+  {
+    "index": 242,
+    "pair_sha256": "2245a1a824568c4698480e291d51196d4d7287217c4a0263cdbb4bcf84485bad",
+    "prediction": "two women in similar t-shirts walk to the left."
+  },
+  {
+    "index": 243,
+    "pair_sha256": "bb7beeb8f198b0938dc1de10bc97133c08186303c0b03e24ad91848ab1696758",
+    "prediction": "a young child in an orange life jacket holding a paddle and is paddling in a blue kayak on a body of water."
+  },
+  {
+    "index": 244,
+    "pair_sha256": "c2ebb6a06920aa7e7aadd157669ee62e3c258e5272cf4325e51909a9be363114",
+    "prediction": "people walk on a path in a park full of trees."
+  },
+  {
+    "index": 245,
+    "pair_sha256": "fab70370750ae3513a2da4228f12e3223d796d90ea380c3ed6ad9c23142fd2af",
+    "prediction": "three young adults talking in a crowd that looking intently."
+  },
+  {
+    "index": 246,
+    "pair_sha256": "bee43e70b5f4e2623b5bd85fe1baccb19359421276c9a81227b2561539790a91",
+    "prediction": "a woman and a child in front of her idyish house."
+  },
+  {
+    "index": 247,
+    "pair_sha256": "c6004c3a0b48866d9355ae4089bb1f18361ac8e13c46cc33dde73e9d1c590685",
+    "prediction": "a black man and his two white friends are hiding on the heads together."
+  },
+  {
+    "index": 248,
+    "pair_sha256": "fd7947f094b1e8f2b402434d71f55f1b7173f9bda0dc5ea3c41d520f61df3f17",
+    "prediction": "a young woman in camouflage is sitting on a hardwood stall."
+  },
+  {
+    "index": 249,
+    "pair_sha256": "91fceb026a2da712300b5311dc70f3a02a8b9827500aadcb510d036aba627211",
+    "prediction": "a tan dog is running on the mountain."
+  },
+  {
+    "index": 250,
+    "pair_sha256": "5b1786eb5fabf3bca09e27132be7ff718f84c456fee481e89cb3b6e79508524a",
+    "prediction": "a boy is posing with a large green innct on his nose."
+  },
+  {
+    "index": 251,
+    "pair_sha256": "f044994cd50cd25ee0075daaa763ee816c96fbb3c97f2a4fd30aad8578dc2d8a",
+    "prediction": "a bald man protesting for his brown and black dog jumping for his brown and black dog."
+  },
+  {
+    "index": 252,
+    "pair_sha256": "99c663c093ea914a22189050077db945d95261383f30ffac29792e815fee832f",
+    "prediction": "a crowd of people on a busy street in the day."
+  },
+  {
+    "index": 253,
+    "pair_sha256": "72f2241c8bfff779a530c75f7a1abc19c9e15469befe3c6bc33b3747ae766647",
+    "prediction": "a muzzled greyhounded in yellow and black is running on the track."
+  },
+  {
+    "index": 254,
+    "pair_sha256": "f0a0196f337666ec00db5a06d53df53adfb635e3fe37b9b13ea9d698352ab1b2",
+    "prediction": "a man wearing sandals is sitting on the sidewalk next to some bags."
+  },
+  {
+    "index": 255,
+    "pair_sha256": "895ad8ce9cbb3de67450393e810ff84cd0da08ab5e5495477a15dce5a28563cc",
+    "prediction": "a man and a woman sit at a fence talking."
+  },
+  {
+    "index": 256,
+    "pair_sha256": "665f0e2f950abe704aff4b136bac73b5bce913ef767b27ccb7abe4c88511a052",
+    "prediction": "a child looks at a coffee shop in a store."
+  },
+  {
+    "index": 257,
+    "pair_sha256": "1a545cafc8771aa252c5236670dc9a1aa36dd409f3ac74bbbd351b158f3be16a",
+    "prediction": "a man drinking from a yellow cup surrounded by people at a busy event."
+  },
+  {
+    "index": 258,
+    "pair_sha256": "7cd339597e7d3e071afd4b6b8724fab436d83c3b2e5caab829be3f49992222d3",
+    "prediction": "a boy leans on a car with flowers on the hood."
+  },
+  {
+    "index": 259,
+    "pair_sha256": "f506fa9fefbefd4577f8c6854888f3df095b15005729b8026600b700ddcf4bf9",
+    "prediction": "a woman in a floral dress is talking to children in front of a small bus."
+  },
+  {
+    "index": 260,
+    "pair_sha256": "23bc6b39f4e9973a532683e0f8fc55a0d237b04a4d9d1f0297d20e95fc191175",
+    "prediction": "a man at a wedding day."
+  },
+  {
+    "index": 261,
+    "pair_sha256": "6f0ede93602a19aac12d023858e4c46760ffaa67fff6c08cbf16bb6e6c71c7dc",
+    "prediction": "a young woman in a black t-shirt and jeans is sweeping while he is on the top of a pole."
+  },
+  {
+    "index": 262,
+    "pair_sha256": "a0e1d846f239e82b1d63f4f1a432a4e8ef83a11aecfdf46b044b95d686d66459",
+    "prediction": "a woman in a hat is climbing a cliff near a large body of water."
+  },
+  {
+    "index": 263,
+    "pair_sha256": "25a0894271136e379b1bb39426415953a3d79d25bb5d250607fe0379d8bd351a",
+    "prediction": "a large black poodle is running with a toy in its mouth."
+  },
+  {
+    "index": 264,
+    "pair_sha256": "f786fd7eff0dabfd9b3df35b1abfba9641cb06520ab880b7e345baf17b19b6b7",
+    "prediction": "a boy in shorts does a skateboard trick."
+  },
+  {
+    "index": 265,
+    "pair_sha256": "6d9e171f9e2167a4461d25b0b15778d24c61844e1e903789b72406417310ef53",
+    "prediction": "a little boy in red pants is standing on the street."
+  },
+  {
+    "index": 266,
+    "pair_sha256": "63dad340c890cadef6b62943be4afaf472f2872209008b3f1007d59d447842bc",
+    "prediction": "a woman is tipping on her cellphone surrounded by rain."
+  },
+  {
+    "index": 267,
+    "pair_sha256": "1cc5d97a273e67a005efa9907560a0a0b5dff9940d0f48fddb16855242c1686b",
+    "prediction": "eight men play on stage while a guitar guitar player plays in the spotlight playing."
+  },
+  {
+    "index": 268,
+    "pair_sha256": "36c48eb24c63724eca016a9d919cff01c3ab6be15f614e8a53e2084c2d82dc35",
+    "prediction": "a man in an orange jumpsuit and a matching hard hat is helping with a blue hose."
+  },
+  {
+    "index": 269,
+    "pair_sha256": "be4726902744445d333bf36d62103b1b966a3926ed4cade531b38988c52648f3",
+    "prediction": "a man and two girls with fishing poles are holding up a fish in front of a body of water."
+  },
+  {
+    "index": 270,
+    "pair_sha256": "32becedf64e7a5cb39b18de03874a94c55bfd58f9d4f8f5bbc86db85d3fec81a",
+    "prediction": "a man in a red shirt is watching a dog race."
+  },
+  {
+    "index": 271,
+    "pair_sha256": "339b9633a28467fcca1e15396a4c88e5fdfd6c65f683605d761a641a56987704",
+    "prediction": "a boy in a red and white swimsuit is jumping back into a beautiful pool."
+  },
+  {
+    "index": 272,
+    "pair_sha256": "7d63fc298c15f9e4702938d69c24210578d904be3272a3f96be22b70df348e33",
+    "prediction": "an asian woman is hiding her hair."
+  },
+  {
+    "index": 273,
+    "pair_sha256": "6cf77a446f9ba9bacda6294c6f67e40988a091af9432ed8c8be872bdf9c04705",
+    "prediction": "an older woman and a young child in a pink shirt play with colorful pieces."
+  },
+  {
+    "index": 274,
+    "pair_sha256": "7e32a644febfe50eda846a46aed646e7e0556fae83ec45437ac8a4d00c70b3c9",
+    "prediction": "a small black dog jumping over a gaty"
+  },
+  {
+    "index": 275,
+    "pair_sha256": "0187f79727c52acc461909974b91c18bd8fe753628f68b6fc2e577b3e6f70a7b",
+    "prediction": "a man with brown hair in a green shirt is playing trumpet outdoors."
+  },
+  {
+    "index": 276,
+    "pair_sha256": "891b4ccb9c3d9eaef69d4a7cec8d03d40497dc9563131cc1d1ead92a5e9ec503",
+    "prediction": "a man is talking on a phone with his feet up."
+  },
+  {
+    "index": 277,
+    "pair_sha256": "92578cbf8ba7a5abd560e8b3ea0f091c07636827eedb140bb365f472c55d3500",
+    "prediction": "a group of children sit on a blue mat eating out of work."
+  },
+  {
+    "index": 278,
+    "pair_sha256": "0db5911c6cdd238472da3033af1c450e2104796e89d8bfff0ce60becf915cb39",
+    "prediction": "a black boy is sitting in the sand."
+  },
+  {
+    "index": 279,
+    "pair_sha256": "162da9d3f9755c362ad1e1875638508158f26177a362e6c3d5d9245f87c1e8ba",
+    "prediction": "a small dog looks like two tall dogs in a field of freee."
+  },
+  {
+    "index": 280,
+    "pair_sha256": "4e722127b0f3c6ce67d1a53f8fd3b21c7f30c4e157cf3557480dbc6c2be37f96",
+    "prediction": "people sitting in a circle in front of a large building."
+  },
+  {
+    "index": 281,
+    "pair_sha256": "c22dc530cb2d24a046d5b3f7a55296ff3c1ddf56e730927e21328166f2a317b0",
+    "prediction": "a dog jumps to catch a ball while another watches."
+  },
+  {
+    "index": 282,
+    "pair_sha256": "ae7950791e0d5e28f5a6cd6c47d812aaf293957679419a6e0bb9ff86930bedb4",
+    "prediction": "a blond-haired child is swinging on a swing."
+  },
+  {
+    "index": 283,
+    "pair_sha256": "07de456eb9562d822b0df77f35399508bb7c336b2e5a299909a51d9133dee103",
+    "prediction": "a man and two women are having a discussion and turning white."
+  },
+  {
+    "index": 284,
+    "pair_sha256": "c4073ef0371b7347ae60e4bb05566bdb41d07380893ec2cae282b23a3e78ec9d",
+    "prediction": "an asian man is preparing food outside."
+  },
+  {
+    "index": 285,
+    "pair_sha256": "8e0363bd939c2b05367ee855ef714ad09e61e6b28c1ec408e92ed604e2cd38f3",
+    "prediction": "a brown dog is about to catch a frisbee."
+  },
+  {
+    "index": 286,
+    "pair_sha256": "d50285dab397ea73cfdb97ca8344147bdef76caf715f559d93be8b22e0a9269e",
+    "prediction": "fans cheering as a band plays a song."
+  },
+  {
+    "index": 287,
+    "pair_sha256": "23bb55379578948aa0736dc5e5363e48774b038a67c50313553e24eedc156040",
+    "prediction": "a young boy is standing next to a pyramid in a playground."
+  },
+  {
+    "index": 288,
+    "pair_sha256": "3a3ad3f9219136df70f549a1743965d8e8034b058eb1d1adb4f8d41d7f667935",
+    "prediction": "three small children walk through a grassy yard."
+  },
+  {
+    "index": 289,
+    "pair_sha256": "e71c9ff7fe5497d04ba4d3167ab26947227aa836a1239e6e8f262e9007fd1d3c",
+    "prediction": "a man is directing on a cart on a cart."
+  },
+  {
+    "index": 290,
+    "pair_sha256": "bc20512eef4121ac1333709a84f27e3175e8d5de6cd8b170d486c8f5ec13f950",
+    "prediction": "a man riding a bicycle on a mountain."
+  },
+  {
+    "index": 291,
+    "pair_sha256": "1fc827904d4740f34fd6d7c73a95c24041931cdcbabb7e0f7f04f0e4fb956182",
+    "prediction": "a boy in blue and yellow rain boots runs on dirt."
+  },
+  {
+    "index": 292,
+    "pair_sha256": "5eaa672a6e73d3e316f86cc30a08d6ccbf1e0e402d3489334a53154042581075",
+    "prediction": "a woman in an orange jacket is sitting on a bench."
+  },
+  {
+    "index": 293,
+    "pair_sha256": "4f49a0ace3a1117f8b7603810c570929b0d00f617c8a9715ae14cdb3c910f0fa",
+    "prediction": "a man is doing a trick on a skateboard."
+  },
+  {
+    "index": 294,
+    "pair_sha256": "3f7f9dc84349bdb4876299b7fc3f722a940c4a47ae8aa49675eb99bc2bf37384",
+    "prediction": "a man in a karate suit in midair."
+  },
+  {
+    "index": 295,
+    "pair_sha256": "4a2e5506f3620ed88206f194a81d39c998f782640b9858c2dc9cc26e52a6cae6",
+    "prediction": "a woman is selling bags of fresh umbrella on a sidewalk."
+  },
+  {
+    "index": 296,
+    "pair_sha256": "606668dbddb276de9851bf3950193e627656e314df10203d3c2a914816c7409a",
+    "prediction": "two soccer teams on the field."
+  },
+  {
+    "index": 297,
+    "pair_sha256": "e7eb9f5237fe1dc98c8ebc0d4dfcadcf2b3e5908e191b88dee62cb3fc2dc1684",
+    "prediction": "a child in a blue shirt jumps off a bench."
+  },
+  {
+    "index": 298,
+    "pair_sha256": "f0ab60a44132f9d7067cc6503b9e6053c6abd260f892ff04d723b86b308e045c",
+    "prediction": "a goalie in a yellow jersey is removing the goal."
+  },
+  {
+    "index": 299,
+    "pair_sha256": "961f79e9d64d513de2a627168e487953239b9a7796d72b56c022d4d89353c43e",
+    "prediction": "a group of young people are drinking a shot in a mexican setting."
+  },
+  {
+    "index": 300,
+    "pair_sha256": "f36111c3105a98f68f5ff145db7e4bc8e2fdb4c0da3a02887ffc4c16e94fe5c4",
+    "prediction": "a young man sliding over a pink railing on a skateboard."
+  },
+  {
+    "index": 301,
+    "pair_sha256": "d6d6f3bd23215381cfca18a2e7bb64be249a8c3a90c69a056dfcbc3e9104054f",
+    "prediction": "a little boy is jumping off a stick bed onto a small bed."
+  },
+  {
+    "index": 302,
+    "pair_sha256": "ee740e3d53162fbced8ad4e07a2773fed5c798d351411bb83ffe09798bb210c9",
+    "prediction": "two people in comical costumes, one blue and a purple-pized risle on a street."
+  },
+  {
+    "index": 303,
+    "pair_sha256": "03ee39b5206bc6dda1f83fdf39be21ef0c7d302d4bec0b3b8bc7222f405721ba",
+    "prediction": "a runner in a blue shirt with a ontle still is on it."
+  },
+  {
+    "index": 304,
+    "pair_sha256": "97227603e958c3caeca9711ef9f4034ba294f134c2ffad80a1e0d51d84ba150a",
+    "prediction": "an asian man is posing for the camera."
+  },
+  {
+    "index": 305,
+    "pair_sha256": "9bdcdd7c19f5f276f8a68ce7338673be232b943626e4ca7840a153b8e47395e4",
+    "prediction": "a man walking in a marathon at what appears to be two thumbs up."
+  },
+  {
+    "index": 306,
+    "pair_sha256": "84bd7226e8bc05a81a046c23c42255834b467bd7d641924a816153e68366a463",
+    "prediction": "basketball players trying to get a basket during a game."
+  },
+  {
+    "index": 307,
+    "pair_sha256": "2fb0f8a0814d4e86051bdd832214242df246194cf8f99c16120d604a895626e4",
+    "prediction": "a football player in an orange jersey is smiling and holding a football."
+  },
+  {
+    "index": 308,
+    "pair_sha256": "cfffbb66981e98230d94075ab44b4b66d506e639733da1a9212908a00e73691c",
+    "prediction": "two comhorers are racing around a turn while others watch."
+  },
+  {
+    "index": 309,
+    "pair_sha256": "fc92f4c3de9d7b9248821eb07c62ebd4486dcd5a0dc9212ade5c0c443434f7c8",
+    "prediction": "a team in white and gold on sidel line a football field."
+  },
+  {
+    "index": 310,
+    "pair_sha256": "968048638141e0c29c3f4100072609a4a9b96d3faed142df0345aff2dee4c71d",
+    "prediction": "a little girl pushing her scooter across a grassy field of trees."
+  },
+  {
+    "index": 311,
+    "pair_sha256": "bd2f4151cce2d7bc4dfba1454c152fea22fe90df1952277087f58d4e6bac6915",
+    "prediction": "a group of asian children in white shirts and caps giving a presentation in front of a crowd."
+  },
+  {
+    "index": 312,
+    "pair_sha256": "742e8d3f3c68d62ed7e0c63a1d5673bce65f36a3b88cb09de0e077017b483a5e",
+    "prediction": "pedestrians on a street looking at a child in a box."
+  },
+  {
+    "index": 313,
+    "pair_sha256": "3a5ed7fa13fe0815683dc36eaa71b08771818f8de433c54416e398a9c76653be",
+    "prediction": "a brown dog runs on the sandy beach."
+  },
+  {
+    "index": 314,
+    "pair_sha256": "dfb0d3796d1ec0db0f4966a4fe032bcb5ce3cb2311c78433f512cb2b314644ec",
+    "prediction": "two men in their arms uniforms stand next to a woman."
+  },
+  {
+    "index": 315,
+    "pair_sha256": "54b060b24008d8e605902740db6034fd116482d2646e7d013f91f8505614397b",
+    "prediction": "the just lai lama is in a \"tail story, with visitors that are lighting and hiding on the same time."
+  },
+  {
+    "index": 316,
+    "pair_sha256": "4a22914e1191797204f518598e12953c94093d88b44d3d8e79548e1bfc498e4e",
+    "prediction": "a bicyclist is jumping over a hurdle."
+  },
+  {
+    "index": 317,
+    "pair_sha256": "5629cf3e433da7cb0495d266416eb3556744737ad64314c68a86b5fc903193db",
+    "prediction": "a couple sit and smiles at the camera while sitting in a white garden."
+  },
+  {
+    "index": 318,
+    "pair_sha256": "cd950e6fb897df7d12dab337c03c7aeb828cd8da6de23b7dca9ad569ec39ea82",
+    "prediction": "small children riding in a miniature train."
+  },
+  {
+    "index": 319,
+    "pair_sha256": "33fe6852cd12ab88447beab266d2969275f19c292022107f3ae2a6ad019d7e0f",
+    "prediction": "a surfer in a blue wetsuit is waving."
+  },
+  {
+    "index": 320,
+    "pair_sha256": "9ccabda49753dc0d04911f3576d1c42a54d5238889fd557265a64588923699cb",
+    "prediction": "a boy jumps on his soccer ball while being played."
+  },
+  {
+    "index": 321,
+    "pair_sha256": "29db2fc281d0dcdbc9205b2d24bbe1274986cc09d27e360b27d5c8586c3d5018",
+    "prediction": "two young men from different soccer teams trying to get the ball on a soccer court."
+  },
+  {
+    "index": 322,
+    "pair_sha256": "1d1d7f3b8efbbda96bd6b084381884223f2af431fb2c6d7b941a84358375ae30",
+    "prediction": "people walk on a paved street surrounded by chinese cones."
+  },
+  {
+    "index": 323,
+    "pair_sha256": "8b472a24e4923bcc0abf4120b758e3ae8d2e0aa5764ff0fc473a19959310c344",
+    "prediction": "a little boy in white pants jumps off the couch."
+  },
+  {
+    "index": 324,
+    "pair_sha256": "a3f148402ca3f541e559b6c0bb3a9ce3d3b9d50cc140b39f679c2bc1a4b85d67",
+    "prediction": "a boy in an orange shirt is pouring legoat out of a bag."
+  },
+  {
+    "index": 325,
+    "pair_sha256": "bcef09850494c7c220d58bccd87012411549d41f9bf797865f4f0f5bc819672d",
+    "prediction": "a woman in brown sandals, blue jeans and a white shirt is holding a baby under a large tree."
+  },
+  {
+    "index": 326,
+    "pair_sha256": "1b9eedffd1cb560060649be52b0345b585a4599c36e75c523937d79291111c46",
+    "prediction": "three people are smiling and holding political signs."
+  },
+  {
+    "index": 327,
+    "pair_sha256": "f711c819f7ed3b5573df8ac55b01fb251dd35807e4a27e0728bdac19c87ee0b3",
+    "prediction": "a police officer is standing next to a car on a city street."
+  },
+  {
+    "index": 328,
+    "pair_sha256": "6bb8e25d966097e726ada3e797f853a42b9d93e10244b2eae3afcc46c64f0505",
+    "prediction": "two men with hats are resting."
+  },
+  {
+    "index": 329,
+    "pair_sha256": "372e73a079408c5749a1936aa0dc3a2cc1a72781e87f68727a9b0635ebb04016",
+    "prediction": "a boy is in the air trying to hit a soccer ball."
+  },
+  {
+    "index": 330,
+    "pair_sha256": "06b5adf6c53da69ba1bb69fb0686884e3b44dbb462b3522b8ba71e6591a2f3f6",
+    "prediction": "a little boy wearing a blue beanie cap holds his head covered."
+  },
+  {
+    "index": 331,
+    "pair_sha256": "ec58fa058627969a2276b74246e85d8f6c13040cfbb00f586890bb3bce953bab",
+    "prediction": "a red-haired man with dreadlocks sits and plays a acoustic guitar."
+  },
+  {
+    "index": 332,
+    "pair_sha256": "32d23292172c9977b7cdf7f47895b2bfdd48a1a7dbcec5f226d287412f8e9c63",
+    "prediction": "a man eats a sandwich while holding his small daughter in his lap."
+  },
+  {
+    "index": 333,
+    "pair_sha256": "30e4e2363cd359e557f203e222da4f0d636a0f6a8cd05b54b9c762c5bca7b5a9",
+    "prediction": "an african american child holds something up to the people's picture."
+  },
+  {
+    "index": 334,
+    "pair_sha256": "1c4f404534cfa83d4e57a43f01b73dc5a4f9c3fd8614282dcc67c02b4da96292",
+    "prediction": "a woman is giving a group of people to get a louter."
+  },
+  {
+    "index": 335,
+    "pair_sha256": "ae96d3accc64e47a0eba4b685172dae99fcb9a88c78d87ce7717c31934215f9e",
+    "prediction": "in costume watching a police officer holding a speech and a man in a suit is holding a bowl of fruit."
+  },
+  {
+    "index": 336,
+    "pair_sha256": "c5960b8b0e48eee2e0a6910d548fc7c7473fe8f272c65a1e7a553da570d4471a",
+    "prediction": "a group of people are in a bar."
+  },
+  {
+    "index": 337,
+    "pair_sha256": "8fb3a9c849dd69d8e37afc39d2c40667424531997b403ae0b9439d9559f17d32",
+    "prediction": "a girl in white and a in green walk past a blue light-cowa park."
+  },
+  {
+    "index": 338,
+    "pair_sha256": "cfe310b2f4b16d41a1b9071c3381f849b9cf3390a81f5f488114bd0fa9098d94",
+    "prediction": "a man is using electronic equipment."
+  },
+  {
+    "index": 339,
+    "pair_sha256": "57115befc973f87144b483e0a6dc3037712b5b1e3da983167f06822bb8f5edae",
+    "prediction": "a person surfing on a board-f ocean wave on the ocean."
+  },
+  {
+    "index": 340,
+    "pair_sha256": "d9274355cb545cf4638b2b07ce4723b3443ef847303ea0f0eb8a884ae3ae227b",
+    "prediction": "a army officer repsves something."
+  },
+  {
+    "index": 341,
+    "pair_sha256": "e40da8447af26f0f22da7292f567ce768a1cca3438c139157d81dda96a259a95",
+    "prediction": "a bride and groom kissing under the bridationure."
+  },
+  {
+    "index": 342,
+    "pair_sha256": "069dcc544c01ad755691151a4dd337ce961bf5617c639e01c737161cb7d48e9f",
+    "prediction": "ready to be a young man in the background while a young man with a red scarf walks by the face."
+  },
+  {
+    "index": 343,
+    "pair_sha256": "60c6a66b31d6deb2765260e6293dbd2c96cafe9cf619b1b799be19ae81298cf2",
+    "prediction": "a black and white dog jumping over a hurdle during a competition."
+  },
+  {
+    "index": 344,
+    "pair_sha256": "d1e2817d1540810a61e8fd64b56440d6ed08c163ecc16b033acc42bb0086b9cb",
+    "prediction": "a woman in a knit jacket reading a book to her home."
+  },
+  {
+    "index": 345,
+    "pair_sha256": "f3972dee4b36f420dea7f1d89f5095113c4f7648de14367f0273a088cbc63b93",
+    "prediction": "a group of teenagers look over a railing in a dark room."
+  },
+  {
+    "index": 346,
+    "pair_sha256": "3709c2c15639e14d848bf41f8badc3872e8583cc839028c834ae9bd7e731f7fb",
+    "prediction": "the man in the white t-shirt is making on a rock climbing."
+  },
+  {
+    "index": 347,
+    "pair_sha256": "041e62d0c440e224c9496f8d77a33da04c68302c29be457cd66796b15f95ad48",
+    "prediction": "a teenager is stretching in the kitchen and his stomchid load."
+  },
+  {
+    "index": 348,
+    "pair_sha256": "8a3cb837491d41be2417a9169dee4b5a2e1f522c8b5db4fff8e7f0863d827266",
+    "prediction": "people hold various doors out of drums over two men's pins."
+  },
+  {
+    "index": 349,
+    "pair_sha256": "f0788c2e273767a4562c3ff184f39aec75e3beba9ff678612bae26e87897d8ae",
+    "prediction": "three farmer are in a field of races."
+  },
+  {
+    "index": 350,
+    "pair_sha256": "0363fee4e014e8482614d3c532c6dacc77f1e09c6f42e1b45239566561d01cbe",
+    "prediction": "two women and a man are looking at a book."
+  },
+  {
+    "index": 351,
+    "pair_sha256": "e006426a30e96e7038feb926ac814bc264baec19e056d4f27c390da4ff1fa0ce",
+    "prediction": "the legs of three children standing next to each other are standing next to each other."
+  },
+  {
+    "index": 352,
+    "pair_sha256": "2e82233e4765e0a0a98dc502c6126d469e206af3646d8f3a7ff1e33317388759",
+    "prediction": "a chef poses for the camera while cooking."
+  },
+  {
+    "index": 353,
+    "pair_sha256": "69cdb6bc24fb663388b5f93e33a2bc8fe224ad37e26b23ca615acc9ece96aebf",
+    "prediction": "many people protesting on a street against the coccanke."
+  },
+  {
+    "index": 354,
+    "pair_sha256": "7dda131c4248408159a3aefbef0910290e2d4d9530929fa99374271c4c996e83",
+    "prediction": "the teenager is jumping his bike over the hill."
+  },
+  {
+    "index": 355,
+    "pair_sha256": "d297ace47a43f8ebd0f924afd0bcd52d2f5fc051e4e9431c0c76e0a175b5dd23",
+    "prediction": "a little girl is walking along a shore of shore."
+  },
+  {
+    "index": 356,
+    "pair_sha256": "c253185fb46194f0df2d1eda4f30b7a60d578a408b9e755f2276c10d261c0920",
+    "prediction": "a white duck is hitting the wad in the water."
+  },
+  {
+    "index": 357,
+    "pair_sha256": "e940d869f3774fb22256d2b72ee7f2a1329800199d0c8cd30ce9865453abd97d",
+    "prediction": "two men stand in front of a truck and talking to a truck and one another in the back while four people are standing around them."
+  },
+  {
+    "index": 358,
+    "pair_sha256": "b64c2d3c7a544c90dbc253c58a7f92b95db2a9884dbebc8a6853a2aea42ee438",
+    "prediction": "a woman in a pink skirt holding a baby."
+  },
+  {
+    "index": 359,
+    "pair_sha256": "7e887e55bccaf4ee0bc27b7a71564b6b316977ad912dcedfddcfd461ed7ec46f",
+    "prediction": "a hockey player in a yellow jersey is pouring the goal."
+  },
+  {
+    "index": 360,
+    "pair_sha256": "1305398d275c105ff3978371db1675edf014ce9b84b40a5c40758143efe1d461",
+    "prediction": "a man walking past a sign that is ocene."
+  },
+  {
+    "index": 361,
+    "pair_sha256": "70760336c4e05f8e255f2390d4acfe69490bf1dad24f8850055b84476be05a80",
+    "prediction": "three boys in green shirts and brown pants posing on the top of a slide."
+  },
+  {
+    "index": 362,
+    "pair_sha256": "8393db33284fb79ae6aaaff8e38da5c74beaf8fa8ff76a19de34ec162c0c77c4",
+    "prediction": "a man is dancing with a dog between his legs."
+  },
+  {
+    "index": 363,
+    "pair_sha256": "45e475bafc01f7ef7c8f11be733e234442b0659980c89c7bba6826d104033dc6",
+    "prediction": "the white dog is running in shallow water."
+  },
+  {
+    "index": 364,
+    "pair_sha256": "7e672d69f527fd0cd104aad4ef4f260348220203dcd4ef6b5bbeed3035c8cc00",
+    "prediction": "male members of oror mars with the band."
+  },
+  {
+    "index": 365,
+    "pair_sha256": "c04bd4f740f6fa129b887c73ef9d50028fa3f70dcf5f6c6c0229b81cc5672794",
+    "prediction": "a group of children play in a fenced yard while an adult looks on."
+  },
+  {
+    "index": 366,
+    "pair_sha256": "40071fa4b9d4097ab9ecc3cf699c29deae19d06b66b4ed9bda2ccd86547266e3",
+    "prediction": "a group of women are playing musical instruments together."
+  },
+  {
+    "index": 367,
+    "pair_sha256": "760561f4d9051c72807deddc03866fc3e80753bee165e99d637ea0e009601385",
+    "prediction": "a little girl in a purple plaid dress is laying on the floor crying."
+  },
+  {
+    "index": 368,
+    "pair_sha256": "6c1939ad0c730f0e571e2e647e54f56b519fcb6396b551ec026081cfaadab7a7",
+    "prediction": "a man with his hair is shaving his beard."
+  },
+  {
+    "index": 369,
+    "pair_sha256": "9a40defa5faedee8b5c2f0952c906675e09bf0d6cde0c08ff97f8c489ee03d94",
+    "prediction": "two black dogs, one black puppy and a white dog in the snow."
+  },
+  {
+    "index": 370,
+    "pair_sha256": "fd666907158a206d6aa9b2a6e04928a2da1f9c5749eef1d5214ce8b8d091273d",
+    "prediction": "a man in a basketball uniform doing a jump shot."
+  },
+  {
+    "index": 371,
+    "pair_sha256": "887989c18d20d64b5e4577151e95d3931eabc2981589742c7bdfb50e13a28396",
+    "prediction": "a woman sits in front of her house with a blue door and enjoying the fresh air."
+  },
+  {
+    "index": 372,
+    "pair_sha256": "7b6ee19f20e6e887363e5d0dc8594e8d2d8d8a3a5ab44f5212ba1e032a67faf8",
+    "prediction": "children sit on a man in a bananen costume."
+  },
+  {
+    "index": 373,
+    "pair_sha256": "9f72a6cab67af4a952977e9d9a97a175e6b3702200ddb85025242d81b308e76b",
+    "prediction": "a gray and white dog jumping over water in the sand."
+  },
+  {
+    "index": 374,
+    "pair_sha256": "c10ec1482e0f98288343e8ed4d027d768d7b29e8e2c42aa6631a33017c2dc66d",
+    "prediction": "a crowd is gathered around a fountain in the park."
+  },
+  {
+    "index": 375,
+    "pair_sha256": "2858df4f0ba909a6284931b2c4cd612ad7b2bf9a1b9666ab2eba1e64e2746055",
+    "prediction": "several older men, some wearing traditional hats, are using a street corner."
+  },
+  {
+    "index": 376,
+    "pair_sha256": "f88ad297c5eb1d85bf3421734513bc4768234e29faf90987cb5afd349f96b2d3",
+    "prediction": "a young dog looking at the donkey that is on the snow."
+  },
+  {
+    "index": 377,
+    "pair_sha256": "80cb5088d632544b7f4b2bb86cd5532efcd9464e7dc073890a75d4baa5e240ac",
+    "prediction": "the soccer player in the golden uniform is blocking the ball before the opposing player."
+  },
+  {
+    "index": 378,
+    "pair_sha256": "faf5480c17a1a094abf6ba4d45027aab5fcb212a2c671fb9c20d212cd4e3838e",
+    "prediction": "a woman in a black shirt is tying with a red yarn."
+  },
+  {
+    "index": 379,
+    "pair_sha256": "71c4700ff379774b3c6e9f4271504a7fb28b5fc2a952d3acd0df09837e72d4a7",
+    "prediction": "four women wearing asian clothing and gold dresses dancing together."
+  },
+  {
+    "index": 380,
+    "pair_sha256": "548f331cf74fa6c0ab018af5ac702507267246887ae4df15b96853ef3feafcda",
+    "prediction": "a person is playing a unoar type instrument."
+  },
+  {
+    "index": 381,
+    "pair_sha256": "820d8a193b619f2ec42bbdb6c870d6d0420078025705df37a5f44afc9c73c2f5",
+    "prediction": "a girl in a black sports outfit is running across a grass field in a black sports outfit with the number 115."
+  },
+  {
+    "index": 382,
+    "pair_sha256": "4a06b6a01fc4d24d00d8e3e69bc22d67e434ffc6cc7ea54023a933095ba88208",
+    "prediction": "a child with the number 33 on skis is skiing."
+  },
+  {
+    "index": 383,
+    "pair_sha256": "181db617fedc70cb1632104abd7e903b3f19e179ae217f805f168635e34597c8",
+    "prediction": "an older gentleman and a young girl are catching a puzzle together together."
+  },
+  {
+    "index": 384,
+    "pair_sha256": "0937768291d2aaa6d2a4d65e4b6ac7e78704c394fd7aa1be04ea340f49f8e1f7",
+    "prediction": "a movie team is filling an african boy in a yellow shirt."
+  },
+  {
+    "index": 385,
+    "pair_sha256": "2d8c41b9ab0186d6cbf388b1d6b6cb975642bd664e53b59ea943ce057714721e",
+    "prediction": "a lighted bridge with a bicyclist and a few cars."
+  },
+  {
+    "index": 386,
+    "pair_sha256": "0635d7812b7bb2ce360122ccfbeae909f8c3b64b171d655a0e5f3253b28bc242",
+    "prediction": "a man is riding a bull in a bull."
+  },
+  {
+    "index": 387,
+    "pair_sha256": "c3923b44c107354b60b6e7a817f20cabd3500c450c22d8d1f05ac9a3a5e91c55",
+    "prediction": "a boy jumps up to catch a tennis ball with his racket."
+  },
+  {
+    "index": 388,
+    "pair_sha256": "f71d0cab856ba51dc7a97e1cde0b7097160dddcad9a550c62caf9f48ffd9d021",
+    "prediction": "children climbing a wall while two other people watch."
+  },
+  {
+    "index": 389,
+    "pair_sha256": "462bb4fbacf6ae74dcdbfa84a6d1e87b72a547dadb78838658d9d621914c41a2",
+    "prediction": "people walking through a universi-wayed by palm trees in the background."
+  },
+  {
+    "index": 390,
+    "pair_sha256": "826caff2a07072daabe6148cca84e4414b49eb68397f9989b45f0d9d83f1683b",
+    "prediction": "a little girl is performing a black object in a karate class."
+  },
+  {
+    "index": 391,
+    "pair_sha256": "5fcc2e58454741931685af70d8df6539f6cdb8ec87108b9602cf98e602c649fd",
+    "prediction": "two men trying to put out the water on a trailer."
+  },
+  {
+    "index": 392,
+    "pair_sha256": "12ed4fad96c665c17b738a19df74dc1d96da99eb32e83f6644ee233e1ba1090f",
+    "prediction": "a crowd watching two men breakdancing."
+  },
+  {
+    "index": 393,
+    "pair_sha256": "e0bf218a6a4fdc0279a23989487ea1353f51e64ba5cd09c1e7e9da7018b57fd2",
+    "prediction": "a woman dressed in a concert is standing at a podium and peering to something something."
+  },
+  {
+    "index": 394,
+    "pair_sha256": "d219d333db1747cf986984f28e7c40c7798998ccc2a2f7ef06bdf0256030d870",
+    "prediction": "a woman is laying on a couch laughing."
+  },
+  {
+    "index": 395,
+    "pair_sha256": "3a14d7b04c421b90b7e5031cc33df8a305feba432394345311f8971cc521d9d7",
+    "prediction": "a black and white woman wading a dirty ground."
+  },
+  {
+    "index": 396,
+    "pair_sha256": "ef78dd727f8b0dbbe44cdc6028993d0586b8e86d24b8282f97b53af040842ac8",
+    "prediction": "a rah jumps over a fence."
+  },
+  {
+    "index": 397,
+    "pair_sha256": "7008df1a138c76c5548b0961648afc5896efcc64058d3f092931f3c14d0c698e",
+    "prediction": "three dogs are playing in a field."
+  },
+  {
+    "index": 398,
+    "pair_sha256": "b5992b3b2791b3bd5177c94a5dfb61c4201a411983f5f903ce09cd2874769aa8",
+    "prediction": "two small children on the sand."
+  },
+  {
+    "index": 399,
+    "pair_sha256": "301a38486ca1d7b2b0190dc73e17cb96cad2d23f177e82ead60b2e2f688bbeff",
+    "prediction": "a smiling boy is playing with the fat in the leaves."
+  },
+  {
+    "index": 400,
+    "pair_sha256": "ff1a5bb2a5fe9f6ef8fa99da02dd5c57ec13451d248ff17d71e7c4658537bcfb",
+    "prediction": "these four people are standing outside with 3 dogs."
+  },
+  {
+    "index": 401,
+    "pair_sha256": "4f40f3a18f395f7ec5dd5533368e4946148eedd40c3e1e5355db2be373342861",
+    "prediction": "a teacher's oyaa is showing a teacher to the other hets."
+  },
+  {
+    "index": 402,
+    "pair_sha256": "b46d7d061900e2b85add5aebc897e88333c8da5e5cdb3e3e6d9f186281b3b914",
+    "prediction": "a girl in a bikeio with an open-golored shirt is holding her mouth."
+  },
+  {
+    "index": 403,
+    "pair_sha256": "76ecf1445d137c3775be6d757bc56fa83d8c0978f7c4da5f7f4a14438f3a3f47",
+    "prediction": "a group of transity are filling in the desert."
+  },
+  {
+    "index": 404,
+    "pair_sha256": "8fd2cc5b8d48df68fef09b7466982b6291f14edb0c982c8b152ff0f0ff571d27",
+    "prediction": "a man is standing on a city street."
+  },
+  {
+    "index": 405,
+    "pair_sha256": "dee476bed83a50839de33db69d457b3f4a903f5d852542d6a5ba7353a7a02b32",
+    "prediction": "a flaggy birds flying into the pile of a trail."
+  },
+  {
+    "index": 406,
+    "pair_sha256": "5c825f27634ec6bb90e7366b70d1befef6fec1e077a8d1f38d3b9106d680f2a6",
+    "prediction": "two men are riding over a farm, performing a cart, with a donkey."
+  },
+  {
+    "index": 407,
+    "pair_sha256": "4be2a5b82170ae56ce0c93e2c14e95073d1e6fa8c6254cbe7824c98b7e4fbd64",
+    "prediction": "two men are standing on a mountaintop."
+  },
+  {
+    "index": 408,
+    "pair_sha256": "9eb6fc750eaa9c50f39c2c0375fb7bcb94531b79fa2401b5f47508a2d1552ee1",
+    "prediction": "a young girl having fun while making a snow angel."
+  },
+  {
+    "index": 409,
+    "pair_sha256": "da2f490b9f56ea520fbfac4fb5baaa05a9efeca5d8e8b440fa7c7539088e2264",
+    "prediction": "three men smiling for the camera and showing their muscons."
+  },
+  {
+    "index": 410,
+    "pair_sha256": "3f1c365e3b40f25e31f0bb1f467ae5237d9f7d910800df5a2d71ce99183c4d5e",
+    "prediction": "a person is writing on a board in an empty classroom."
+  },
+  {
+    "index": 411,
+    "pair_sha256": "7fa4512ff5085dfff5cd6ac22490d6eb22a2221e25eeb8c88f6409f789e65fb9",
+    "prediction": "a man in a black shirt is sitting at a table with an open apple computer in front of him."
+  },
+  {
+    "index": 412,
+    "pair_sha256": "84dfa20767b8d1ec132c7ae7490ff0602c139c21b731092ce10ed44c3c4903a0",
+    "prediction": "four people relax on a grassy hill with a rocky victer on a rocky valy valley."
+  },
+  {
+    "index": 413,
+    "pair_sha256": "63fbd58373e5042f5db686441e9aa5ffd1ac7887fbe408f55900e3af283baef5",
+    "prediction": "a boy on a skateboard jumps in the air beside ice railroad tracks."
+  },
+  {
+    "index": 414,
+    "pair_sha256": "6255da1993325e37964a8c8b4f9c51d7f77c4c0288c1e73fe4e358676edbc358",
+    "prediction": "a man in an orange shirt is playing tennis."
+  },
+  {
+    "index": 415,
+    "pair_sha256": "f751cc3d132b780b1cf4cd018ab70dd742820398f83961c2e9b6fdf7d3ae5066",
+    "prediction": "the red collar with the red collar is tackled the dog with the blue collar."
+  },
+  {
+    "index": 416,
+    "pair_sha256": "ea8a79a15ebb6eac5f0b7f1a41504002313ce1f80e1c6c70dbf9f3cf155ddfad",
+    "prediction": "the boy is outside enjoying a summer day."
+  },
+  {
+    "index": 417,
+    "pair_sha256": "d5f1506991d977253230bdb0eedc0d4e2bb154c7a7e895cd102b4da16dfcbfe7",
+    "prediction": "a worker in an orange work suit is kneeling down and inspecting a machine."
+  },
+  {
+    "index": 418,
+    "pair_sha256": "5e85cf5080727a95e44e6635ac0bfd7b29300997cdf7d1c48fa6cce705e42e78",
+    "prediction": "men in cowboy hats stand around at a rodeo."
+  },
+  {
+    "index": 419,
+    "pair_sha256": "6e8723a3532fb17d57404c64c94423bb112083139e156a58a12cde9cc2af7f84",
+    "prediction": "two dogs are in the snow, one has something in its mouth."
+  },
+  {
+    "index": 420,
+    "pair_sha256": "0551bcf51db85b97ffbf61c89bd56dc96c3c0e9ec46cf1ed660895fa50aabb87",
+    "prediction": "a workman is taking a break to drink something."
+  },
+  {
+    "index": 421,
+    "pair_sha256": "c75dddc03820f3ffd743e8910328bd466c681f529804dbecc2051b775b119808",
+    "prediction": "a beige dog runs behind a white dog with a yellow toy."
+  },
+  {
+    "index": 422,
+    "pair_sha256": "b1d965ff0692548e6c94f8ee26881220dbfc8786ba8dd268cbfaf3f87f97fb36",
+    "prediction": "hockey players in white are playing a bat."
+  },
+  {
+    "index": 423,
+    "pair_sha256": "28c753c8998e438d300b483e1d925b904d9a5fe584a3c66d54d3d9055df3bf6e",
+    "prediction": "man in white shirt and gold cattle playing with a guline."
+  },
+  {
+    "index": 424,
+    "pair_sha256": "dfc1264c5364f096f2e067e4413c02ac9a7e86dae6522e37358a40733af7efda",
+    "prediction": "a black horse is sticking his head through a fence trying to get to the grass."
+  },
+  {
+    "index": 425,
+    "pair_sha256": "d752a5325eebdc391c505c22598f08f10d4fe4e42035687ead843be5e30cf9f5",
+    "prediction": "a crackfer nopes as she is prepping his hands on a warmly share a brow."
+  },
+  {
+    "index": 426,
+    "pair_sha256": "82a0f83a9e7887aa4ddb23732dcb1c33ffa90e2c91f6e276073e9687050fcbd6",
+    "prediction": "two guys and a woman smiling."
+  },
+  {
+    "index": 427,
+    "pair_sha256": "30700d57f5e2ce9cc8d6d08f58591411d0be5d116400506307af2255c16a2fa1",
+    "prediction": "a child is leaning over a blue and yellow plastic while an adult looks on."
+  },
+  {
+    "index": 428,
+    "pair_sha256": "238f16ebbfb297189250a269f344499bc7c49fb1f004d61280f5107a65ef88d2",
+    "prediction": "a black and white dog is running towards a broken ball in the snow."
+  },
+  {
+    "index": 429,
+    "pair_sha256": "9ff9a827433e60b71831b0d1a5af9fc8baf782391e0bd3a30c81a11a2f40d36f",
+    "prediction": "a young girl is standing on a kitchen counter next to a yellow cat."
+  },
+  {
+    "index": 430,
+    "pair_sha256": "267b100efe37d6c47ab750f31fba22cbf2c05ad5556817930a6fec8d33990906",
+    "prediction": "the two children are playing on the playground."
+  },
+  {
+    "index": 431,
+    "pair_sha256": "377e5066636e534d575999c996a400bd12d96c00f0735ffbdc2221f429d18c7a",
+    "prediction": "a tennis player in a green striped shirt holds his hand in front of the mouth."
+  },
+  {
+    "index": 432,
+    "pair_sha256": "ad29770fbdcef9a6c93d230af7a988fbe2f7760e95253e9ad685ce985e335207",
+    "prediction": "a boy in a red swimsuit is playing in the water."
+  },
+  {
+    "index": 433,
+    "pair_sha256": "9d2bdd9070681224658875e2685092edc11ee1b067fc28ac06e182ea1a090b5f",
+    "prediction": "a child in a red jacket and hat holding a large piece of snow."
+  },
+  {
+    "index": 434,
+    "pair_sha256": "40239c94d6dfd90eacdd40903bf88b8f98d9ff911bfe3dfdb4917b672ea9bdc4",
+    "prediction": "two police officers in orange safety vests stand in front of a white tent with pedestrians."
+  },
+  {
+    "index": 435,
+    "pair_sha256": "f83e722dacf25e206dc8487a2bebe6d89ed998e279e508cba2abd01ff59344f8",
+    "prediction": "two people stand near a tree."
+  },
+  {
+    "index": 436,
+    "pair_sha256": "348ff8aaf21b1467f8c3ed6525cab88d748cb0ae1476609aacd384c252aa699e",
+    "prediction": "two men are sitting down talking next to a stone building."
+  },
+  {
+    "index": 437,
+    "pair_sha256": "26711e22d921af345dcd9d8dd73b7e2cd66560825f427140cec6d54563dfdbed",
+    "prediction": "brunette child with glasses holding blond child in red sweatshirt and yellow boots."
+  },
+  {
+    "index": 438,
+    "pair_sha256": "adbbaaeca019ab5c261c06a43fda765195bb4b247f8d7e28a2306d9c4d67263c",
+    "prediction": "a black and white dog is playing with a white ball."
+  },
+  {
+    "index": 439,
+    "pair_sha256": "99801a39ef69d791184a436821f6b6e54184eb47bee84a0933e7b0db45b6d882",
+    "prediction": "two people kissing on a sidewalk in front of a soda while people walk by."
+  },
+  {
+    "index": 440,
+    "pair_sha256": "d6f575690ad3afba47113223e7cf50899ae4dd7e2b44ba0f761dc7dcfa963a61",
+    "prediction": "a woman is playing volleyball."
+  },
+  {
+    "index": 441,
+    "pair_sha256": "6471b5a204cd97330db9b597fa5e939bceee82b6b88753496f7230fbacc9ae02",
+    "prediction": "two large dogs fight over a dirt ralal trail."
+  },
+  {
+    "index": 442,
+    "pair_sha256": "6fd1aba5b521c153c19b36c64048cc420453a9cdf07793f03e07e1d1299600b2",
+    "prediction": "a brown dog is jumping over a hurdle."
+  },
+  {
+    "index": 443,
+    "pair_sha256": "767bc89c6718a42d592695900d915edf6a2ac4f6c4226864af3f0b12216ec53d",
+    "prediction": "a man in a striped shirt smokes a cigarette on the street."
+  },
+  {
+    "index": 444,
+    "pair_sha256": "7a09f6fa432ab2f983327af6e6bb8fcdd9567d917182c7c54b40e7756135856e",
+    "prediction": "a little girl holds a little boy on her lap."
+  },
+  {
+    "index": 445,
+    "pair_sha256": "f32118a47472ff43b47005024942a34bf0e591f0a0b892e621c198f2a267b106",
+    "prediction": "a man is trying to ride a beautiful sirthday car to catch a very semle bull."
+  },
+  {
+    "index": 446,
+    "pair_sha256": "e52d82cf7df321757a69ec8123326db464583977b223f92157d0d839fb4fa4d9",
+    "prediction": "children are paint on a stage, with ropes on it."
+  },
+  {
+    "index": 447,
+    "pair_sha256": "06b77805295dc2ff61829b8d32578931e1c40009016233485634bf10237f6024",
+    "prediction": "a bicyclist is leaning on a dirt slope with a mountain bike in the turn."
+  },
+  {
+    "index": 448,
+    "pair_sha256": "921a756dccee1d5a4d96e5ab1202acc964bbb3efd6b4e8b5acdcf115b6db6bfc",
+    "prediction": "two people and a trolley in front of a house."
+  },
+  {
+    "index": 449,
+    "pair_sha256": "b7bbfb254eb9ec0dd95515cf3f3fea194e5dae87703b81b68f94b41017e4eadd",
+    "prediction": "the little boy learning with his father, bike."
+  },
+  {
+    "index": 450,
+    "pair_sha256": "aba824d2618e230f3ac03e54b13affc40e86879e36d439dba71c06d678e2412f",
+    "prediction": "a boy in a red shirt and black shorts is sweeping a ride."
+  },
+  {
+    "index": 451,
+    "pair_sha256": "f170d413c87daf51f9ff9f4bdf60f2be382df656b3d3dcd6b218d90fa1cd4037",
+    "prediction": "an african family stands in front of some promish art."
+  },
+  {
+    "index": 452,
+    "pair_sha256": "62d191d7c0b0b5a6eef399188659a14c51cdb8e4e2ab5ef537e5482b0771ed1a",
+    "prediction": "a man is playing an instrument next to a tree."
+  },
+  {
+    "index": 453,
+    "pair_sha256": "24559939b3b5926065828eb0f231bb563aa5e9249fd5c7fbfba6befa280b55a2",
+    "prediction": "two women hold hands to their hands and smile at the camera."
+  },
+  {
+    "index": 454,
+    "pair_sha256": "ed9bb35ff69c05c6ecde26e6df65459bc73bb88e22db978182c2f49b236930e0",
+    "prediction": "a boni dog walks on the grass."
+  },
+  {
+    "index": 455,
+    "pair_sha256": "f4352063fbb4f2f2a8cd1dd26dfcb331af6018dbb446432789f98d2d46021a27",
+    "prediction": "a baseball player in a black shirt catches a player in a white shirt."
+  },
+  {
+    "index": 456,
+    "pair_sha256": "3fedfc4e1400b93d803e4b0c16e3f0355cc8a191888de623e0089031f04bee75",
+    "prediction": "a woman holds a large brow for \"capo food stins."
+  },
+  {
+    "index": 457,
+    "pair_sha256": "26887c27c9f670333ebc7f74a2b1accf55c951dace34f378d670e47ba64c34c8",
+    "prediction": "the two dogs, one with a tennis ball in its mouth are running through tall grass."
+  },
+  {
+    "index": 458,
+    "pair_sha256": "c6e68e1ba418c1768cd7403a9aeed6c237f305577357fea5c32350707027cd6a",
+    "prediction": "two adults and two children are sitting on a park bench."
+  },
+  {
+    "index": 459,
+    "pair_sha256": "bdeb28b9b4b75205b78bfe7b00bb3e06a45fecfc1037eb91abce416c4af6e035",
+    "prediction": "a woman is blowing a poodle in a grassy field."
+  },
+  {
+    "index": 460,
+    "pair_sha256": "6e73a8c558905b00ae3f802ee0d67aa9408fa56c6cd681d1cd9367946d08db1e",
+    "prediction": "a man is selling potatoles at a group."
+  },
+  {
+    "index": 461,
+    "pair_sha256": "a1914d17c79d2c629022b8ad427df73242b053a7182c62d340dbc96486a157b8",
+    "prediction": "a group of people gather on a street around an accordion player."
+  },
+  {
+    "index": 462,
+    "pair_sha256": "ca2d3fd879d17c24e26d629698765e296d1d05b7d33377dd6329f44484e3f566",
+    "prediction": "a man sits on a bench while listening to music on his ipod."
+  },
+  {
+    "index": 463,
+    "pair_sha256": "28d32c3d2ac3a998de02cbad26f3fe2d9dd6d45e9387e4b105d682313804c75d",
+    "prediction": "an old man in a faty outfit is sitting on the subway reading a newspaper."
+  },
+  {
+    "index": 464,
+    "pair_sha256": "cb67cb69e65032b8646fff62bc068b9c0d163c19776cd59418e42c4ff2ec4dbe",
+    "prediction": "an older man with glasses is preparing meat."
+  },
+  {
+    "index": 465,
+    "pair_sha256": "e2d181cbf7d601809e235c217f7c0709c8783177ee0eeab5ee479f939edcc92b",
+    "prediction": "a man does a trick on the bicycle while he is on the back of the tire."
+  },
+  {
+    "index": 466,
+    "pair_sha256": "e7770807728bdb6d2c29aaa8a15bb80152877d806a5afad986e880f8e2f91dab",
+    "prediction": "a man is on the beach doing a sand sculpture."
+  },
+  {
+    "index": 467,
+    "pair_sha256": "d022234f18532be9b2cab049ce00a5e1f21c089e0c5fe4cd2bda16a5c775b9bd",
+    "prediction": "several people are eating at a picnic table in the park."
+  },
+  {
+    "index": 468,
+    "pair_sha256": "5eea96bcf47e4add1e7cc97aa059eaa43d5b1885bea63beb62cb64e24bd12517",
+    "prediction": "two women are being feded by a tree."
+  },
+  {
+    "index": 469,
+    "pair_sha256": "023f751bf8c1f7cda3da98a8f9ebdbab2ef313c1e21c982865e151012ed60bd2",
+    "prediction": "a cowboy is trying to score the rodeo, being stad."
+  },
+  {
+    "index": 470,
+    "pair_sha256": "89b42c8c3df4ada46c143a40c4e9c5c65dd256d792afebd3b429a99e48a2508a",
+    "prediction": "a dog jumps through a hurdle."
+  },
+  {
+    "index": 471,
+    "pair_sha256": "96899577b5c0530427747efc0fd2dda07703238181cb0d2165cc3b44222fe2e6",
+    "prediction": "a overweight woman with long black hair in a pink shirt with name tags is carrying her lipstick."
+  },
+  {
+    "index": 472,
+    "pair_sha256": "6addb2e348489c8c907bdb1a49eb42350861bdd52bf50bae87a5fcd3c5fce9f2",
+    "prediction": "a man is fixing the bike of a little girl."
+  },
+  {
+    "index": 473,
+    "pair_sha256": "a4a93b1145a354259b7d68725920c5db0c2831e56da920bd8f7291d4c3856b10",
+    "prediction": "two girls in a puffy dresses dance in front of a couple of americes on the street."
+  },
+  {
+    "index": 474,
+    "pair_sha256": "67c4ab1406715730401f2bd3bf40d6229b619408aacf397e831656160e0bf805",
+    "prediction": "the yellow dog is carrying a stick on the water."
+  },
+  {
+    "index": 475,
+    "pair_sha256": "0da1f28f96e972c017a719dd4350b59a22d10afd5366e9323620af2ec4a637eb",
+    "prediction": "a girl in a sweatshirt is walking the sun."
+  },
+  {
+    "index": 476,
+    "pair_sha256": "34ab52fa3e92da0b22745590bb6f5e65bd260160a3a95e8f0567de734acbc6b0",
+    "prediction": "a rock band is taking place."
+  },
+  {
+    "index": 477,
+    "pair_sha256": "a7a1bd55b22efe428e25617888df9b53c365d66efb94632d09eba31fdaad0025",
+    "prediction": "three women in bright colors and hats are holding cards with a leurbive teams."
+  },
+  {
+    "index": 478,
+    "pair_sha256": "322198c26cc3c0ae7fb6e6dd9dba0e70946430b63b4b0c8036ce8e6b47b0ef0a",
+    "prediction": "a brown dog digging in the dirt."
+  },
+  {
+    "index": 479,
+    "pair_sha256": "de1eff573fd809e6eb7e451486d6ca44942f1b66dc15c565356d1c8ebc7759d5",
+    "prediction": "a little boy in a white striped shirt and headband, holding a tennis racket."
+  },
+  {
+    "index": 480,
+    "pair_sha256": "4b453b4e86e39728e2da866f1bf64b37dc8b9abae7bdc9ae270507964406b44f",
+    "prediction": "two dogs run away from the camera in the woods."
+  },
+  {
+    "index": 481,
+    "pair_sha256": "f6899c55646730135895e612e2e2d34cfd2769628a9cac1eda7e1627e9b0a7d8",
+    "prediction": "a girl in all all in the fountain."
+  },
+  {
+    "index": 482,
+    "pair_sha256": "7660e1d34afdaea45cbaeca4e9e3fe21125432780b2bedd02483ae869039a00c",
+    "prediction": "three young sumoards stand and watch an oager."
+  },
+  {
+    "index": 483,
+    "pair_sha256": "9d9781b7dd6249f9e37d10599d719d8764d545aea1fd595f6c0e8a6c7834005d",
+    "prediction": "two male hikers are in the air inspect a tree lined up at the edge of a forest."
+  },
+  {
+    "index": 484,
+    "pair_sha256": "083fd3463ab66c93db9b4fe8cf75cd35c5bbe88e8837abc75153b5d9b143aa49",
+    "prediction": "three players are performing for an opposing player on the ground."
+  },
+  {
+    "index": 485,
+    "pair_sha256": "9576be88a82f6692f8542ef3204c8870375b0d70a9c17d804c78da511867ae41",
+    "prediction": "two boys are crossing a street in a city while they play with a red soccer ball."
+  },
+  {
+    "index": 486,
+    "pair_sha256": "3b37f7786fa9ffc7276b703ed53928089156cba721f932957527b572a01516cd",
+    "prediction": "a man is holding up another with his back."
+  },
+  {
+    "index": 487,
+    "pair_sha256": "da97063447431b02016e89b0ba97af73a4176f636ffbb78f0f54830fa2e35313",
+    "prediction": "white dog on a mountain spins to something out of the picture, sky in the background."
+  },
+  {
+    "index": 488,
+    "pair_sha256": "ff05e12f110833429aad45dcc7b45fdda62e95d106e9aab901bae76c7b2e1c97",
+    "prediction": "a boy skateboards on a skateboard ramp."
+  },
+  {
+    "index": 489,
+    "pair_sha256": "d0b55fe97b706944f0217b34a33528f5a5373b9f26a7c68af0860f4fa33b7d2d",
+    "prediction": "a musician with long hair is playing a keyboard."
+  },
+  {
+    "index": 490,
+    "pair_sha256": "e96dafef52b92137a4ea807c6e279169391688bb6313582b1257d1779463262f",
+    "prediction": "three athletes hold flowers and standing on the backse of aital."
+  },
+  {
+    "index": 491,
+    "pair_sha256": "83bd7d822c4e47374967ee36a93a9f2fb7c04057570bbb8f01129d7b31156c22",
+    "prediction": "two bald unili doors in red dresses."
+  },
+  {
+    "index": 492,
+    "pair_sha256": "c111dbb2d1fdb2063d16db50cfeb5129307e38ec78d741e06ddfdfe1e873222b",
+    "prediction": "a little boy hangs from a dress bar."
+  },
+  {
+    "index": 493,
+    "pair_sha256": "704c48db0b007a1a9b4edca2d98c6d40a4f7ecd11b6c5b421a0578a08cd1b4ec",
+    "prediction": "a little girl in pink is holding onto a pole."
+  },
+  {
+    "index": 494,
+    "pair_sha256": "a6e0d1adf5bcbf0c281e3c630572861f4b9ad2de79a613ee35b2ded796c72e37",
+    "prediction": "a man in green jumps on his motorcycle over several other bikes."
+  },
+  {
+    "index": 495,
+    "pair_sha256": "1eaa274e449d258549cd30d50f9eb19580e7dd0c0b2c7bfef866923d14786ee4",
+    "prediction": "a woman playing with two young boys in the park."
+  },
+  {
+    "index": 496,
+    "pair_sha256": "c5d7bc5fca9135efe25a08bdb3051a9b1a68b4923fce45f0f8b1a96d437cc2c6",
+    "prediction": "four people are playing soccer on a beach."
+  },
+  {
+    "index": 497,
+    "pair_sha256": "23821282a5310464e9c96afc0f721b6ca4365c175595119806f89a4522827776",
+    "prediction": "two teenage girls hugging in front of a bike-whee wearing a bike helmet in the background."
+  },
+  {
+    "index": 498,
+    "pair_sha256": "88e7601b2e252895bffdb54e0e6db9a335d7d135893c20f330c31e90b3b8d8e5",
+    "prediction": "two medi-si dogs run across the snow."
+  },
+  {
+    "index": 499,
+    "pair_sha256": "7ad489f7a70eb70692008bb3e154e311be040705ee27527a4a5732dc815c4801",
+    "prediction": "a woman stands in a green field holding a white dog and pointing to a brown dog."
+  },
+  {
+    "index": 500,
+    "pair_sha256": "349021513d9b64a03c062d3003fe915433464d72633e135ee24496b8e573443b",
+    "prediction": "a table full of fampy pictures, an outdoor stand."
+  },
+  {
+    "index": 501,
+    "pair_sha256": "2e9867fd643bd475d42fb3f670e43ffdf4f83920f0a33fbcbf4d5bdc3b8ed5ca",
+    "prediction": "two people sit against a wall against a table, making faces."
+  },
+  {
+    "index": 502,
+    "pair_sha256": "1bc2f6a043105a4f11db423e38766d98589d7cb1707ecac6f19515bb57653dcf",
+    "prediction": "two guys with parked chests are smiling."
+  },
+  {
+    "index": 503,
+    "pair_sha256": "961a7c07f0575ff09d2be36d95067b1a204deb999f4543cfd2b5017de33cdc0d",
+    "prediction": "a child is laying on a beige carpet and laughs."
+  },
+  {
+    "index": 504,
+    "pair_sha256": "c01f3b8df432c6bc829670e5b338d9920e939cb2f460db0adb34d064667ad6ea",
+    "prediction": "a man and a woman are sitting, dressed in a suit-like poised arms."
+  },
+  {
+    "index": 505,
+    "pair_sha256": "80a2920a324a06f20dd1eeaf2c052584990f9f4f44194d7103ef3b408c0050d8",
+    "prediction": "two women are in a mud jump at a soccer game."
+  },
+  {
+    "index": 506,
+    "pair_sha256": "498d0ce9304311b361d5ac86eabed359ecb7da2a89465a0610c37801ce5d531d",
+    "prediction": "a guy in a white shirt is strolling with a drink in hand."
+  },
+  {
+    "index": 507,
+    "pair_sha256": "70aad0670adc770ac54ff723db2cdbd352decc02e1949e9462feb73dac214c59",
+    "prediction": "the silhouat of two people on a lake reflective a colorful sky."
+  },
+  {
+    "index": 508,
+    "pair_sha256": "3d32bda1323c8b183b5a5f04e86fa187e36c37fd2383cef637850c952059a92e",
+    "prediction": "a group of people dressed up in a table."
+  },
+  {
+    "index": 509,
+    "pair_sha256": "7bf91fc38b0c21afdae303863dab0e98ff45ea5b173e3fe538ebaedbb829b2af",
+    "prediction": "two girls (in in blue and the other in pink) are running on scnenees."
+  },
+  {
+    "index": 510,
+    "pair_sha256": "ede7d94f4ab8e3773d3ff0d2db80b2de6f496e8f854ebcaf99f56d82d6663e93",
+    "prediction": "the four people are sitting on a pile of stones."
+  },
+  {
+    "index": 511,
+    "pair_sha256": "e934f5433a1e18c4252f63e7e5f144ca032f10e40e381e89f24a28513d777cee",
+    "prediction": "a group of people on motorcycles."
+  },
+  {
+    "index": 512,
+    "pair_sha256": "f544ba20f60f96b75e19087d0a2f14fd90994beab4191e6656d91f4d5e7b145d",
+    "prediction": "bicyclists in racing gear riding through a wooded area."
+  },
+  {
+    "index": 513,
+    "pair_sha256": "2a2c1aa7149cd1a4ee7e36445c370b7016917e52047a9c1d900b0a0252162d8a",
+    "prediction": "a man in a green shirt is walking on the beach with his sneakers."
+  },
+  {
+    "index": 514,
+    "pair_sha256": "f81b4c728b2047f6c645e19223150e2e09d4387e646a4ce8aa8a0046136ecd86",
+    "prediction": "several men are standing around a set of race cars."
+  },
+  {
+    "index": 515,
+    "pair_sha256": "88fb5b119e7192962f9f3ec5595309b4d81379c2300d67b3299fb9a6c5ce2f09",
+    "prediction": "two men are working under the sad of a white race."
+  },
+  {
+    "index": 516,
+    "pair_sha256": "500a7ff58287a9909c8379d66f04bdff22e8d421209871568d798506ee2d126e",
+    "prediction": "children are jumping off the edge into a pool."
+  },
+  {
+    "index": 517,
+    "pair_sha256": "ba17cca2fc244307c4db05f71d0b0fd7fa1c24effaa9894f7f74b311787abe3f",
+    "prediction": "a man is standing at the edge of a wall while falling down."
+  },
+  {
+    "index": 518,
+    "pair_sha256": "2c3257d19cd2bc47e16b3b0b81fb75c3dcf16e038eca7af8277e2a7088f499cb",
+    "prediction": "a woman in a striped outfit on a bike."
+  },
+  {
+    "index": 519,
+    "pair_sha256": "2a47f4cfe6931661d6fecbd5faf6691237ece570d093aa199cc6bbbc04ed379c",
+    "prediction": "a girl in black poses for the camera."
+  },
+  {
+    "index": 520,
+    "pair_sha256": "1e999e3b321cff0c2814799f43a0848ddb5c03b7324c1c8b7f5c4f5fb1a4f64f",
+    "prediction": "a man in shorts stands by the water."
+  },
+  {
+    "index": 521,
+    "pair_sha256": "2803cfc6f396d649013475b53da7c9301db7eb89111e9cc3a2573bbb6857adec",
+    "prediction": "four black men sitting on the steps of a church."
+  },
+  {
+    "index": 522,
+    "pair_sha256": "ba1dce6c6ac429a1c1ba3cc0ad4a2eb7a8749b9bbfaca007511ef980f8230bb6",
+    "prediction": "a crane works on the middle of a pile of rubber."
+  },
+  {
+    "index": 523,
+    "pair_sha256": "6c740ac21b5ccf9c84711ab35363a945c3e8c843b77ae9bee16583506bd641ca",
+    "prediction": "a gymnast in red and white in the trans on an unny lantern."
+  },
+  {
+    "index": 524,
+    "pair_sha256": "9c5a3d3e41f25d8e3e54b1427f5e6d5e6be599a2ecf2fe4c633c5fa580398fb8",
+    "prediction": "an elderly lady in a green sweatshirt is looking at vegetables."
+  },
+  {
+    "index": 525,
+    "pair_sha256": "6c08a62927385cce633a8466b196dad5d8e668243393858de1fc5efa43136710",
+    "prediction": "two men are putting up items in a workshop with tools."
+  },
+  {
+    "index": 526,
+    "pair_sha256": "4aa8239822445c64b3930a1a5eae06fd71ffd63f1ccf2a58a9ab94ba00de17c3",
+    "prediction": "a teacher dressed in white and a little girl in a yellow dress playing with construction."
+  },
+  {
+    "index": 527,
+    "pair_sha256": "a40cdd6ddb3f33b38fb4a0bb14c81d8029bf9de4e0e654a671e8ded305a5ddcd",
+    "prediction": "a young child sleeping in his bed with an open book on his chest."
+  },
+  {
+    "index": 528,
+    "pair_sha256": "55ef0f3f1bee99a29e29da4fd2b67ece0631e25cc2035d63d9937ffd2eb328e1",
+    "prediction": "a woman is eating grass on the grass at a beautiful day."
+  },
+  {
+    "index": 529,
+    "pair_sha256": "3a9e118ec948d6691a2f579a9f0a984266433f4117353618b873f69149e04db8",
+    "prediction": "a man walks down a street street with red doors on it."
+  },
+  {
+    "index": 530,
+    "pair_sha256": "c46392dbec55264d1e479313916848617693df34b7532e399bf80082feaf6c3f",
+    "prediction": "a woman with a hat is taking bread."
+  },
+  {
+    "index": 531,
+    "pair_sha256": "f557d7d0f6b6b212f3124ef12d74a5f3218e93c111b242cdaf7c76bbe10c5387",
+    "prediction": "a lone woman uses a large spake brows and musing to her debist as plants stand on a stopshill."
+  },
+  {
+    "index": 532,
+    "pair_sha256": "eecc4cc8c0f2d71e741b5b8cad4496d6e3ca6ca1d09852bbb33a47f4827c9507",
+    "prediction": "a man in a karate uniform takes a performance in front of two punk scats."
+  },
+  {
+    "index": 533,
+    "pair_sha256": "63b111a5218c5393e0c4d41f101f2ac21367eeb01e7ae0b1e0652c39ebbf4050",
+    "prediction": "a man dressed in formal plays a piano on the sidewalk in the city street."
+  },
+  {
+    "index": 534,
+    "pair_sha256": "0571a09ff8554977caac9886aa605d67ab251fea4e81e6ee54a7b0fb49cb647b",
+    "prediction": "an older man is sitting in a chair eating a couple snack."
+  },
+  {
+    "index": 535,
+    "pair_sha256": "c1c3f94caf599d3fabcb1b88bcce0248850ae5634ba84bfd91fcb4e767b7c0dc",
+    "prediction": "a woman in a white shirt is working behind the hard shop."
+  },
+  {
+    "index": 536,
+    "pair_sha256": "fa035fc3b52a7b74a094804f8eaafb691e5ae7af4322956abf6df5408cef52b6",
+    "prediction": "a man in a uniform stands on the top of his truck in the middle of his truck."
+  },
+  {
+    "index": 537,
+    "pair_sha256": "4dfe357dc553a93a2df3b42c702f38f9cdd1cee2244a29ae092b19a372446dc7",
+    "prediction": "two children are watching horses through a small fence."
+  },
+  {
+    "index": 538,
+    "pair_sha256": "2a7bec8b8ed5d0f4ce64b34813b9df8047f41799527f4406ddf813f3590278d2",
+    "prediction": "a window with a take clay."
+  },
+  {
+    "index": 539,
+    "pair_sha256": "0ddb018609efa9f4fb0fe277ac8dec17587680eefe5c4e45d7577c187d6cbf23",
+    "prediction": "a woman in a light pink coat stands in front of a viamin shop, and is doing a face towards a woman in a purple coat."
+  },
+  {
+    "index": 540,
+    "pair_sha256": "d83c4ad75ad44d797a91c49f52cdd84865e110f655ca7d071217d0d56c2d166c",
+    "prediction": "a cowboy is on his arm is walking."
+  },
+  {
+    "index": 541,
+    "pair_sha256": "cb352eb8901e493a2557f6d180dfec6067518319b081f1e659ed96ab80191725",
+    "prediction": "a man in a yellow shirt and a man in a dark blue shirt are talking to each other."
+  },
+  {
+    "index": 542,
+    "pair_sha256": "ec691eadb28a04deafa9fa9862ee71e2de4471ae1ed01f0a78760022cfa0f8d6",
+    "prediction": "three asian children are sitting on a couch with a wall of a wall in the background."
+  },
+  {
+    "index": 543,
+    "pair_sha256": "c33d6f7ac4525f5fb993381188f0f60318dac5f20e4b5fdb3a5ee9f96f41c1df",
+    "prediction": "a girl in a red shirt jumps up to hit a tennis ball."
+  },
+  {
+    "index": 544,
+    "pair_sha256": "b39b4d19dbf15ff24e2a1dd1fe7374f9278bb1958c04303b93950001ce515ccb",
+    "prediction": "a man poses for the camera with a green crane."
+  },
+  {
+    "index": 545,
+    "pair_sha256": "3f9c8074e09c55032a25cc8de4ccd94a53a439958d63e5eca6996a4954043576",
+    "prediction": "a man is poising at another person in a restaurant smiling."
+  },
+  {
+    "index": 546,
+    "pair_sha256": "ed00d59da09e263504d104419140d4a4a99b034399e6ee3afb730d21e59fed08",
+    "prediction": "a man is loading his board on a suit-foel."
+  },
+  {
+    "index": 547,
+    "pair_sha256": "3913650f9847b9177d172b2100b6ae44809f8616b2c548f2eeb32836be255f42",
+    "prediction": "a man in a black jacket playing guitar in public."
+  },
+  {
+    "index": 548,
+    "pair_sha256": "eea72efcbfca737d509af909648337735de46e6ad8ee4c9604ec7b5233fce2f2",
+    "prediction": "a dancing band is performing in a parade during a parade."
+  },
+  {
+    "index": 549,
+    "pair_sha256": "56bce06943ec77ec1dd304930665e60374edf593f04ead76cd514863f82f6118",
+    "prediction": "a man is standing on a rocky slope looking at a body of water."
+  },
+  {
+    "index": 550,
+    "pair_sha256": "53b00c28a50a13e418dc3d29fcd28848f0067cde8cb3446ad68d825402adde7b",
+    "prediction": "a policeman watches a woman out of a bus."
+  },
+  {
+    "index": 551,
+    "pair_sha256": "328d82ce682fdc599457a1ede34f3900fa8b2994c07b9b0ea04882810dbb9b22",
+    "prediction": "two police officers watch a parking lot at night."
+  },
+  {
+    "index": 552,
+    "pair_sha256": "e787171852d292dd657327cb4bba5156a2c258ee87b102804da7e54a0db60ad0",
+    "prediction": "two men in blue shirts are watching a soccer game."
+  },
+  {
+    "index": 553,
+    "pair_sha256": "5dd26948530517b849c257a298756db8dc9c35c9e9848e30537a86e90f38f954",
+    "prediction": "a group of men in blue uniforms are standing together."
+  },
+  {
+    "index": 554,
+    "pair_sha256": "e9d63780ed78d5bae5783e5f39429ff61638bd4058621552389ea25622585f3e",
+    "prediction": "a young lady is doing yoga on the beach."
+  },
+  {
+    "index": 555,
+    "pair_sha256": "e4e34bd9b0035da652cbc858ae16c1795260978f4d5cd59c009d8567f760a313",
+    "prediction": "a large crowd of people are standing around a park while some play instruments."
+  },
+  {
+    "index": 556,
+    "pair_sha256": "d76cd1b17bd390d31b8f08b17d9cc724f5a3d84b609ad8f765518e48eab95fd5",
+    "prediction": "a man with a balloon doing ball animals."
+  },
+  {
+    "index": 557,
+    "pair_sha256": "806300251a521b73892884fbbaf0b94d09c2a0d462446dcc2eac52ed8de4adba",
+    "prediction": "a man grilling meat at a grill outside."
+  },
+  {
+    "index": 558,
+    "pair_sha256": "2d43070094ab0f63ef463c60d79a6c4a740fe210621032b7c1a0c86f5388a0bb",
+    "prediction": "two men selling fruit at a fruit market."
+  },
+  {
+    "index": 559,
+    "pair_sha256": "ab23776310a3ac0ed21d1c09fa5a4a7a3a65d065451e9095239d575a218afaee",
+    "prediction": "a brunette woman in a white bikini is pouring a drink a drink."
+  },
+  {
+    "index": 560,
+    "pair_sha256": "f1c93b4c44f8faadda6a41b9568fedf5cf22b61e7643f0bee31cc6b4f85d5069",
+    "prediction": "a boy wearing sunglasses is running behind a carnival."
+  },
+  {
+    "index": 561,
+    "pair_sha256": "b6d2a8810cf07a8bd415ca12957b5e87c3f1463253f971d8b2d81562fda1d294",
+    "prediction": "a hand with a glove what is holding something that looks like an over-sized nage on a wooden boot."
+  },
+  {
+    "index": 562,
+    "pair_sha256": "03a1e658068071310c498449b0483415120cbb1ccca15831c8540c813d36a77b",
+    "prediction": "a man in a plaid shirt is showing a black pair of sticks."
+  },
+  {
+    "index": 563,
+    "pair_sha256": "19751985206b5eb61933a931000f93bdf6dc7f6a0a56746a94057572884a9786",
+    "prediction": "two men on white plastic chairs sit in an entrance."
+  },
+  {
+    "index": 564,
+    "pair_sha256": "979b7a947d9ffe630e49d15c5592be23a4e79c0bd8e14b1cc8709722d2a8143b",
+    "prediction": "a young girl in a red dress is wearing a black cowboy hat."
+  },
+  {
+    "index": 565,
+    "pair_sha256": "cc83ed6b23a901f3c61fd7000369ef6e62128c3fddc1ba305735ea604b22e670",
+    "prediction": "man in red and white soccer uniform stands on the side line with a yellow and blue soccer ball."
+  },
+  {
+    "index": 566,
+    "pair_sha256": "8ec34bb2421ce0ffcf95146b5ec35a28f427d84a7a69b243c97fece388abd6a0",
+    "prediction": "people jumping on a rope over a track of ice."
+  },
+  {
+    "index": 567,
+    "pair_sha256": "2965b2c206e34b21ad557bc2e6b52107d22483cd7849baefcc876bda52b90f8d",
+    "prediction": "people are watching as marathon runner passes by."
+  },
+  {
+    "index": 568,
+    "pair_sha256": "62b6cc88e6d5dbb76843c38cf07059ffd567f0f4991be91d9cf7db45ca2a67c8",
+    "prediction": "people with laptops in front of a large window."
+  },
+  {
+    "index": 569,
+    "pair_sha256": "ec69891b72a5bb35a3ea3e56fdd57025fdee503972e7d032da1f19c6f164ccdb",
+    "prediction": "a dj is being lifted by the work on a work."
+  },
+  {
+    "index": 570,
+    "pair_sha256": "61efd20935bbde081682dc8ca52676506aab7a53365e3bc58c3a94aa033f66ae",
+    "prediction": "a man with gloves is carrying corn in a field."
+  },
+  {
+    "index": 571,
+    "pair_sha256": "94880d5d62cce0c0d861c96745f3eec50da6aeb3bf6a456467bf68addc9cbdd5",
+    "prediction": "a man's cafe is being held by a mirrorfoxy."
+  },
+  {
+    "index": 572,
+    "pair_sha256": "b7f17da83347c13e3f5b2d25efa7949bc0016c8b7ed33e2aa6c806b5f24fc251",
+    "prediction": "a muslim woman holding balloons at a muslim event."
+  },
+  {
+    "index": 573,
+    "pair_sha256": "d008513c2051c1fefc03c04295ac543a0a26c6c84bdb09f1f5b152c0a2166e5d",
+    "prediction": "a woman sits in a cage with a cat and two can rabbes."
+  },
+  {
+    "index": 574,
+    "pair_sha256": "2479a8687f6640e6d0a37c153a1884f99cf057dbba806529961c7ba66581c6fb",
+    "prediction": "a woman sits against a brick wall in a building."
+  },
+  {
+    "index": 575,
+    "pair_sha256": "300f6214c658f54111ab75b8f7ace582a7e82289ecc0af0bcf73244ad9855c68",
+    "prediction": "three young women are sitting across each other on red stuffed chairs."
+  },
+  {
+    "index": 576,
+    "pair_sha256": "6325b7bc4568aef3575c4be5722d2b39986dbfcbb357bca0550107dde632be60",
+    "prediction": "a woman in a blue shirt is walking in a village."
+  },
+  {
+    "index": 577,
+    "pair_sha256": "6b3554fb08721f0d575b3416e70dfb9a6b80732a62380ffa40a54cee7a3564d8",
+    "prediction": "six children are sitting on a step with flower sticks and pops on a step."
+  },
+  {
+    "index": 578,
+    "pair_sha256": "034924c02cd650c9e328b2e91b6fa0ea661c89216b5d5dd46b6f5e21b4ef2909",
+    "prediction": "a brown dog is playing with a stick on the shore."
+  },
+  {
+    "index": 579,
+    "pair_sha256": "2e0920513797dd2606f3cd573696cd72c9ec2787118633e12eee270119c0cb8a",
+    "prediction": "two dogs are biting a third, with his tongue out out."
+  },
+  {
+    "index": 580,
+    "pair_sha256": "bdf0e44a77427aeb38d75e9e4a6f21a154c691cad8b4470ae5cf3309006ff727",
+    "prediction": "a child sitting on the motorcycle smiling."
+  },
+  {
+    "index": 581,
+    "pair_sha256": "3ae602a115157a114e120a9aa9ab5d39c589d416fa7eaf6dd223d1bc3d65253c",
+    "prediction": "people are gathering for a large dinner."
+  },
+  {
+    "index": 582,
+    "pair_sha256": "5270017ba026d592cc0341608342ded1c1dd8a968ca9c95a5ceb05d5d528aff9",
+    "prediction": "men in a medical class being photographed by a mediction."
+  },
+  {
+    "index": 583,
+    "pair_sha256": "0e15183ff9bd7a50787e131a560e02fc1fb5b727ad35793b0dd94d1c2e716532",
+    "prediction": "military person's mars in a rainy york park."
+  },
+  {
+    "index": 584,
+    "pair_sha256": "c6d2447382d1e7867b9d9d11d7bf5df55f48e047cc672839be39f4ca52848893",
+    "prediction": "a woman in red pants and a blue helmet is riding a bicycle."
+  },
+  {
+    "index": 585,
+    "pair_sha256": "325128b6798351f926d5c28bfc1e5f5f8c2c286b03cc2b277089bc507e931a42",
+    "prediction": "several men in martial arts uniforms are performing together together."
+  },
+  {
+    "index": 586,
+    "pair_sha256": "343bab7597f1d87857ec069e5415a3f55988e57547277840749c0a76a6a43b17",
+    "prediction": "a young woman and man in cattleeu costumes hitting in front of a group in the background with swords."
+  },
+  {
+    "index": 587,
+    "pair_sha256": "db387ceccd3f714b4371c7d97cd53f8c5addcb1089e5a67638349a34c5762f18",
+    "prediction": "a man in uniform walks on street with two cars and a tree."
+  },
+  {
+    "index": 588,
+    "pair_sha256": "5223fb430f5dba90a6ce7f826fdfe6ad8743113d8639601c1d29224c3b8be331",
+    "prediction": "young woman climbing on rock wall"
+  },
+  {
+    "index": 589,
+    "pair_sha256": "eb80d4add0862c96d2bcff3965a476120e627115fccc0d06becb4d34a143b6dc",
+    "prediction": "an older man in a light blue coat works on a car on the side of a road."
+  },
+  {
+    "index": 590,
+    "pair_sha256": "00330ef59ce8777808795081ff7daddbcb3c307cd8a613ea2faf6e18ed80a0b0",
+    "prediction": "people looking at several crowns at a table."
+  },
+  {
+    "index": 591,
+    "pair_sha256": "e7dafb8e4191b384d933e7bab9bab895f6c48c40c4f4e901c4838fe58d980d07",
+    "prediction": "a man is singing and playing guitar into a microphone."
+  },
+  {
+    "index": 592,
+    "pair_sha256": "cb05766b6596bdcf7a27c09a8e2dc9660f8b27bdbc7af2991a9e90e6da37f79c",
+    "prediction": "two men are sitting in a restaurant."
+  },
+  {
+    "index": 593,
+    "pair_sha256": "a66b9cbce9a6a700e74770dd0d29da6ae075689b7ed9a36898d0237514f83c48",
+    "prediction": "two women in shorts running on a beach along the water."
+  },
+  {
+    "index": 594,
+    "pair_sha256": "72c7de7d73896fabe9f9b6d523123f68ef9b8b546505a543c8a3290cd03dd892",
+    "prediction": "workers are having a discussion next to some trains."
+  },
+  {
+    "index": 595,
+    "pair_sha256": "b398e871c1ed83a11d94c776e80c8900d0c59640ae60baedaa9af67b11ba6c6b",
+    "prediction": "a person on a walker with a man in a black apron and white baseball cap, standing in the middle of the frame."
+  },
+  {
+    "index": 596,
+    "pair_sha256": "792f274bb4a5fee4282ac3a2bd442a58d78f2793499186dad050edfa6bbf2818",
+    "prediction": "a group of people playing at an object."
+  },
+  {
+    "index": 597,
+    "pair_sha256": "92057801945e14ad9d2770e6523359d882a3707f66890bfad6dfe9dcc04eaf5a",
+    "prediction": "a little girl in blue is climbing on a metal rail in the street."
+  },
+  {
+    "index": 598,
+    "pair_sha256": "6f235b3e007762dcd29d3d53af52f92eb97374ad034e8a8599ba0ae3769cf8eb",
+    "prediction": "a group of men sit and talk behind green fruits."
+  },
+  {
+    "index": 599,
+    "pair_sha256": "a46261226be16d7466c8f7c51f64da3f1e190d6d3b93a45dfa5d09fdb8d2ebe6",
+    "prediction": "a guy in a yellow outfit stands behind the microphone in a tent."
+  },
+  {
+    "index": 600,
+    "pair_sha256": "648105f7e958111788bdfda048ea5202766bfa06401d69f32de776d2f0232d51",
+    "prediction": "a brown dog with a purple frisbee in his mouth."
+  },
+  {
+    "index": 601,
+    "pair_sha256": "77d7e4afbf9d32c388d69dc8cd434b8d9b043bc0682eac79c44e47d96e75656d",
+    "prediction": "a man looking at martial arts gear in front of mud looking off in front of mud."
+  },
+  {
+    "index": 602,
+    "pair_sha256": "eac29417526d0e6c2f31a331ed32bff08cdde973146b9b8bfcc7319cf4a5b068",
+    "prediction": "a woman with a drink and a woman with a cellphone."
+  },
+  {
+    "index": 603,
+    "pair_sha256": "7e439c3caa3032b16d23b108c49a88b725869bd62bef4ba8b9357bef12f52082",
+    "prediction": "a child in a red jacket waves while next to a plastic set of plastic panes in the snow."
+  },
+  {
+    "index": 604,
+    "pair_sha256": "21bec9fb09d5c2e8f17c451afa932d89df8a2ae7b5c9f5f2efd514ae1d4bd5eb",
+    "prediction": "a woman sits next to her bag and is watching dogs in the park."
+  },
+  {
+    "index": 605,
+    "pair_sha256": "a8001fd076fb9ea2576efd8ce6d20646e1d4ea6317db7f9324d7a8b05ff3908c",
+    "prediction": "three men are standing on a stage, one of them is wearing clown makeup and holding a guitar."
+  },
+  {
+    "index": 606,
+    "pair_sha256": "88dc4603f786d2239c5a582b5676cbeb62fa5db7a0b5b1f012485f1033fd4508",
+    "prediction": "a woman is picking plants in a line of a storm."
+  },
+  {
+    "index": 607,
+    "pair_sha256": "2270795c22eb3213b51d72a01214eb99fb303b4022ce506788b9a72e769e4916",
+    "prediction": "the woman in the red dress is dancing with the man in a suit."
+  },
+  {
+    "index": 608,
+    "pair_sha256": "79dce62e51d04d23bda23930a4a2a5b7ea7021d52ea3da12831c5406740b087c",
+    "prediction": "two small dogs following a larger dog with a tennis ball."
+  },
+  {
+    "index": 609,
+    "pair_sha256": "3cd69f1ad1950a152d5da2aff19fdf2ed7cb076596c973083725dbabd7e74de3",
+    "prediction": "a man with a bushy beard and baseball cap sits on a park bench."
+  },
+  {
+    "index": 610,
+    "pair_sha256": "d673e520fb58a92fcaf27297eb84d25de8b275b04cb3fad31325073642d3c25c",
+    "prediction": "an african stonchman is standing in the yard with the forest in the background."
+  },
+  {
+    "index": 611,
+    "pair_sha256": "3fc102768a11e86b1d825bb128419382d3305bd505afbec2a5e62df367bd07df",
+    "prediction": "a young girl trying to brush a goat."
+  },
+  {
+    "index": 612,
+    "pair_sha256": "785f4340365c5ba7cc4b5680b7f45d921586df71bcb23011702d84c6a4c9b4da",
+    "prediction": "asian people sitting in a restaurant with yellow chairs."
+  },
+  {
+    "index": 613,
+    "pair_sha256": "48d5230a08c6482d100381135da54305c4a1a359fa93311586e1e9a065867946",
+    "prediction": "a baby is sitting in a highchair with aigning and eating a cook."
+  },
+  {
+    "index": 614,
+    "pair_sha256": "286b0892f824daee9862128c9ebb534bba7c4759c0c81bba35608ca8055e092d",
+    "prediction": "a gray-haired man with black gloves is mowing the lawn."
+  },
+  {
+    "index": 615,
+    "pair_sha256": "5484935835f26b7516b586c6030fdc4270a8d3242b629ff9613faba1e2b32ea7",
+    "prediction": "a woman is sitting in a row of red chairs and reading a book."
+  },
+  {
+    "index": 616,
+    "pair_sha256": "aff1ba1d8bdf8887cc155e2e86a4a3238ea08e9e5299f287a297a1760c280396",
+    "prediction": "a child sits on the shoulders of a woman and clapping."
+  },
+  {
+    "index": 617,
+    "pair_sha256": "519c62cde817b14b8d67fcee8126767e9131a8d17457192a5b4a166b431b7058",
+    "prediction": "a family walks through the snow on the sidewalk while a man sits with his paper cup on the sidewalk."
+  },
+  {
+    "index": 618,
+    "pair_sha256": "de61907035d9455e3cacf365b2ac216596ac26b61e8e8f4616eb83423f597ae5",
+    "prediction": "a cat sits on a backbift."
+  },
+  {
+    "index": 619,
+    "pair_sha256": "f03b5de98a8cfde023723c01c3003e08c045a77ae90c21d3b522a23b5303a39b",
+    "prediction": "a man in a pink shirt and black jacket with headphones on."
+  },
+  {
+    "index": 620,
+    "pair_sha256": "02541ac93984505ea12514834e41a9fbbec1e1fd13bdbf010142e244423b3cac",
+    "prediction": "a young man is throwing a football."
+  },
+  {
+    "index": 621,
+    "pair_sha256": "066a4382780b7f76007c5379579a3cb352b6e5d8dbe995ff7e4884d8775958af",
+    "prediction": "a guy and a girl walk down a spiral walkway."
+  },
+  {
+    "index": 622,
+    "pair_sha256": "e5911cdc5207ddba43d055139be10395a73ee15a275c8f7ef63c8da15ba021d6",
+    "prediction": "a woman with pink hair is bending down on the sidewalk holding two pink dogs."
+  },
+  {
+    "index": 623,
+    "pair_sha256": "4b44bfd8d1ebdeec437542df4f739c9288168bc4bd6c227fe04f390a6f50231c",
+    "prediction": "a man in a suit holds a drink in a cup while walking down the sidewalk in a city bus."
+  },
+  {
+    "index": 624,
+    "pair_sha256": "0b5acc6450ad844c8bc9c07e3da522ccc524b53cd4df15f9f6528d907c2537c6",
+    "prediction": "man jumping in front of a rock formation in the background."
+  },
+  {
+    "index": 625,
+    "pair_sha256": "4bb24c439fa2db5e281fb3d1ca7f1903c4501048b7fbf5b5de0a72b07cb78277",
+    "prediction": "a person in a red jacket and black pants holds rainbow covers."
+  },
+  {
+    "index": 626,
+    "pair_sha256": "3bd761d7c00a33cec70594d794ee3aa18cd66b490bdbea7810a82abafeb646ba",
+    "prediction": "a woman is laying her arm around a person in a wheelchair."
+  },
+  {
+    "index": 627,
+    "pair_sha256": "4b9a97f11db00a4d73d64061081a5a9a2e5580da11661898c73f2acf7a0c5b3a",
+    "prediction": "a man in a white apron prepares for a woman in a white jacket outside with eggs."
+  },
+  {
+    "index": 628,
+    "pair_sha256": "34d87a20a719964e0b28f81049387b77b9f76e819e30809f693f817b2c4c21bd",
+    "prediction": "a woman wearing a unotot t-shirt and headset is standing at a crosswalk on a crosswalk."
+  },
+  {
+    "index": 629,
+    "pair_sha256": "7db65fbf3f35175bf6f60aaa2026d62c93e3efef96ff657f677eeae2e162ed06",
+    "prediction": "a group of men walking on a city street."
+  },
+  {
+    "index": 630,
+    "pair_sha256": "275e422de06247c4712cf63a97f08339907602f3563779e9dc8348eb679ed344",
+    "prediction": "a street next to an intervantation with many columns."
+  },
+  {
+    "index": 631,
+    "pair_sha256": "dce8e3d2af7603925143a83c53a3c105a7a0d0ab7937ef5df13dded71df56966",
+    "prediction": "a group of people in black standing at a dock near a large building."
+  },
+  {
+    "index": 632,
+    "pair_sha256": "8e45e29dafac1d5f7f7a17f5977053db3b39b1336f0d435a23f0dcdabf153d78",
+    "prediction": "a man with a few crates of beer."
+  },
+  {
+    "index": 633,
+    "pair_sha256": "b203060df2e24915684f7cd94b66638e7c089f166bb71a2482af66d5981ea0b5",
+    "prediction": "a middle-aged man sits and playing the accordion."
+  },
+  {
+    "index": 634,
+    "pair_sha256": "1a93138e6e56f6cd4c7684134aa743771beeb04ea2a98ba64cccc9ff2c684917",
+    "prediction": "girl with green pots, hair and eargings is standing outside."
+  },
+  {
+    "index": 635,
+    "pair_sha256": "02bc1d618bbd06e2a3360d669183571f8ec327be38e9a5d325bae5d7a29548be",
+    "prediction": "a young girl in a pink shirt is on the beach, walking towards the ocean."
+  },
+  {
+    "index": 636,
+    "pair_sha256": "2b4702ef47210035aab467744fdb18dbe81ef639628cc6f91198efc283a97f3b",
+    "prediction": "a skateboarder in a black t-shirt and jeans is riding through the city."
+  },
+  {
+    "index": 637,
+    "pair_sha256": "caf062e3a8d33814a09139b79d191e46e5b674574d41d0de77aa52af19c9e2d8",
+    "prediction": "a man in a jacket takes pictures of a large building."
+  },
+  {
+    "index": 638,
+    "pair_sha256": "e9694b4e21571729e3bda285609e015aeeb5df3586597b9a530f5b9dd8321e95",
+    "prediction": "people on the side line at a soccer game."
+  },
+  {
+    "index": 639,
+    "pair_sha256": "144874b723cd6c565513f2930e0d511c78b0ed190d88f2c01f4c4debd77d2cc0",
+    "prediction": "a four family is taking a four family from a city street in the city."
+  },
+  {
+    "index": 640,
+    "pair_sha256": "80c737273d490fbbd1fd5f02d542d81e15775bf6df582dd74528ecb6a02709c6",
+    "prediction": "a group of people are walking down the street in the sunshine."
+  },
+  {
+    "index": 641,
+    "pair_sha256": "fb43276691334ba32d5cc04ef3a0d4887c5d2332443ff68f460c5f5b9d996696",
+    "prediction": "a street at a light with several people, including a man in a brown coat and sunglasses holding his hand to her face."
+  },
+  {
+    "index": 642,
+    "pair_sha256": "b27b4a2f7efb7f566d1f35f9c0d1f6f4af3415d4a01ba3a600e4f067ea0733bb",
+    "prediction": "a couple of plants wigning while in the window."
+  },
+  {
+    "index": 643,
+    "pair_sha256": "143c8d97d3e40060bc5436c48dbbc12d6bfd57d5ad8f36cebb822f64a90745ed",
+    "prediction": "this player in the blue helmet is in a baseball game between two teams, who is getting ready to be making his strike."
+  },
+  {
+    "index": 644,
+    "pair_sha256": "e5baf86477d4f20f645a56e635547bae0eccd27eb1ef34dbffb1381510c02501",
+    "prediction": "the woman in the golden coat is tending to the subway."
+  },
+  {
+    "index": 645,
+    "pair_sha256": "c5474fafb92e07200a3ab1434d4dc006a00ddf31a68457858786d6abb807b769",
+    "prediction": "some people are sitting on benches under a building under a building."
+  },
+  {
+    "index": 646,
+    "pair_sha256": "8c183e6e9637826793f9507d1f257d51ffa9bbf944ce975400799755e2c68b83",
+    "prediction": "a man in a suit is sitting at a bus stop."
+  },
+  {
+    "index": 647,
+    "pair_sha256": "c5bf798a55d363cef76e0fa710f30d185e8dd99eea6287658e353f85fdfd505c",
+    "prediction": "an african american man surrounded by knee-of white buckets and dark heelss over a piece of boxes on a piece of boxes."
+  },
+  {
+    "index": 648,
+    "pair_sha256": "50cb998c66914ca78111e827c9fdc3f09713f7dd8d7909c650b0a7b40dc66470",
+    "prediction": "a young brunette woman eating and drinking."
+  },
+  {
+    "index": 649,
+    "pair_sha256": "e83470e9fc628d5b5048130ccae4370228845a52a502825497a014905ee7e8c0",
+    "prediction": "a man in a suit and hat plays guitar on the street."
+  },
+  {
+    "index": 650,
+    "pair_sha256": "a59fcf2c1578c5030153259c0f83caba35a12752ec2f71f0de0a6caf8cf40714",
+    "prediction": "a woman in a red vest is working on the computer."
+  },
+  {
+    "index": 651,
+    "pair_sha256": "fefb012bcbb133cb11a97b933e9128d1fcf6fd7591c73264008da569b3d3d8bc",
+    "prediction": "people are standing around and carrying the back of smoke."
+  },
+  {
+    "index": 652,
+    "pair_sha256": "5f7b0f338b9d87985516f3e23931691f9c609d6b6b9668fcaf3f0f1f0b1ef50b",
+    "prediction": "a man is using the bathroom to take a van to brows."
+  },
+  {
+    "index": 653,
+    "pair_sha256": "28a3a8b9ede29b428dd2735328f4a3a6024e9e5b6389bc992248076e44ce9094",
+    "prediction": "people playing music while a well in the middle of a crowd of people sitting and listens."
+  },
+  {
+    "index": 654,
+    "pair_sha256": "2d250eb74d4692dc13183ec8645b9b1ac55d55949ff47e0070a6f35dc097d7bb",
+    "prediction": "two young men are riding a very small cart full of carcuts by a horse."
+  },
+  {
+    "index": 655,
+    "pair_sha256": "75c6ca7b61bdb1a29d8bb1d81905bdd0629c7a2955be056d7f23fc6fd7df0b2b",
+    "prediction": "a woman in a clidder walking in the street at a construction site."
+  },
+  {
+    "index": 656,
+    "pair_sha256": "db7343355aa9ec9f7ca59ccc655271d064a88d81212d08414129e3a8796fcc39",
+    "prediction": "a customer in a store, with some sort of people buying the oven device to buy his old and a out of old."
+  },
+  {
+    "index": 657,
+    "pair_sha256": "aefb51165919e8fe5e656095c1c2d9700d322f90075eb58d31f489fbf7d3c9dd",
+    "prediction": "a man wearing sunglasses is operating a train car and loadle on the ground."
+  },
+  {
+    "index": 658,
+    "pair_sha256": "1959104850299dba9e292359cbbca87303ad42eae48e3c6f36f5126691b84d14",
+    "prediction": "a baby is playing with his toy and looking at a black and white cat."
+  },
+  {
+    "index": 659,
+    "pair_sha256": "54c449bfe5f26125a19dfa4ce36cd1c72e165b6ce1887c57648d582f4216dd1b",
+    "prediction": "a teenage girl is wearing a guitar in the woods."
+  },
+  {
+    "index": 660,
+    "pair_sha256": "cb54aa240b036461b6dcf043165a9bd582561367cde51ee8c833c531a3b6ead4",
+    "prediction": "a man with a backpack walking down a street."
+  },
+  {
+    "index": 661,
+    "pair_sha256": "4cd58fee11153c2c8a202233bff30b283af3a35e9dc0bb6deed97c0b4fd4a565",
+    "prediction": "two men talking in front of a sou food store."
+  },
+  {
+    "index": 662,
+    "pair_sha256": "1cf97ea75ebb31ba655b0a5c7b5a5e9418cd83b8d5105c072f6560e8ab962d6c",
+    "prediction": "a woman in black is holding something in his mouth."
+  },
+  {
+    "index": 663,
+    "pair_sha256": "04053cf8919e3da05d26aa8a443ab7921b85076e4f672966d382016685a59e69",
+    "prediction": "a group of people are sitting around a small, short table outside."
+  },
+  {
+    "index": 664,
+    "pair_sha256": "b42cd22235b1adf67acb8ea682aef850f1096023fc2c196be7164ea22bb4d636",
+    "prediction": "a man rides his bicycle up the ramp."
+  },
+  {
+    "index": 665,
+    "pair_sha256": "17677974bbbdcc12fc4ab8e114d933fd95922e0fbdb627a1c38b0b2944752699",
+    "prediction": "a woman in a black tank top with a crosser in the distance looking off into the distance."
+  },
+  {
+    "index": 666,
+    "pair_sha256": "5b25534de99a653de2c08ad33014beab5c77bf87642147403bbacedf89bbc3c6",
+    "prediction": "three young girls walk together on the sidewalk together."
+  },
+  {
+    "index": 667,
+    "pair_sha256": "7603b963e5f25eb85cd7ff7f3ef746dd55af99a3dc192b968a46d1aafe8118e5",
+    "prediction": "a woman with long hair is at a dentntown bar."
+  },
+  {
+    "index": 668,
+    "pair_sha256": "ab35092a2f0910784fc120471fbad45839812b17764b68169a65d234c1584660",
+    "prediction": "a man skateboarding on a street while another man watches from the sidewalk."
+  },
+  {
+    "index": 669,
+    "pair_sha256": "e9901ffe4e4192224dfcd99021ea6123ed28ca5f770036f63c96c08f813bd687",
+    "prediction": "a man in a black leather jacket stands in front of a sign."
+  },
+  {
+    "index": 670,
+    "pair_sha256": "2ce099922a9617234d29c202698020b2960a4f5de0a9c36f326c44f588bf5a17",
+    "prediction": "a man and a woman are singing together outside."
+  },
+  {
+    "index": 671,
+    "pair_sha256": "22b50958bab0e595b66e50059bcd5673e09213bb531d7e7d9e94ce6fa65bd870",
+    "prediction": "a young girl with blond-hair in a white top is laying in the grass holding a flower."
+  },
+  {
+    "index": 672,
+    "pair_sha256": "dfd6a16764ff1629966c3b3f8d669ae6f0039795a03c14bca05512a1e8d42ffe",
+    "prediction": "a group of women soccer, in green uniforms, doing a dentel."
+  },
+  {
+    "index": 673,
+    "pair_sha256": "6196a3a3787f776dd57d37c8ade9287586b5297f6f1beedb2439b8bef8887747",
+    "prediction": "a woman playing a dramatic scene behind yellow cordder's."
+  },
+  {
+    "index": 674,
+    "pair_sha256": "5258d5a1ee52b8f49339160330b2900ed9efd9881f793f89cdcf4c2dd0b7e52e",
+    "prediction": "a man is bending over and doing house by pigeons in the background."
+  },
+  {
+    "index": 675,
+    "pair_sha256": "9792638afcef72b94c51710a6d18239a17e9b22d639c96570fae267e0e40d03a",
+    "prediction": "a group of men are standing in a field of black balls."
+  },
+  {
+    "index": 676,
+    "pair_sha256": "fb71dc6171c609a03237394e921ad4a5619c36a1e802d6797c6f16dba9ec3d56",
+    "prediction": "a busy day in a city square."
+  },
+  {
+    "index": 677,
+    "pair_sha256": "725f611c593edf70b498514846930073d5f3742ae77186c89dad83c680d52ced",
+    "prediction": "a man with a cigarette in his mouth is taking a plate of food."
+  },
+  {
+    "index": 678,
+    "pair_sha256": "b56298592a89849611fcd629662bd58c4936a56e05c0bc75f4d82fb80f2299b4",
+    "prediction": "two groups of swimmers wading into the water."
+  },
+  {
+    "index": 679,
+    "pair_sha256": "88132d7377ac876a60707669421fe18ac31badfeda791f0390fba086afd800bb",
+    "prediction": "people sitting on a bench in a city square, with a lamp and a manequin standing nearby."
+  },
+  {
+    "index": 680,
+    "pair_sha256": "e26df331c61c8b7407073d49ad16e9cb87eb9ceca8c4459a8fe7bbc61de77861",
+    "prediction": "the workers are standing around a hole with a bucket."
+  },
+  {
+    "index": 681,
+    "pair_sha256": "1c1ec560d65774e36be1039688ce698c7e9bb415f9aa060f1eff0b7f16baa7c4",
+    "prediction": "a shirtless man in black shorts stands next to a rocky shore of a large body of water."
+  },
+  {
+    "index": 682,
+    "pair_sha256": "f67876c7af07e81ed217a762a90462d94a9792fcf728fe0694b9c246d26f17f9",
+    "prediction": "a security guard is holding wap as he is giving his mouth."
+  },
+  {
+    "index": 683,
+    "pair_sha256": "be62fa503d35196460c31470d3d5ca10ba67799434eab582d7de70022be1c43f",
+    "prediction": "people playing pool, one is a man in a blue shirt that is sining a bit of aleenish up notes."
+  },
+  {
+    "index": 684,
+    "pair_sha256": "122e31e242273b9682bd7a9be325d23f7bcd6b9bcbaee50af9056061e26fd581",
+    "prediction": "people stand in front of a tree surrounded by water."
+  },
+  {
+    "index": 685,
+    "pair_sha256": "ce97091edc04e14aa914db8663bf6d3517ca9bc16299b5da9efc3ed4300b5a3b",
+    "prediction": "a woman is looking at a man's arms talking to a man with her arms."
+  },
+  {
+    "index": 686,
+    "pair_sha256": "23e0078a33d83c0b2330006e73b3af2baf10dbe4081734de79ad206d5166457b",
+    "prediction": "a middle-aged man in white shorts and flip-flops looks up the street."
+  },
+  {
+    "index": 687,
+    "pair_sha256": "81330830e0ebbfb7030b7626a1367fb626ce9a24e0f56afed11d4c113fa85f79",
+    "prediction": "two men in darkish clothing and sandals stand next to a large reflective sculpture."
+  },
+  {
+    "index": 688,
+    "pair_sha256": "fba2fa83e4449b684d22d82a30adc060c04f5be157795cf34b556a4b560c58b3",
+    "prediction": "two people are enjoying themselves on their boat."
+  },
+  {
+    "index": 689,
+    "pair_sha256": "93fc38af3832f505bfbeab2ed319009bf80ed47b9f8e0fe66b0e5f718e55da34",
+    "prediction": "a man and a woman are standing in a city street."
+  },
+  {
+    "index": 690,
+    "pair_sha256": "c038d9e09c25f40a956e8923c05974438e3e04bae4f9cce4511c8d39b6409c80",
+    "prediction": "firefighters are coming out of a subway station."
+  },
+  {
+    "index": 691,
+    "pair_sha256": "62e67127205c51cc34051e5bc6860b0cef5e45a469d6c014c7d8272478beca22",
+    "prediction": "four men, three of them with a barked up, sitting on a blue and olol mat."
+  },
+  {
+    "index": 692,
+    "pair_sha256": "f253d4a3fff16ef128d5966bdc695c05310d7007bc0f947b16ea7a65d3a974fc",
+    "prediction": "this is a large group of people sitting on benches outdoors."
+  },
+  {
+    "index": 693,
+    "pair_sha256": "545eb4e777a6017aea92807dea4f4eb3e00d2c91d6245eb178bf3ed46814c25f",
+    "prediction": "a man in a red shirt walks past a tea and white plaid and plaid carted \"an3\" sign."
+  },
+  {
+    "index": 694,
+    "pair_sha256": "241485c0a12c336701fd96a606383a4e01b26cfee84ea2d6ea1827e39d8f3922",
+    "prediction": "doctors at a concent surgery."
+  },
+  {
+    "index": 695,
+    "pair_sha256": "3b68cd0e902c397c2ff276a51f94ace4443f68ec71668149fca631f4f0db9c3c",
+    "prediction": "an older man with a cigarette in his mouth and a hat inspects his camera."
+  },
+  {
+    "index": 696,
+    "pair_sha256": "5dbc2a6e022f16f79de7c5cd1923b86bd876392adcaf2cd7a4b70e5a549d193f",
+    "prediction": "a young orchestra is playing with a guitar set outside on the ground."
+  },
+  {
+    "index": 697,
+    "pair_sha256": "b96e9556321701bd16474f27c8f70013063bc76b22f9df82beb447c1e71784ef",
+    "prediction": "a man in a red suit dancing with a lady."
+  },
+  {
+    "index": 698,
+    "pair_sha256": "e53da672f3ee035f50aab4a2596507da2aa5c07ad0eb89667e1c8d22e55e9513",
+    "prediction": "two people looking at the light of a city at night."
+  },
+  {
+    "index": 699,
+    "pair_sha256": "f73ee773b2e63f7eefb82c371e0fed17991968681323ed4821925dd2d1a7432e",
+    "prediction": "two motocross riders in protective gear, one is jumping down a jump while the other looks down on his motorcycle."
+  },
+  {
+    "index": 700,
+    "pair_sha256": "bf210e18df3e5cfe8e71e712048f2cee3eeafef27996fb9282a6093c2aa07b41",
+    "prediction": "several men in orange gather outside for a desty event."
+  },
+  {
+    "index": 701,
+    "pair_sha256": "6de2bad96de3e1069ec1eb284f66d1523963556c91ac55ef974dfc6f8d6786ae",
+    "prediction": "two young girls run on a sidewalk in front of a brick building with posts."
+  },
+  {
+    "index": 702,
+    "pair_sha256": "a87b457a9a131a8cf86a3ad56d4099b1f0be28522ae3cc6a0acb9cee9a2ffeaf",
+    "prediction": "two people are climbing up a steep mountain."
+  },
+  {
+    "index": 703,
+    "pair_sha256": "96e0e0d43f191ac70b014c25963112489af717f448fb3c7523388cd06ae069b2",
+    "prediction": "a child is laying on the floor next to a sports cart."
+  },
+  {
+    "index": 704,
+    "pair_sha256": "14079ff1ead7420f133546e02253ca143e203b2bcc3440fafe61b2ee9781ca4a",
+    "prediction": "a dog beds in a man and a woman."
+  },
+  {
+    "index": 705,
+    "pair_sha256": "e7bef35f0027030ff13af8e4f52492937dbe7ba08fc2fbdc7b51bd38e0ab9cfe",
+    "prediction": "many people at the market, various things looking."
+  },
+  {
+    "index": 706,
+    "pair_sha256": "40e7186a7a313f578eae8a6183567598a59e64a7dc0db54da3def096e9b3464e",
+    "prediction": "two young men play electric guitar on stage."
+  },
+  {
+    "index": 707,
+    "pair_sha256": "72c0745ddc160b1536b8f20a6228ff1d19c1e882129b27c98b80a3064a1010e8",
+    "prediction": "a tattooed man is pouring beer from a bottle of a young man in his mouth."
+  },
+  {
+    "index": 708,
+    "pair_sha256": "11d40508a3ad8366c0ffeb26a2310247cd7e4ea12e309166a204a000f823bdb0",
+    "prediction": "two people stand outside next to inflatable toys and bins."
+  },
+  {
+    "index": 709,
+    "pair_sha256": "8c12fa28a4f3b727ffb23c311b1ff2b4787e6b71e551e61a031e4169a17b2ac7",
+    "prediction": "four people are riding bikes on a bike path next to a busy street."
+  },
+  {
+    "index": 710,
+    "pair_sha256": "f488d8a277fb78fe3703655f35770460eca01fe919f1e6271deebae6dd3dc58a",
+    "prediction": "woman with glasses in a pink shirt."
+  },
+  {
+    "index": 711,
+    "pair_sha256": "f22ef06582f1bde7567d7dcf6249ac053216bc3b6a49f41154b6fe7bf0dd431d",
+    "prediction": "a woman in a red shirt raises her arm towards a crowd around her side."
+  },
+  {
+    "index": 712,
+    "pair_sha256": "26df8bc195cc6d3b88d2876be3a9a844342a92f84d787607f1348798bfdee062",
+    "prediction": "a boy in white shorts jumps into a lake or river."
+  },
+  {
+    "index": 713,
+    "pair_sha256": "4fcb65be54fb0e94b36a1abff45c8486e8cefe1fd8472c4f865516a62ee0da0b",
+    "prediction": "a little girl looks through a telescope on the beach."
+  },
+  {
+    "index": 714,
+    "pair_sha256": "bc48f6bc45544cfaec7f94b961972abed198d119464b3bfe53031c77c19449aa",
+    "prediction": "several construction workers in orange safety vests digging in the ground."
+  },
+  {
+    "index": 715,
+    "pair_sha256": "89aebf765cd64e908ce94e582adbfa84b625c949078cc49e85eb21b8f6df2b07",
+    "prediction": "a person wearing a hood is standing in front of a run-down building."
+  },
+  {
+    "index": 716,
+    "pair_sha256": "40f0b2ba1743505fa40b9ab56e2b319268113510ddac2ae3080b825f04f743c0",
+    "prediction": "construction workers are putting painting a cordcade."
+  },
+  {
+    "index": 717,
+    "pair_sha256": "3d5bd0e44cfe9e4f3ea80929af590bd18b9b8204896a17822c3fd1bfabd34aab",
+    "prediction": "a man on a race horse with other men on horses behind him."
+  },
+  {
+    "index": 718,
+    "pair_sha256": "092305ddf430bdda93a296f1894e35a85396df11787125a090ea63ea2983cd58",
+    "prediction": "an african american man is walking down the street."
+  },
+  {
+    "index": 719,
+    "pair_sha256": "b6ffd68bda064d300fc4c11f6a2c92683bcfd308d4d2c84c1c221a96660b8d08",
+    "prediction": "two nursles posing for a picture."
+  },
+  {
+    "index": 720,
+    "pair_sha256": "de35ad29f2f2599a56c63feda4b911401f12eb1f02ddde04e92a2e7dd8615cb5",
+    "prediction": "a woman with neon earphones is writing in a block."
+  },
+  {
+    "index": 721,
+    "pair_sha256": "57f22adf5929c7c65f3856e38be9901b4bbdc4594cb2a360b3f934cc6e287fe0",
+    "prediction": "a woman in a green patterned shirt is talking on a cellphone."
+  },
+  {
+    "index": 722,
+    "pair_sha256": "85dfee6fa1dd170b9e31960f9c38aa24f9bc0525651f8a3c2568a1fae4b4e1d9",
+    "prediction": "a young african child is carrying a younger child on his back."
+  },
+  {
+    "index": 723,
+    "pair_sha256": "751a6a4297e1ad91b762998e088fbd839db3db63fd52a4e2858eb71a933fe2fe",
+    "prediction": "a group of people sitting on chairs."
+  },
+  {
+    "index": 724,
+    "pair_sha256": "b29f7c1af53162b78b58fb45d8616c94af243efb982b312670f9cd1333ab8b11",
+    "prediction": "a man wearing a headscarf stands in the street in front of his clothes."
+  },
+  {
+    "index": 725,
+    "pair_sha256": "f7c9f5fc67bafa31e4bbb75129a9800acff60f6c00b310c32cb3b54aae309331",
+    "prediction": "an individual oriental in a red shirt and black pants squatting over a purse on the concrete."
+  },
+  {
+    "index": 726,
+    "pair_sha256": "1e63012b6b9c5bb819051bf56d437a0416624a112c1b1b4ce0dbf2cbb8beeff0",
+    "prediction": "a black and brown dog with a ball."
+  },
+  {
+    "index": 727,
+    "pair_sha256": "fcd6f244b317cf0e267d5c5e880e4296bf19e90351adbcb23643f2f950f1d2b5",
+    "prediction": "a man in a black vest holding a model airplane."
+  },
+  {
+    "index": 728,
+    "pair_sha256": "d8e829001c86a44589b9ba54d1c53782995304eaa4579e175b186af69f92db23",
+    "prediction": "a man in a field with a plane in it."
+  },
+  {
+    "index": 729,
+    "pair_sha256": "39f2391ba9b23fec6d84a42cbb81c10e13b7a294fc9de39e30f11d14b6ee1257",
+    "prediction": "a man in a suit and tie with a bag of the other is waiting for other wait in the london subway."
+  },
+  {
+    "index": 730,
+    "pair_sha256": "b5f0df9764770b7223d53fc21df5b3694f543b0ec3561e1d12a44101fd608538",
+    "prediction": "a child is walking on the sidewalk carrying a couple of american flags."
+  },
+  {
+    "index": 731,
+    "pair_sha256": "8ef5609d7b8ee807420b3356e2f27b6817e858047b31c1785cf9697d9c4cc82d",
+    "prediction": "a black dog is running with a toy in its mouth on green grass."
+  },
+  {
+    "index": 732,
+    "pair_sha256": "425b59abb532673835f52b544b8d29287584f36ae6bc8d94134bc5010f87a81f",
+    "prediction": "an oriental races waiting for the sad of a canvan."
+  },
+  {
+    "index": 733,
+    "pair_sha256": "58cd2d90c81b3a63fd7d73a65718d96fb0ce9bbcbe09c454dc1fc80af59cb630",
+    "prediction": "a dog spins to run on the grass around a flying ball."
+  },
+  {
+    "index": 734,
+    "pair_sha256": "650891b8643629bb36492094777d8e2e24220a21f4ebe7ea3bb23525be22ccec",
+    "prediction": "a group of students sitting and listening to the homist."
+  },
+  {
+    "index": 735,
+    "pair_sha256": "dfba996212b60a2733f9bb58e03541a623f394972f64697e72d0ed065171e80a",
+    "prediction": "people riding down the street at night."
+  },
+  {
+    "index": 736,
+    "pair_sha256": "8da06a74c6a15978454c618649c66b48e503e533a8900901dd2e95e840d02667",
+    "prediction": "a large, gray seats and a guy on the bike."
+  },
+  {
+    "index": 737,
+    "pair_sha256": "79bcae7f2237d4fed9ef47eb6dcdf89091d07fa0e6bb451641cd7183d5facb30",
+    "prediction": "a man in an orange shirt and a blond boy riding with other people in a \"gopman\"."
+  },
+  {
+    "index": 738,
+    "pair_sha256": "c67a423ea38a4e979156dd3a423d86611383d9331d604f7cb06616c21596a552",
+    "prediction": "a young man and women near a large metal sculpture."
+  },
+  {
+    "index": 739,
+    "pair_sha256": "6a6112534971a20c60c8209310403c963c9a1f7637b08ce2d4cea1e8decab09f",
+    "prediction": "a boat with red, white, and blue seats doors on a pier."
+  },
+  {
+    "index": 740,
+    "pair_sha256": "d07be4b0f1728ae1f091b118cf47f4fc99cd08b67d8e1f46bee39fe8f8ba166f",
+    "prediction": "a man in a black hat is taking a picture on a busy street."
+  },
+  {
+    "index": 741,
+    "pair_sha256": "f4614aa29a5abb5f23956bf3a68dd4306ad112990b6b8b60c24665e96acbaaac",
+    "prediction": "a man is standing on a busy street looking at naked head in nagy head."
+  },
+  {
+    "index": 742,
+    "pair_sha256": "20b731fc064919b9e9a8745d57eaf92198a072b9e00ed4ec8d2965ea800fc301",
+    "prediction": "a woman in black is carrying a little girl in a yellow dress on her shoulders."
+  },
+  {
+    "index": 743,
+    "pair_sha256": "e81740ef7975df5b75ca8d279e67b4f7376abaed5facada8ffc8c4037a2ad801",
+    "prediction": "a group of people building instruments on the street."
+  },
+  {
+    "index": 744,
+    "pair_sha256": "83764a4528ee0af70cd35dd17adc13afc37d8246b360020f04e2bc3bdb68d29c",
+    "prediction": "one off of a val-uped man is helping another that has fallen."
+  },
+  {
+    "index": 745,
+    "pair_sha256": "ea7e2f649730e7ec4793c4f35a877a7a9d9bd9796c80018f3d9855c6b153af72",
+    "prediction": "three people are walking up a mountain show, one is looking at the camera."
+  },
+  {
+    "index": 746,
+    "pair_sha256": "418ed99946633ca2006dcdc58a6d8816d3aab2c124c48005a900d723de8543e8",
+    "prediction": "several asian men dressed in black are in some sort of station."
+  },
+  {
+    "index": 747,
+    "pair_sha256": "ea2d0b4249b09b387fe97274981d3239074d4c01f9b2f85ceaea62d742ee3d45",
+    "prediction": "a woman in a red skirt is walking on the street with graffiti in the background."
+  },
+  {
+    "index": 748,
+    "pair_sha256": "f6a4f8d1a32f74899be2f3de577a25366b8837090c45c192501b0407e1f7b244",
+    "prediction": "a rhy sports sports band in a blue and pink outfit performing a move with the band."
+  },
+  {
+    "index": 749,
+    "pair_sha256": "1c77dd7133bd915ad33e28d57e1908ef1e16e24955d8d57b2b7dcc46bedf0508",
+    "prediction": "people in a fountain, a woman in a white dress sitting on the edge of the edge and looks on."
+  },
+  {
+    "index": 750,
+    "pair_sha256": "90fba3f9eba030e11113b1825e139b63747dcd74333a2d984fcb51a1a0cdbc9d",
+    "prediction": "a man sits on a bench under a large tree."
+  },
+  {
+    "index": 751,
+    "pair_sha256": "39ef239645216a430d03407edfb6598a488bf3bc9b428e4413ba849606178ac4",
+    "prediction": "three men in red and white striped shirts, white pants, and white hats with black hats holding flags."
+  },
+  {
+    "index": 752,
+    "pair_sha256": "a9ea794dd918b88212560fa0cdf0116b16de541ff235fb00cff4fc77bb7382bd",
+    "prediction": "people are admiring a art."
+  },
+  {
+    "index": 753,
+    "pair_sha256": "80ba80e922a603d4b0bc92288a34560da2e6e1bdafaac504d99ca36cd536be45",
+    "prediction": "a store asian asian shopping mall with paper cras and shops."
+  },
+  {
+    "index": 754,
+    "pair_sha256": "4a1862a02a8b091147060f6cc522ce0f09ee33b253266e3885a4c93199c351fb",
+    "prediction": "these people are climbing the steps down the mountain."
+  },
+  {
+    "index": 755,
+    "pair_sha256": "c07b6957cda79f0e292fc9ed4273778716eb1ffa53931bbb024067c72aa58a9b",
+    "prediction": "a small child in blue watches some trees in the distance."
+  },
+  {
+    "index": 756,
+    "pair_sha256": "617d2f3a62bccc5e7784e4e40c36eb64bd0eeceb9bb54224cce23984e900078d",
+    "prediction": "people watching a child toy at a store."
+  },
+  {
+    "index": 757,
+    "pair_sha256": "9eeca0fda8de382e8c2ce1723de19650f9090c83c09acddaa23926246f9c91bd",
+    "prediction": "a man in a hat is playing the drums on the street."
+  },
+  {
+    "index": 758,
+    "pair_sha256": "dbfa295d4e13be15fdb38aa484e3528e6aa90969a9ab29500d7d7733c6b1e42a",
+    "prediction": "a young boy standing with three girls."
+  },
+  {
+    "index": 759,
+    "pair_sha256": "29e40da9fec44ab2375f186524cf081bd1cb83a7969cafd8ef788ebe6de14a11",
+    "prediction": "a smiling man with a backpack is stretching in front of a boy with glasses in the air."
+  },
+  {
+    "index": 760,
+    "pair_sha256": "c14f285af6b6580395543424b4b1d887dcb27f453adb06cbf918ac74c7a62d76",
+    "prediction": "four men are outside looking down from the green bridge at the same area."
+  },
+  {
+    "index": 761,
+    "pair_sha256": "3b5fd1ae068b9df200498be76562f66e87e0d65ed8dae91659a0d3a3bae87c40",
+    "prediction": "a woman relaxing in front of people enjoying the blue water on a towel."
+  },
+  {
+    "index": 762,
+    "pair_sha256": "4faf244ef40244167c137ce643345e39d52aa141d7eb68cfa54ab5b55fcaeae3",
+    "prediction": "a farmeralian in a downtralian in a puppy sides a puppy."
+  },
+  {
+    "index": 763,
+    "pair_sha256": "e47f86ef7eab16647e3a74f69e51340bd438b0304f63fb424f89f36bd67e5d1c",
+    "prediction": "a crowny vendor and brows are getting ready in the middle of the city."
+  },
+  {
+    "index": 764,
+    "pair_sha256": "4daa2dd331c745c42d0ef7fd427db221c270c311f1bea317ea1a80ba5e8d062a",
+    "prediction": "the african american man is protesting against the seemet of seasx."
+  },
+  {
+    "index": 765,
+    "pair_sha256": "9ea7dec6ac9a7e605006a40232b870c8aedec72b0ff73edc9687bc9c56ca736a",
+    "prediction": "a police officer is sitting on the motorcycle waiting for the to green jumping on green jumping."
+  },
+  {
+    "index": 766,
+    "pair_sha256": "8b39c08c5462308d770f38c97bcf4ec2c4d286caf09f1fb82ea7b42744518080",
+    "prediction": "a group of men sitting at a table."
+  },
+  {
+    "index": 767,
+    "pair_sha256": "4122120b59003009d70d52ff9663da0b5ea9ea0bf69fd2bf212e0bc5988cb30f",
+    "prediction": "group of high extreusies including some older people to take drinks in a park."
+  },
+  {
+    "index": 768,
+    "pair_sha256": "962d1cbab1627867e536a1ecd096951e0f479f5648c18761a0971e06a5f9fbf6",
+    "prediction": "woman talking on a sunny day with friends and a dog in the outdoors."
+  },
+  {
+    "index": 769,
+    "pair_sha256": "5476f68c85b7e1e78914a8f3599f181907211febae70035c0609d7d3bc9fadd5",
+    "prediction": "a young man in a black and white shirt and white headbands."
+  },
+  {
+    "index": 770,
+    "pair_sha256": "0f94b79c6a7c908168b440c88f61c216852744c2586be9996179b091e728981c",
+    "prediction": "two people riding motorcycles together with many other motorcycles."
+  },
+  {
+    "index": 771,
+    "pair_sha256": "1ee816c23e18f4b2a19ccc9f2f589b0d551a5e11aad34373721463340e704cc9",
+    "prediction": "two women in military uniforms are standing with other soldiers in mation."
+  },
+  {
+    "index": 772,
+    "pair_sha256": "f1cd48298dbebdaf716578169ed04dc051c24b410e528eb14cd85682a775fc5a",
+    "prediction": "three girls smiling for a picture."
+  },
+  {
+    "index": 773,
+    "pair_sha256": "2d26c86045d9ef2cbdb238fd69f075b2f1396f411a0cf4339e01d04b4a8caf4e",
+    "prediction": "the lady with the black dished glasses and a yellow tank jacket is looking at the top of the brown bench while sitting on the brown bench."
+  },
+  {
+    "index": 774,
+    "pair_sha256": "a29c0d5588c35c7490eba59690de0ecc2a2371879fb2428d3ee0920a4adec049",
+    "prediction": "a red-haired young man drinks from a fountain, as a woman comes."
+  },
+  {
+    "index": 775,
+    "pair_sha256": "3f3782ac5200538ab1e2f1ad19f8c30e89794bde8baff24a4d78421553e68a72",
+    "prediction": "two men and a woman walking down a city street."
+  },
+  {
+    "index": 776,
+    "pair_sha256": "858c942f49c0b906841c69b4e629fa71b2e4b800c4f16430aa35f21e0f53039e",
+    "prediction": "a middle-aged man with red-hair and glasses holds an infant."
+  },
+  {
+    "index": 777,
+    "pair_sha256": "a1d377628665c969a25432be3ab08627d57fd41d0533cdbf73a6f48702ccf477",
+    "prediction": "a little boy in a red hat rides a horse."
+  },
+  {
+    "index": 778,
+    "pair_sha256": "f93d168a37d82f5427bcf46a506a04d7ead6be1f594b84b411d03226067501f1",
+    "prediction": "two boys are playing on the sidewalk."
+  },
+  {
+    "index": 779,
+    "pair_sha256": "bfd03bd456b6cb2a29babe560f333119e64295609db62ac611b280157c700314",
+    "prediction": "a little girl in a black bathing suit holding a shovel on the beach."
+  },
+  {
+    "index": 780,
+    "pair_sha256": "fdb90182d5a67c25a7f40648cf846632ec2dc28d7af686576b379f95342c5286",
+    "prediction": "old man in a hat and coat sleeps on couch."
+  },
+  {
+    "index": 781,
+    "pair_sha256": "320b0e964722029e9dfc7d5c5f569c13eb1871f7becf0711fd4c04013694f912",
+    "prediction": "two boys in winter clothes are looking up and waving with their arms."
+  },
+  {
+    "index": 782,
+    "pair_sha256": "ce388c7e374e0fc3e70f3e15b6d7504f6d54b94b7b736d6b43725d1113e65e00",
+    "prediction": "a young couple sits on the sidewalk and relaxing."
+  },
+  {
+    "index": 783,
+    "pair_sha256": "dc8543c10381c761e34729eae7f885cc5fb8aaa160e6c29e4d3299f854fa4c21",
+    "prediction": "a teenager in a shirt and tie kneels and making a peace sign."
+  },
+  {
+    "index": 784,
+    "pair_sha256": "8a134f05dea8f94e1963ef201585eaf90085f2d4453b145773a80fcab1403624",
+    "prediction": "three people sit at a table in front of the bars conventure taron."
+  },
+  {
+    "index": 785,
+    "pair_sha256": "0a744d3537f14b1a7cb7a7c608f9b87807b21537c845534c3e5340a32423d0ee",
+    "prediction": "a boy in a black shirt and red shirt hanging upside down while other people watch."
+  },
+  {
+    "index": 786,
+    "pair_sha256": "13cb4730b71f13e8d634d67714b41fccb8ecb98ad58ff044c405fcefa355efb5",
+    "prediction": "a man walks in front of a colorful wall."
+  },
+  {
+    "index": 787,
+    "pair_sha256": "5d7856d4bde0c65989e231dcd0526ea97f75264086ed8fc600625c94da2bed46",
+    "prediction": "a young man walking with a painted young man looking at three girls, who are past to be they are by."
+  },
+  {
+    "index": 788,
+    "pair_sha256": "78faf82459d2a88315b1134d618861feacf15b809ba143863d532ddc8e9afa72",
+    "prediction": "a man is cutting a palm tree back in a garden-like cafe."
+  },
+  {
+    "index": 789,
+    "pair_sha256": "02a4e66822d8ff31e1ad369ae812691d72ae7a017341cf451efb5a77984c37fc",
+    "prediction": "five people, one in a pink shirt and brown skirt, walking up stairs."
+  },
+  {
+    "index": 790,
+    "pair_sha256": "53938149d024036dfa6d1404a31ed1512f2af244573df0d8a8db5fcfdf39fb83",
+    "prediction": "a group of people at an outdoor fruit market."
+  },
+  {
+    "index": 791,
+    "pair_sha256": "35913b06e77cb628b5cbc280fa793a90d94053379d0faa485494e731cff6437c",
+    "prediction": "two boys eating their mcdonald's outside surrounded by many other people."
+  },
+  {
+    "index": 792,
+    "pair_sha256": "ff4079698eac3a57c6bfceb475aa55b28633bef11d2f2b443107599de87b0a29",
+    "prediction": "a woman in a denim jacket walks on a sidewalk."
+  },
+  {
+    "index": 793,
+    "pair_sha256": "1dbe2968ae9f1109eee8a5b149a8fc35b277d53ad9e75d402a1db83c439f9a89",
+    "prediction": "a man rides a unicycle with four passengers in front of it and a third man sitting behind."
+  },
+  {
+    "index": 794,
+    "pair_sha256": "c6069d4aea6c7bc85f968fe3f0ad3bdf78588d63abf66513bb2598ab409ff8e0",
+    "prediction": "a man in a smard green shirt is reading a newspaper."
+  },
+  {
+    "index": 795,
+    "pair_sha256": "f19f9587e7b176252eac6c5a1f5668ad51e38bcdeeb080ed7794635b8df0354d",
+    "prediction": "a boy in a sliding truck is holding a book."
+  },
+  {
+    "index": 796,
+    "pair_sha256": "5988745f314a5c700a2fcea31c095a4c08d3ab07ba2dfa68bf647a1e9f84a3d1",
+    "prediction": "two children are sitting next to each other and eating candy."
+  },
+  {
+    "index": 797,
+    "pair_sha256": "b41d7a033bf91fd91a83e1775b181cc97d1a4538b76333106ed7b41ab74694ad",
+    "prediction": "a bicyclist is on the street all all wearing helmets."
+  },
+  {
+    "index": 798,
+    "pair_sha256": "be6112923dce5c0fd346d264f32df52d176ac0e4acd46551edb734104c2168ea",
+    "prediction": "people are wearing their clothes, all on a bike."
+  },
+  {
+    "index": 799,
+    "pair_sha256": "e3efa45bcfd12e0ea6a7f417d67fe37c73c6f511516f07720ba234abeed4e3bf",
+    "prediction": "a man sits on a platform with wheels and is being pulled by a donkey."
+  },
+  {
+    "index": 800,
+    "pair_sha256": "4d971bc17bd01d5ec1ebe29545b37c5bd63fb363d8c566b594fd6bfa2fa00ecd",
+    "prediction": "a man riding a bicycle through a doorway of arch."
+  },
+  {
+    "index": 801,
+    "pair_sha256": "658b04c434dbe2e7deccfe03f5dc263ee1cdc7412c234fc2982a072e8476c11a",
+    "prediction": "a young man dressed in a colorful man with her brautes sitting and smokes a cigarette."
+  },
+  {
+    "index": 802,
+    "pair_sha256": "9922dfe8c79c4c0bccd8a5666217a25db9e3a7c4e445bfc7ac5f554cfc00cca0",
+    "prediction": "two men in suits under an umbrella in front of a graffiti."
+  },
+  {
+    "index": 803,
+    "pair_sha256": "4acf7826e47cf596de485103ec1c913c6e0db8a404304ed7a8c489c99115ea91",
+    "prediction": "a thin man wearing a dirty white shirt and riding a bicycle on the street."
+  },
+  {
+    "index": 804,
+    "pair_sha256": "ea8ea9a20913c513e4785985b48c389613caa7e3719ac9db33d0e5e833ec0a44",
+    "prediction": "a man trying to catch a young boy's rope from a horse."
+  },
+  {
+    "index": 805,
+    "pair_sha256": "6ffdae7ca0b19df3d26c00f5863bdceb373399337ac9610377bbbc30463ed3a6",
+    "prediction": "a cowboy is attempting to catch a calf from a horse from a calf."
+  },
+  {
+    "index": 806,
+    "pair_sha256": "eb55897ca20ff0760a41d4ef3295fe7b3acf1b4b548660d30b26871e61b07b60",
+    "prediction": "two bicyclists wearing helmets are riding past a couple of waterfront."
+  },
+  {
+    "index": 807,
+    "pair_sha256": "cee584a51abe3da1760a4339bfe9703635c4259145c3aac17495aceea4f1a272",
+    "prediction": "a man is bending over to the side while pulling something from a bag."
+  },
+  {
+    "index": 808,
+    "pair_sha256": "0dd74fca5e43f0c4c1be68271d043c8ebe307e584a5ab2a378c90f012e345d6c",
+    "prediction": "a man is driving a motorized cart to look at the park."
+  },
+  {
+    "index": 809,
+    "pair_sha256": "283e32bdfbbd80ef6422b6d4e60ea6a2e9f828f2e14366e601faa87dbfbd4cbe",
+    "prediction": "a tattooed person is looking at a photo on a digital camera or cellphone."
+  },
+  {
+    "index": 810,
+    "pair_sha256": "31d11b66482e6ce7b489b5c7af3705ca7ad2f2680995cbf1be9607c5bdff004f",
+    "prediction": "a man in a black shirt and jeans stands on the sidewalk looking at the camera."
+  },
+  {
+    "index": 811,
+    "pair_sha256": "5bf835b3b5d3ff2233bc96a9d19f0649e655efa64fe7a6d291fc4c9b0421ea3b",
+    "prediction": "a boy and girl are standing together on the sidewalk watching an object."
+  },
+  {
+    "index": 812,
+    "pair_sha256": "f570574ab9ec191874e46982c156c063d482a6d7df44023bed9ff031eccd74b1",
+    "prediction": "a group of people in blue civities and one in a skirt and black shirt."
+  },
+  {
+    "index": 813,
+    "pair_sha256": "da07104a63c441b0e6fbb21c92ab438874273a661b4a6ff974d04d8b51ee9d5e",
+    "prediction": "a woman and a dog sit on a white bench near a beach."
+  },
+  {
+    "index": 814,
+    "pair_sha256": "0553d0b43e10a24bd448f85eab0fed4853373ce88a2fdf10c1aa59503dc1b9b3",
+    "prediction": "two women are walking on the dirt in front of a building."
+  },
+  {
+    "index": 815,
+    "pair_sha256": "b40f666f78f8c96c53c64889c1495e23eda09462963306db3af4fcc0b4c3e3e3",
+    "prediction": "a group of men and a child in white shorts are standing on the street."
+  },
+  {
+    "index": 816,
+    "pair_sha256": "ad436447818666a3a7b2e1f07b3150391c7053cbde18bbaac5311c94eb5202a2",
+    "prediction": "a woman in all black is carrying a black bag on the sidewalk."
+  },
+  {
+    "index": 817,
+    "pair_sha256": "b4e00725c6ee2f421d7e736f7fe1c35fa0cf8347744f4238e91e630d15e9df72",
+    "prediction": "group of men sitting at a table talking."
+  },
+  {
+    "index": 818,
+    "pair_sha256": "c6f1c46e1d4cac3240bfca95a8f5b94ac2a8f39416e6461fa17236caf442e7b1",
+    "prediction": "a mural is on a building."
+  },
+  {
+    "index": 819,
+    "pair_sha256": "b7ced9986ffef41a524837800b927ac304465cd0b82cd3abc3a65ff62e05e794",
+    "prediction": "an asian man wearing gloves is working on a conven stand."
+  },
+  {
+    "index": 820,
+    "pair_sha256": "773c9947202f1627bdbf278d3b8a7534bda9d3dea5d83a022ab65edce601bc4d",
+    "prediction": "woman sitting at a table working on her laptop."
+  },
+  {
+    "index": 821,
+    "pair_sha256": "cd278e607570a99914448fc2ad9a166e52eac8efa72c460f0a8d43be446a98b4",
+    "prediction": "a person looks at computer on a table with a phone and a box."
+  },
+  {
+    "index": 822,
+    "pair_sha256": "49876fc52b643335faa9309e4803ec080274261182b0c7dbb3c0eafd163a630e",
+    "prediction": "a man sitting in a chair watching people walk by."
+  },
+  {
+    "index": 823,
+    "pair_sha256": "f15eeb13357242877eba38936feab42e653533e113288e6d7ca29c79f0e14eb3",
+    "prediction": "two people wearing hats are standing in a field with their legs all all."
+  },
+  {
+    "index": 824,
+    "pair_sha256": "0ebab8f0a70e2531468d1496f40f7fec15a1a64d8612d00243c31db336c7ee58",
+    "prediction": "someone is jumping a tower in barona."
+  },
+  {
+    "index": 825,
+    "pair_sha256": "27f4b9a03f657971bc9a76b82c1b9e80e9bc70aca2e87910704dd6b6c01d5658",
+    "prediction": "a man in boots and a cowboy hat sits on a bucking horse while onlookers sit on the bleachers."
+  },
+  {
+    "index": 826,
+    "pair_sha256": "bf9454c1548557a0064cc3a884bd8148268b9159aa108f56704771ec8ee987a5",
+    "prediction": "two young girls are sitting on the street eating corn."
+  },
+  {
+    "index": 827,
+    "pair_sha256": "6c8076109ec4384dadccf3f374e5276bf8f9ce95da1e3ac11e2dcfc4868eefe5",
+    "prediction": "three children in football uniforms are playing each other, one of the teams are playing football on a football field while another player stands in the background."
+  },
+  {
+    "index": 828,
+    "pair_sha256": "fbc0d533ad83cdc69de685483c88587dd5762a7ed6ec057c781a79ee47390ca0",
+    "prediction": "a young child with dirty face is being held by an old woman."
+  },
+  {
+    "index": 829,
+    "pair_sha256": "69a7d66376b949eff371c6671df5c2fd089fb5dff68654c00911a3fa01df25fc",
+    "prediction": "a man with glasses looks at the camera while another man in a blue shirt is focused on something."
+  },
+  {
+    "index": 830,
+    "pair_sha256": "83c0839c1912d1695d93f5bd541b101058d07be55bcb1616c3e75116527305e9",
+    "prediction": "two people are sitting under a tree with green vegetables."
+  },
+  {
+    "index": 831,
+    "pair_sha256": "8209cf27c7d996013ef56eb9a20eb559f14195d6e758a7676b8ba7f72b244707",
+    "prediction": "a young boy in a blue cap looks through a telescope while another boy watches."
+  },
+  {
+    "index": 832,
+    "pair_sha256": "84fa0c604e3a9c2412b1abb04075fe19b95589607c5ea2f6fc7ca153acce9b96",
+    "prediction": "3 men cooking in a small kitchen."
+  },
+  {
+    "index": 833,
+    "pair_sha256": "432fdf86f68a0dd3aad264419e4d097a783634948c4e1282f32b3e89710acfbb",
+    "prediction": "a young girl in a gray snowsuit is skiing on a snowy mountain."
+  },
+  {
+    "index": 834,
+    "pair_sha256": "eec6eeb8aa3aae908276e4cbc0a9dd7795c7d388036ee816b9a4cbfcf8dfa692",
+    "prediction": "a group of village dancers gather around a dance."
+  },
+  {
+    "index": 835,
+    "pair_sha256": "8848ccaad5f3d5e780ce310a57520d1ddccd0a041938f97fd8b620caa5bb62e6",
+    "prediction": "a man and a woman are sorting laundry with lainx gloves."
+  },
+  {
+    "index": 836,
+    "pair_sha256": "7b2a236af8783b1912883e04f97d405873d9bf374d948f13190a5c385c290013",
+    "prediction": "a young girl is sitting on a wooden chair."
+  },
+  {
+    "index": 837,
+    "pair_sha256": "e3f053d7c0e14bdb1613bb9dc69345144fec7d5ecaa31f1cacc6aa9422f4dd11",
+    "prediction": "two workers are welding a fence's line of a couple in a busy area in front of a city."
+  },
+  {
+    "index": 838,
+    "pair_sha256": "0a69630c73fccdb56b648abe2ed616856c73f39ddc79f3aa79dc3bea4318b1d2",
+    "prediction": "a young man with long hair is skateboarding on the railing on a cloudy day."
+  },
+  {
+    "index": 839,
+    "pair_sha256": "403587facac0d5e40157841e20b77732745084995d5610cf3a0b35750be0f875",
+    "prediction": "two men shovels the snow overlooking the snow and mindi."
+  },
+  {
+    "index": 840,
+    "pair_sha256": "2ae7fc93d80b51cda94757dcd0e4cfc2ca7ebc21128cd7c7d8bdf5ea20ff789d",
+    "prediction": "a guy in a white shirt is playing a white guitar."
+  },
+  {
+    "index": 841,
+    "pair_sha256": "1be08b279d6b2fc6899f1e2fe8438bbb600babcc33599bc1577cc7354c39a211",
+    "prediction": "a young girl showing his friend to her friend, who is using a road-cake."
+  },
+  {
+    "index": 842,
+    "pair_sha256": "849c397807df1d84e47c57c57acab9d3db2dd726619345f8944143152889ad71",
+    "prediction": "a young boy jumps off a dock into a lake."
+  },
+  {
+    "index": 843,
+    "pair_sha256": "b5a2516f0dfc18b7aa2be440a8e6c7545573bdb56d2ee29d688b2618a33db6d9",
+    "prediction": "a very unhappy looking lady with a green mask in the handva."
+  },
+  {
+    "index": 844,
+    "pair_sha256": "740a4f3d29fee0c47fb18769e6c84f2a4809bf252dd41b895630aee260b1b3d9",
+    "prediction": "a man wearing an orange jacket and blue hat is climbing a snowy mountain."
+  },
+  {
+    "index": 845,
+    "pair_sha256": "6b2dc2d83122618ba17f4eee82f251e7521348d00c56b35f1209a7311f7de33f",
+    "prediction": "a young girl with blond-hair is playing in a mud puddle."
+  },
+  {
+    "index": 846,
+    "pair_sha256": "04c7fe245fdfe996ebe563cab66e156acfe2d4af9c9d2e2c91576cc4d82ba26e",
+    "prediction": "a child rides a bicycle through an alley with a graffiti."
+  },
+  {
+    "index": 847,
+    "pair_sha256": "530552a3c782c6cbff4452419e0e37ff705b7e17a8cef364003d8cd10781eee1",
+    "prediction": "a female gymnast is being chess at an event."
+  },
+  {
+    "index": 848,
+    "pair_sha256": "9dfa414773c39d7192fc01ffcc075ed4547a5c8a4b7722edd7c3352245a0d416",
+    "prediction": "people walking down a street with a street vendor."
+  },
+  {
+    "index": 849,
+    "pair_sha256": "cd38b767e7aae008dc3f44188de5694f994f78590d0db825de9cdc30b05db298",
+    "prediction": "a man in traditional garb stands next to his donkey dressed in what is being held by."
+  },
+  {
+    "index": 850,
+    "pair_sha256": "c10df9182f2a5cbb38820a7f80e079c54d1767a3a54c77f342776f720cb7a39b",
+    "prediction": "two children are playing on a bicycle."
+  },
+  {
+    "index": 851,
+    "pair_sha256": "cb09f441c0dd52bac2dccb1a6b347d3fbb530ead434b06569ffc76ecdf5e69c9",
+    "prediction": "two men from opposite teams playing soccer on a soccer field."
+  },
+  {
+    "index": 852,
+    "pair_sha256": "099a08a2dbb6b55d6781a411dd12121e1f78dc1c26e048947f0be8e4f1727f2e",
+    "prediction": "a man is jumping in the air posing for photographers that are lying on the ground."
+  },
+  {
+    "index": 853,
+    "pair_sha256": "f1f147ca0a74bfd066c6582114684c562fb510727ad0a8d069a8ae7b12d1a3b5",
+    "prediction": "the girl is drinking out of a fountain."
+  },
+  {
+    "index": 854,
+    "pair_sha256": "ec5c9e88c7c9cf1d875e92f1b42fa03a240066dad88cb3bda376c74f31de35fd",
+    "prediction": "the tall greenranser is putting on his hiking in the air."
+  },
+  {
+    "index": 855,
+    "pair_sha256": "0a730789be70f84a9671a32dec2af7e76687a64fdfcbc17fc045e2f335c280ca",
+    "prediction": "a man in a lab coat is looking through a microscope."
+  },
+  {
+    "index": 856,
+    "pair_sha256": "b22834a50a6992e140ce1b5309dee84a5e0787ae9b5ad88c6a7eb2a0de75b324",
+    "prediction": "a blond girl is sleeping on a brown couch."
+  },
+  {
+    "index": 857,
+    "pair_sha256": "c4434298968523f79b31a00d73063b3028f566fc278308116f1d16fbb9457e42",
+    "prediction": "a man sweeps the sidewalk in front of a brick building."
+  },
+  {
+    "index": 858,
+    "pair_sha256": "6c4f52e399934f0930993aac94f615b54c5211a969b5d370f90aa38e0420320a",
+    "prediction": "three men cooking in a kitchen."
+  },
+  {
+    "index": 859,
+    "pair_sha256": "390e0982ef6111732c4637e0280cb9938fa863a72f3b641a66462a28bb6403ba",
+    "prediction": "a man smiles and poses for the photographer while standing outside a house."
+  },
+  {
+    "index": 860,
+    "pair_sha256": "2e000d8440c3d6780f6b6cf4a501265c3f21b52377e72c87ea69400ee758d030",
+    "prediction": "two girls in shorts hold hands at a pool."
+  },
+  {
+    "index": 861,
+    "pair_sha256": "b573d8ae688da836e8691938e1249cee852399b1dc3f1fe6aa9a42821ee57b53",
+    "prediction": "four asian children are sitting on a bench and barely smiling at the camera."
+  },
+  {
+    "index": 862,
+    "pair_sha256": "100fe839d61ad417031faf22ad690264fe711ed9644a522a873ffba8ea85172b",
+    "prediction": "children on bicycles in a light-like country."
+  },
+  {
+    "index": 863,
+    "pair_sha256": "030f0d273f43cf1346159bc9caf8fbbf59550eef8c2052b72dc9f31d6a286c61",
+    "prediction": "a young boy in a chef hat and apron is cutting doctor in a kitchen."
+  },
+  {
+    "index": 864,
+    "pair_sha256": "4c51c8345a023b6e4047618344a0994073c598b16656fbf07d84c95d43489e54",
+    "prediction": "a clown in a dowred school."
+  },
+  {
+    "index": 865,
+    "pair_sha256": "038568ef648bc3cf0c3122c9dbbd8271440ab762a76b8bd1b787b87b2c859807",
+    "prediction": "the shiper is smiling and holding the wheelie wheel of his wooden ship."
+  },
+  {
+    "index": 866,
+    "pair_sha256": "b7a18aeb718d00f7dabb51dc8ef3bc0b3dfc9aca37581da2c0469c5709a93202",
+    "prediction": "a yellow bulldozer is being dirted out of the trail."
+  },
+  {
+    "index": 867,
+    "pair_sha256": "1f5ad6f54eccf4ea6c9b51efbc7572880a708e8e2e4545457364b69a215eb0ec",
+    "prediction": "a woman in a red shirt is riding a white horse along the trees."
+  },
+  {
+    "index": 868,
+    "pair_sha256": "d59538bf1a7fbd936f4f4ccb06322fdee6cd2cef901a893f7c4cda57915d24c9",
+    "prediction": "a woman is sitting on a very stone in front of trees in the background, smiling at the camera."
+  },
+  {
+    "index": 869,
+    "pair_sha256": "9ce745dae8512d61376ec744914e2bff4171bad59788e7d9323db26426d3e358",
+    "prediction": "three men in colorful costumes wad and sparks and huged sunglasses on the street."
+  },
+  {
+    "index": 870,
+    "pair_sha256": "044a0135c9a86c0b9906d56bda7c28716a9f10e6e32f5d9cf37a5c4d8955e25f",
+    "prediction": "a girl is playing in a small pool."
+  },
+  {
+    "index": 871,
+    "pair_sha256": "ef4823c7a3a672645b859f6fed4fefd575393b045642c8d4cf414ab1422bfb4f",
+    "prediction": "two children, one boy in a yellow shirt and one girl in blue and white stripes swinging."
+  },
+  {
+    "index": 872,
+    "pair_sha256": "5382dc097c039e62095f8356666509ae0115a59c870665bf0388c4710fd83f4e",
+    "prediction": "a man throws a fishing net up into the bar."
+  },
+  {
+    "index": 873,
+    "pair_sha256": "7bd44d4ce81e6737458642fdfbf7b39f7a83bfe06404b05bddd0952b7ebd70eb",
+    "prediction": "a man in a gray shirt, blue jeans and neon safety vest is standing on a railroad track with a white building and a white building in the background."
+  },
+  {
+    "index": 874,
+    "pair_sha256": "981e227c93923916b0c8972b5ce0408dba96aa2aa318bda6e7576d704696de34",
+    "prediction": "two construction workers are putting up to parle."
+  },
+  {
+    "index": 875,
+    "pair_sha256": "276950dbed351b112f01fd0f4c7ff6ad64cbb3329fabbc5690c320175369d4b7",
+    "prediction": "a band of bands in blue, wearing blue, are on stage."
+  },
+  {
+    "index": 876,
+    "pair_sha256": "2befc0f025f938add54765f1167f0d4dcc41fe6c11e71f2f5d0f3bec5107d76c",
+    "prediction": "a shirtless man is singing into a microphone while playing the drums."
+  },
+  {
+    "index": 877,
+    "pair_sha256": "74cba522fd232494579ae43620742988caf961020294103c590c4777245196fa",
+    "prediction": "i ihaping a man who is about to put some sort of his shopping cart."
+  },
+  {
+    "index": 878,
+    "pair_sha256": "e41080823e1a05b920bc4aba158790ebdf63d938b872f4cecd01298e6ba77839",
+    "prediction": "the man with the walking stick is taking a walk."
+  },
+  {
+    "index": 879,
+    "pair_sha256": "a16c77ba3e90c0fb7e5b5e1feb715ae1fe3e4edb0312301b97bf1224bb869238",
+    "prediction": "a woman in a white sweater is practicing on a craft."
+  },
+  {
+    "index": 880,
+    "pair_sha256": "2f49829e86ec48e03f180df1d38c2e33aa57e860a61a457e998bc5186d24e801",
+    "prediction": "a girl wearing a mask rides a man's shoulders through a crowd of people."
+  },
+  {
+    "index": 881,
+    "pair_sha256": "937415a594df949092335b5a93027f6c9ee765b4b5bbc292c7dc6c2a7bc6478a",
+    "prediction": "two girls, one older and in black, the other younger and in white, are playing each other in the air in front of a cigitration."
+  },
+  {
+    "index": 882,
+    "pair_sha256": "32e6afc629bcf7822eb9a0519dbc8d69e2d285eb7f266e3b6b13a39eddb705c5",
+    "prediction": "several women are performing a dance in front of a building."
+  },
+  {
+    "index": 883,
+    "pair_sha256": "cdf991b5921d1b471d7e6e63673fb369e26707af00a70b9083f44b8894ec555b",
+    "prediction": "a bald man walking on a sidewalk talking on his cellphone."
+  },
+  {
+    "index": 884,
+    "pair_sha256": "26c0254cd4b786692ceb9a6fa2ceed10ba07805101af7759fa280dcc7b229947",
+    "prediction": "a woman plays with her fingers dolls while a young child walks by in a costume."
+  },
+  {
+    "index": 885,
+    "pair_sha256": "8af5747aa2c04705df05f132ac4a1f9dde26dc33b211d5bddd3be2c45f0b32fd",
+    "prediction": "a group of people watching young men playing with buckets of drums."
+  },
+  {
+    "index": 886,
+    "pair_sha256": "f26aeb565ed408233fe3b9adc7155a91d67a3bf59f166baca207789102fab8be",
+    "prediction": "a girl with a scusi and fissic gear rollerblading."
+  },
+  {
+    "index": 887,
+    "pair_sha256": "1c085eb1508babb3f6aff3019fb933afedc33c0b5227beae1bd3314e74ff68c9",
+    "prediction": "a small white car is standing on the railroad track, being feded by the train in the background."
+  },
+  {
+    "index": 888,
+    "pair_sha256": "836d1688047c8523c54437bee8eb38d3818509422bedda7ea81dca156368da65",
+    "prediction": "two rockers sing and play on a dark stage."
+  },
+  {
+    "index": 889,
+    "pair_sha256": "1acd6acd2038fde5d64c7a636e764916f0595af82ec86512ef9d5b88561eb19b",
+    "prediction": "a girl in a baseball cap, white t-shirt and blue shorts stands in a forest of forest."
+  },
+  {
+    "index": 890,
+    "pair_sha256": "9439d5b61e32e08bb8eba0e7a0e72c0727daccb4ccec1c74f846d21c841f0494",
+    "prediction": "two men playing guitar in front of a large audience."
+  },
+  {
+    "index": 891,
+    "pair_sha256": "bb046825a1032d0801404d27b71bb1192ce7a5adfec0bba0b63abb0cdbde06ea",
+    "prediction": "several people dancing in front of this giant house with their partner."
+  },
+  {
+    "index": 892,
+    "pair_sha256": "828b6951cda6aa74d96420accfafb7cd2687172100cd883614bb5e26f93a3c3a",
+    "prediction": "woman with dog selling their merchandise on the steps of the old building."
+  },
+  {
+    "index": 893,
+    "pair_sha256": "36bdc6242e6cd09a1c72cfa53449a99b0b832c797a261001ae7b96387ed5d6b4",
+    "prediction": "a woman is having a discussion with two professional workers in the background."
+  },
+  {
+    "index": 894,
+    "pair_sha256": "5b4ea2fc87dbc546ee74755e95fe3fa8936f2b72a94e304f6a2630d9112f2c4f",
+    "prediction": "a group of men in red and black jackets sit on motorcycles waiting."
+  },
+  {
+    "index": 895,
+    "pair_sha256": "c67b5343849d5c8f59d4ff814eae904164003421fdcbf76b343268e5117a49b7",
+    "prediction": "a guy in a white uniform with the number 3 on his back is playing soccer."
+  },
+  {
+    "index": 896,
+    "pair_sha256": "0c734ff8527bf2653e646ebcfe9b338691f9a709cb19b2edc2c8a162b1d1d94b",
+    "prediction": "a man is selling snacks at a sporting event."
+  },
+  {
+    "index": 897,
+    "pair_sha256": "6e1133fa99ef1e9facd657ebc40208d44176585ff48cfd14a3ddd1d09a295623",
+    "prediction": "two men from the green team of the other players in a rugby match, with the other player coming to finish the ball."
+  },
+  {
+    "index": 898,
+    "pair_sha256": "80afb6804bc751fa406539d1b3c8ecc1a1d46906605823fdeb8f197e2b74fa8d",
+    "prediction": "children are fighting for the ballw seat."
+  },
+  {
+    "index": 899,
+    "pair_sha256": "ba164b26cfe1a246aa1e4981742b49f314e0933ab2d115459dc2fa178e561634",
+    "prediction": "a person in blue is throwing a pinle into a bowling alley as a comer."
+  },
+  {
+    "index": 900,
+    "pair_sha256": "1c7fb524c64b791e26d6a73abf76d6f060f99b3472d97dfdd1bf9b2ca5bc033a",
+    "prediction": "several soccer players in a field at the concert."
+  },
+  {
+    "index": 901,
+    "pair_sha256": "feb81bd4f7dcf825eb88af7816c3291de0c79366f12059f2712bf428afa70301",
+    "prediction": "young man sitting on a skateboard, holding his cellphone and poses on the escalator."
+  },
+  {
+    "index": 902,
+    "pair_sha256": "befe0d1933bc31c3a7731b1a5c6c9b3a0029592194d461d30758d5024973cbd5",
+    "prediction": "a woman in blue is running a marathon."
+  },
+  {
+    "index": 903,
+    "pair_sha256": "7333c3946cfbc91b581cfd4dd1facda2b11d05fde1feebe846964fcafb8687a2",
+    "prediction": "this band is getting ready to perform in a church."
+  },
+  {
+    "index": 904,
+    "pair_sha256": "9250610d3a8e70dad82a5812b1e6f55fc01b6fe5cd5ebedd339b76d0eaebc427",
+    "prediction": "the un000s\" is stretching the arm towards a team of the flag on the texas side."
+  },
+  {
+    "index": 905,
+    "pair_sha256": "cb985b0f199d7a3b9cebdae771001186dbad91bac4da60f9cae8021a4de56bc5",
+    "prediction": "two male girls are on the ice and wiking the path in front of the stone while a small crowd watches."
+  },
+  {
+    "index": 906,
+    "pair_sha256": "f2af84c0bbfb04d630d09eb97200aeb651ecc4edf644fd66b0855da4cdfcfc4c",
+    "prediction": "men play soccer on a muddy field."
+  },
+  {
+    "index": 907,
+    "pair_sha256": "a42071e21100ec565457e1b2930cc30baa9bbd21b75b7e421c41d7db35758936",
+    "prediction": "a basketball player in white is crouching in the distance while a player in red is running."
+  },
+  {
+    "index": 908,
+    "pair_sha256": "0fcd38746928ea514a9fe2e72a2b2e5c16f46a7994140cd92e67f2dbcb3beedb",
+    "prediction": "people walking through a doorway of arch in an old looking city."
+  },
+  {
+    "index": 909,
+    "pair_sha256": "82c3a072d96d8b946032a3470544cf20ec9b13c1eb8f88b7da20a5985f6325db",
+    "prediction": "two race cars, one wearing red and the other blue, are riding each other on a track while several people watch."
+  },
+  {
+    "index": 910,
+    "pair_sha256": "b3ccb785c60e6a971775e23532a094253f2453e7af7bae936e4670d34cec4dac",
+    "prediction": "a football player in white is holding a football."
+  },
+  {
+    "index": 911,
+    "pair_sha256": "6cd35d2802f9e7857b636a043b8d5a5608c9c67aae2520a1ca4c0f838f8cebe5",
+    "prediction": "a very young boy looking forward while he looks at a small object."
+  },
+  {
+    "index": 912,
+    "pair_sha256": "3e229e65ca454a515fd8632f88d2a4679e81f51ce10993175e9c061cc833256a",
+    "prediction": "a woman and a child are walking down a street."
+  },
+  {
+    "index": 913,
+    "pair_sha256": "9d69ddac71e22dbfa3d545bf6aea5c629ce5093a710812e1a05bf8795bf8b9ec",
+    "prediction": "a hockey game is being played in front of many people."
+  },
+  {
+    "index": 914,
+    "pair_sha256": "fd2e82328660172ed50b9761907614168e317785f8cb9cf3bb5f2afcbb78f109",
+    "prediction": "three women jump on balls in the grass."
+  },
+  {
+    "index": 915,
+    "pair_sha256": "eaf72f7cf465a108e8314b43f79815a3be52b8177e51f9eaf46f35cb81433757",
+    "prediction": "an african boy in blue shorts, a black and red shirt and white sneakers is playing tennis."
+  },
+  {
+    "index": 916,
+    "pair_sha256": "853eceaafdc3050fbabc0c663b28d5163f4290f0a4a1eb4d2e39b82b1b740943",
+    "prediction": "a man and a woman in white shirts are hugging."
+  },
+  {
+    "index": 917,
+    "pair_sha256": "43cf65164822f7577dd47591f979e00577e4a50bdfd08967ff795118bfadfbfc",
+    "prediction": "a man with some sort of some sort talks to a family who is trying to smiling and friends."
+  },
+  {
+    "index": 918,
+    "pair_sha256": "64108a670ba752d21b328ed1b42015dc346f293e7ae8f4bb099947223d154bc9",
+    "prediction": "very young boy in a green shirt laying down on a white bed with the face on it."
+  },
+  {
+    "index": 919,
+    "pair_sha256": "a8299498608eaec6934c6bcab9bd4465a59e2833bf990b85cc972153afb31a6b",
+    "prediction": "an extreh bike rider is resting out with the sun covered in the background."
+  },
+  {
+    "index": 920,
+    "pair_sha256": "e6aef07a0efe1d4009948ca9fa2501fc939168cf895118865911357d1d93c029",
+    "prediction": "a woman in a warmly walking in a snowy area."
+  },
+  {
+    "index": 921,
+    "pair_sha256": "16aaf64030ad99198edf499f022026542cc318cb6d76a2934daa850419b9c08e",
+    "prediction": "four girls and a woman are studying to work."
+  },
+  {
+    "index": 922,
+    "pair_sha256": "b1eb2ecb65844c2d9b3e8dde1da11bebe16246d7e23d5402cee64d22956ff903",
+    "prediction": "a man in black and white striped clothing trying to be a horse."
+  },
+  {
+    "index": 923,
+    "pair_sha256": "3cf6286f2de9480de09d09e717ac3dd7d5dc5b4f0166cad190ec5c27c1c4d949",
+    "prediction": "this gentleman is taking the picture of the woman in the blue shirt."
+  },
+  {
+    "index": 924,
+    "pair_sha256": "febced19a938ffeb738074685e924c9d0fb0806b96a1633489e945c1f5055a21",
+    "prediction": "a woman with red-hair is standing up to his neck in linic blue water."
+  },
+  {
+    "index": 925,
+    "pair_sha256": "96811976d5a7699cd9c95c1384c58a7131a714e3b2ea5a32416fb7c0b7b1bc47",
+    "prediction": "two young boys posing with a puppy for a family picture."
+  },
+  {
+    "index": 926,
+    "pair_sha256": "f932ddb43c48479d79c2229693170c69c8542a15dd4f4bea88c270ac3fa0c34c",
+    "prediction": "four children are practicing karate while two adults watch."
+  },
+  {
+    "index": 927,
+    "pair_sha256": "a768197284a99595dfb3c939348da640da6354f6e98673a788b49df8de0c65b2",
+    "prediction": "a man is laying on a couch in a furniture."
+  },
+  {
+    "index": 928,
+    "pair_sha256": "fef6ea91b05cfdb46064aa086dc05a33c15f320a4112e01b0129fa1cab8fa608",
+    "prediction": "a group of people are talking to tables."
+  },
+  {
+    "index": 929,
+    "pair_sha256": "00d20d95ec83213bfac749d3d277c86c20412b0d324c1692d1aa6137f0dd235d",
+    "prediction": "two jockeys, one in red and blue plaid and one in orange and brown, and one in orange and brown, are running in front of a snow-covered-folored background."
+  },
+  {
+    "index": 930,
+    "pair_sha256": "18d808444ee9e59425e305c8061d6c710d5f23229d58ec1f1e6ae6a8a20b58ae",
+    "prediction": "the red car is driving down the two cars in the background."
+  },
+  {
+    "index": 931,
+    "pair_sha256": "b2775528f1352c81f697183d9ffdf4548aa5a6403cae55fae82927101697fdfb",
+    "prediction": "a large bull tries to take a man at a rodeo in a rodeo, race to help."
+  },
+  {
+    "index": 932,
+    "pair_sha256": "9b5f1f0e99ba5b091b1a64aed7dafb97ec7c394a3042eaaa156d72b0e45f9bb4",
+    "prediction": "a shirtless man is walking in a yellow kayak."
+  },
+  {
+    "index": 933,
+    "pair_sha256": "b9360226b93c8ebef474a9b2284d25536983e623a53ce5d58f5ea98a14fb9f56",
+    "prediction": "a young compor and is kicking on a shooting bite."
+  },
+  {
+    "index": 934,
+    "pair_sha256": "22c9895a03865b3bfacbf7f3c61c7885519d7cc8a96becf58d355b91ac44eb4d",
+    "prediction": "two young boys play football in the sand."
+  },
+  {
+    "index": 935,
+    "pair_sha256": "89b8f1be46296239d6c9af2a2610b3a429ee0d470400648e2d4b218766a6b339",
+    "prediction": "a child in blue and a child in white are standing on a low concrete wall next to a river."
+  },
+  {
+    "index": 936,
+    "pair_sha256": "07861160308ec1698edb84870f20f2988d7c7f29e1ab578530bc0e25ccf9db64",
+    "prediction": "a woman is painting a flower-up on a top of annen."
+  },
+  {
+    "index": 937,
+    "pair_sha256": "45fe504f8176bd3fa3f765369bd745385ca945b1a353f8d76e36670bdee371af",
+    "prediction": "people walking on a busy street in a foreign country."
+  },
+  {
+    "index": 938,
+    "pair_sha256": "3940ab05471c9e1be621bd532e2f7b07b3d5ec7e538dcad8e4e24035cadf3ac7",
+    "prediction": "a right-haired pitcher throws a ball."
+  },
+  {
+    "index": 939,
+    "pair_sha256": "1266a7bc802af8a4c81b721fecd58b12ab0d2612378588a569cb986407774fc4",
+    "prediction": "two men, one in black and white and one in red, are playing beach volleyball."
+  },
+  {
+    "index": 940,
+    "pair_sha256": "e9c64bba1c8eced08b382290c8f0aef02bdf525bd640c117d25e7a326545bf44",
+    "prediction": "a man is standing in a boat that is fixing it."
+  },
+  {
+    "index": 941,
+    "pair_sha256": "ce011a44d6f8dd70a4c3d02705cc3d2ab7681301e9b41e7d51bee883c9453d8c",
+    "prediction": "a surfer on the ocean, riding a wave in the ocean, with his board."
+  },
+  {
+    "index": 942,
+    "pair_sha256": "c1f506301d9ef0548674ab2534cd20b21fab8263b59d6b403b7f68165d7b5b09",
+    "prediction": "a technian is getting ready to take a turn."
+  },
+  {
+    "index": 943,
+    "pair_sha256": "1764861d8fb0bee0b2047c168e0fdc467c9f26a33e2b0277811ebf07dbdd0469",
+    "prediction": "soccer ball jump in the air to hit the ball."
+  },
+  {
+    "index": 944,
+    "pair_sha256": "3cafc48ff209b7234d8560226cd1a12872622246f7058e14119a8edd03455fb3",
+    "prediction": "two boys are playing soccer with each other."
+  },
+  {
+    "index": 945,
+    "pair_sha256": "b2741bf4c69c536c213fe2b52aefa0cb56593dc563508a8928fdd673809d68e5",
+    "prediction": "an elderly person is crossing the street with an umbrella in his hand."
+  },
+  {
+    "index": 946,
+    "pair_sha256": "29f249390e003cea585d661484bf54138c900d5fc33a408190e43e1de92540b9",
+    "prediction": "a group of people are walking towards two identical clouds."
+  },
+  {
+    "index": 947,
+    "pair_sha256": "637ce6f9c4df56d94c6d1691edd85863b46d64271aae8788bd6d830e56d1ac64",
+    "prediction": "a skateboarder is riding a cement wall and falling off his leg while a trick."
+  },
+  {
+    "index": 948,
+    "pair_sha256": "88d42d942b6e13ffc44c2f02ae19ccea5e6b0f72c1cf4176b8b8526dcfc6b61a",
+    "prediction": "people playing a game in the pool"
+  },
+  {
+    "index": 949,
+    "pair_sha256": "cc58c77611b316b4bd65877856d10868989d686d27b9766e2d43787db5a3cdc6",
+    "prediction": "one guy kissing another guy."
+  },
+  {
+    "index": 950,
+    "pair_sha256": "bd1172da762a8ffb55fa68ecf386c210443550b303c83688850dd7cdc72c2eaf",
+    "prediction": "a man is writing a car's book to a little boy."
+  },
+  {
+    "index": 951,
+    "pair_sha256": "39e2e669fb305dee9def885eac1d83ec9a0ddcc1cd4477facee41ce920f08cd0",
+    "prediction": "a young man in a blue shirt is driving a rail in an urban area."
+  },
+  {
+    "index": 952,
+    "pair_sha256": "00d9c5558f297b6f2b176e3e5a7e562300087c5cf20e53914d1caa746adedfe8",
+    "prediction": "an asian man is sitting on the street with boxes of dirt."
+  },
+  {
+    "index": 953,
+    "pair_sha256": "0d17f54eb6aff9fae7fa1fee73aa2cd34a40de183a2ad86bd819c716841b29fb",
+    "prediction": "a brital gentleman in full uniform waves with his hat as he sits on the edge of the canal looking at the edge of the canal."
+  },
+  {
+    "index": 954,
+    "pair_sha256": "e989b3f6cb0ba219197f1706efe39a01651f8576c80085d3e5a7baee967fa3f8",
+    "prediction": "two cars are riding on a racetrack."
+  },
+  {
+    "index": 955,
+    "pair_sha256": "21fbe6b9f09d103a49535ef73a69063a3e2006224b153d1e40d634d99aeda6e8",
+    "prediction": "a man in a black and white uniform is holding yellow ski sticks and prepares to start."
+  },
+  {
+    "index": 956,
+    "pair_sha256": "27ef7519384db9cd8cf2e25271d8e69a5acd310902e8ab5848ecae7eda380e94",
+    "prediction": "two people are laying on a lawn kissing."
+  },
+  {
+    "index": 957,
+    "pair_sha256": "616369b7432d4be06ac7065fe8485db2426a2cc0464c577f4e0487150baa2561",
+    "prediction": "a very young child wearing a denim hat eats a green apple."
+  },
+  {
+    "index": 958,
+    "pair_sha256": "675024b4c3d19d80b4a060f52e01c7ce565eec8f85a5ac14be2bc6d8eb2d9de6",
+    "prediction": "the football players are running to catch the ball."
+  },
+  {
+    "index": 959,
+    "pair_sha256": "137c917902506de2e900459ea73cef532c47502de21fc03f4aa268aaf2694860",
+    "prediction": "a man wearing a plaid hat and a black and black striped pants plays a electric guitar while a man in a black jacket and a short-aged guitar player in the background."
+  },
+  {
+    "index": 960,
+    "pair_sha256": "dd655c606924912d464fb83c9ded32abb194ff23257885e1b5cf44886c05a0ad",
+    "prediction": "a man jumping off a bull path by a bull."
+  },
+  {
+    "index": 961,
+    "pair_sha256": "b63c040d454c19ac13aa2529edfe8659df28467daebf7c6866a967f186bc3f59",
+    "prediction": "a woman in a blue shirt and white shorts is playing tennis."
+  },
+  {
+    "index": 962,
+    "pair_sha256": "5b11b676fe021de5667650ebf9f7936c0e05ec684013d27e2233bff1e7463fba",
+    "prediction": "a man is playing a intererux in a concert."
+  },
+  {
+    "index": 963,
+    "pair_sha256": "424b741df427176691088ccb5dcae829aebe8013a681191ca4e5062328337059",
+    "prediction": "a man carries a large lounged object on his shoulder through a wooden pick up."
+  },
+  {
+    "index": 964,
+    "pair_sha256": "fd4dadf637500e2b439a397b2111750c29f7cfef2979562d81c4a000a14f6e9f",
+    "prediction": "woman with camera throwing a frisbee to catch a frisbee."
+  },
+  {
+    "index": 965,
+    "pair_sha256": "15c56b2af6d9412a16e260c7822ebc011287c709cf10ce33daf0a82b3ca87a9c",
+    "prediction": "a silhouette of a man and woman who are conducting a large bonfire or a other large, burning wood."
+  },
+  {
+    "index": 966,
+    "pair_sha256": "03b1b645d7524911aef276751bd667c04586583d16cb85c433f7a4671bfe24ee",
+    "prediction": "two girls tug their hands into a fountain while people walk by."
+  },
+  {
+    "index": 967,
+    "pair_sha256": "eef36903d3a355691f4f47529efc26863e53c24ae38aa03f1796b83320e85e25",
+    "prediction": "a wet, smiling child with a shirt is posing with his arms in the air."
+  },
+  {
+    "index": 968,
+    "pair_sha256": "31b36950cb2b6c6361f796e19b159fc7944cb2b9ad661403d6b27d9aa4df5d2a",
+    "prediction": "two men, one in white and one in blue, wrestling."
+  },
+  {
+    "index": 969,
+    "pair_sha256": "20b1cc76f9df2018bbb9e62bc9618e0c6ca391476093298760a8122e997835fe",
+    "prediction": "a woman in a red bikini jumps up to hit a ball on the beach at the beach."
+  },
+  {
+    "index": 970,
+    "pair_sha256": "ed4c75084be6529f25170ffb04b60747ba09536a936daa25f69096fb13d76dda",
+    "prediction": "a female girl with orange stripes with blond girl in her nose."
+  },
+  {
+    "index": 971,
+    "pair_sha256": "72523751005f777f667034f74efcbdc8e346c6c21745c7818a5cef610d1bc746",
+    "prediction": "a woman in a yellow apron takes the deck of a large pot."
+  },
+  {
+    "index": 972,
+    "pair_sha256": "5c97a2c2451b9a77bc69e75ae3040788a5667857bfd132ff91423b6abb27c693",
+    "prediction": "two children crossing a small stream over a stone bridge."
+  },
+  {
+    "index": 973,
+    "pair_sha256": "413de4e849d406c6cd8c06ceddee518789977d92ec425f7a9749550690849518",
+    "prediction": "two african american women are riding a moped down a city street with their hands in a large town area."
+  },
+  {
+    "index": 974,
+    "pair_sha256": "90d6e243f892a5aac626836a93621d83d157e62e44b4b6eecbbb1a59021c6d7b",
+    "prediction": "two boys in front of a beverage machine."
+  },
+  {
+    "index": 975,
+    "pair_sha256": "13f1e4bf698fc3ef4eab5813f073e7b2ac273cd02df9478c9ea4275abf8dfe5c",
+    "prediction": "cyclists in black riding down a dirt path on a mountain bike."
+  },
+  {
+    "index": 976,
+    "pair_sha256": "e10174092e5c8a980a92b68ebe5233cec036230cc230603a4d7e0e1565d62d26",
+    "prediction": "a woman with tattoos is taking a picture of a painting of a painting."
+  },
+  {
+    "index": 977,
+    "pair_sha256": "6b7de010e2c816114e25fa3fd81a2d266733d809127e903906e82b3bd4e12316",
+    "prediction": "a woman dressed over her bright black wearing a white helmet is riding a bicycle in the background."
+  },
+  {
+    "index": 978,
+    "pair_sha256": "3a222c6878ea9c48788b4ff81ec7cd31b761c71e56d4b104361e2f9a4d7a7d7d",
+    "prediction": "a team of bicyclists races around the corner while cheering and take pictures."
+  },
+  {
+    "index": 979,
+    "pair_sha256": "58c0d36e04e3cada3f2b992cbc4cfb56bbc8116767bcb75d28d33789c992a8da",
+    "prediction": "four football players in black tackling a player of the opposite team in white."
+  },
+  {
+    "index": 980,
+    "pair_sha256": "0e6ccab14148872e5ee2833196bd9cf36d11b8456de92efd116fe41d0dfdba22",
+    "prediction": "a runner tries to take an extrarate move while being played by two wrestles."
+  },
+  {
+    "index": 981,
+    "pair_sha256": "34fd91ade75dfb483c636023e89fe0ab0b411d82c67d87f60dfddffbbf6b4555",
+    "prediction": "the basketball player in the white uniform is number 55's player in black jersey with the number 10."
+  },
+  {
+    "index": 982,
+    "pair_sha256": "86649769a20aba14362be9a35ba7b6c3d6e9678da38cd72baf225a0f3a9479a7",
+    "prediction": "a man is talking on a cellphone outside."
+  },
+  {
+    "index": 983,
+    "pair_sha256": "06bcacd88431dea40b6940d01ab2b8627e560441fc496df9dcebbf45a4c80137",
+    "prediction": "professional baseball player watching a opposing batter's game."
+  },
+  {
+    "index": 984,
+    "pair_sha256": "3e29cbfc7a0445cce04f12dda5d03798372a03f3fc7e0fcfadf94261be413841",
+    "prediction": "an official biker is riding a steep turn in the fall."
+  },
+  {
+    "index": 985,
+    "pair_sha256": "634f06373b27a22190dd9a879075c7adc0362b4d69ab6eecf2b766fa6d63fa61",
+    "prediction": "3 basketball players fighting over the ball, one in a red jersey is trying to take the ball in a white jersey."
+  },
+  {
+    "index": 986,
+    "pair_sha256": "824dde7fcf0305438008468a1ee722fe6d544533bb8ed3d55897145843008596",
+    "prediction": "a boy reaches into the air while jumping in the air."
+  },
+  {
+    "index": 987,
+    "pair_sha256": "0d00c40080b459c33075b4ee38db70f443974f8fca9456729e0673d7f922455b",
+    "prediction": "two children in striped sweaters and black pants are outside next to a playground playground."
+  },
+  {
+    "index": 988,
+    "pair_sha256": "f71047224ca48d64c6265e1b8acd9f6c747870d40e725c317e95965fa2703373",
+    "prediction": "a man wearing sunglasses is riding a scooter."
+  },
+  {
+    "index": 989,
+    "pair_sha256": "23313e5da59b480abef7f118cf6c760a61286d48aad87fe05941db8147e3058d",
+    "prediction": "a young boy in baseball gear prepares to his head behind his head in a front of the monurred baseball."
+  },
+  {
+    "index": 990,
+    "pair_sha256": "1a44ee544f0518bbcef13b9b1562c1288979e78d8409054e78876d4f0252c2ae",
+    "prediction": "six men sit on a stool with wooden cors."
+  },
+  {
+    "index": 991,
+    "pair_sha256": "0ddde9e2049f0dad294fa3a2f61fc38f033d57415f1332f97e9b8f93bfc512d7",
+    "prediction": "a brown dog is lifting a two branch of a stone surface."
+  },
+  {
+    "index": 992,
+    "pair_sha256": "40785ea1d7fd95f4d726738ee33602ed24cd1bc3f4df2a5444894dda15c613b6",
+    "prediction": "this is a man in yellow, holding a brown horse."
+  },
+  {
+    "index": 993,
+    "pair_sha256": "399c2d6d7ee869551c0026ff293e1d89847d627c73a29f0fdf0570fd019aae9d",
+    "prediction": "a man in a white shirt and apron is using a bird, who is tight."
+  },
+  {
+    "index": 994,
+    "pair_sha256": "5065d0749e717fd6c17c3c51a6e6c873ad10a8a6151e163dffa5882ff45939ce",
+    "prediction": "a hispanic woman is cooking in a wok outside."
+  },
+  {
+    "index": 995,
+    "pair_sha256": "93ad3a8152b926a8fbfe4d536408dc28a614c3d1b559318f75f9df732187df44",
+    "prediction": "marathon runners walking on a city street while other people stand around them."
+  },
+  {
+    "index": 996,
+    "pair_sha256": "7db5ca116c248f7a823bd6d4f8fdb534b88760e068595e0ac5eba4193dc77283",
+    "prediction": "asian woman wearing a sun hat is riding a bicycle."
+  },
+  {
+    "index": 997,
+    "pair_sha256": "38a9174b971a15c9ab0b38213ec1ce1e1e35853678657f051488b1849617057a",
+    "prediction": "a couple of children are outside playing on the floor near two trees."
+  },
+  {
+    "index": 998,
+    "pair_sha256": "7720651ecd5cacb5af68488db4debac5dbcf3b7e705da3b2b046578b4236a496",
+    "prediction": "an older man is playing a video game."
+  },
+  {
+    "index": 999,
+    "pair_sha256": "9de456874c8e961c72efc6c72665e7191eb32349604c8672e5a89ca630bf3768",
+    "prediction": "a girl on a shore with a mountain in the background."
+  }
+]

@@ -2,6 +2,7 @@
 import torch
 from fit import JointTransformer
 from feeding import FeedingGRU
+from factor_train import NoFeedback
 from search import Decoder
 from head_ablation import mask_head, modules
 
@@ -34,6 +35,28 @@ def test_feeding():
     assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in net.parameters())
 
 
+def test_feedback_control():
+    # The switch must cover teacher forcing and the one-token calls used at inference.
+    torch.manual_seed(42)
+    model = FeedingGRU().eval()
+    torch.manual_seed(42)
+    control = NoFeedback().eval()
+    src = torch.tensor([[2, 25, 26, 3, 0], [2, 114, 110, 114, 3]])
+    prefix = torch.tensor([[2, 455, 78, 12], [2, 75, 76, 7]])
+    for a, b in zip(model.parameters(), control.parameters(), strict=True):
+        torch.testing.assert_close(a, b, atol=0, rtol=0)
+    full = control(src, prefix)
+    torch.testing.assert_close(full, model(src, prefix, feed=False))
+    decoder = Decoder(control, src, 1)
+    for i in range(prefix.size(1)):
+        torch.testing.assert_close(full[:, i], decoder.advance(prefix[:, :i+1]))
+    for net, output in ((model, model(src, prefix)), (control, full)):
+        output.square().mean().backward()
+        feedback = net.cell.weight_ih.grad[:, net.embedding.embedding_dim:]
+        assert (feedback.count_nonzero() == 0).item() == (net is control)
+        assert net.key.weight.grad.count_nonzero() > 0
+
+
 @torch.inference_mode()
 def test_heads():
     torch.manual_seed(17)
@@ -57,5 +80,6 @@ def test_heads():
 if __name__=='__main__':
     torch.set_num_threads(2)
     test_feeding()
+    test_feedback_control()
     test_heads()
     print('OK: padding, feedback, beam reordering, gradients and 9 attention modules.')
