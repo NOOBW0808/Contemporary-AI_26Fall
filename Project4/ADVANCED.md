@@ -47,7 +47,7 @@ BiGRU 有 6,303,728 个参数，较联合 Transformer 少 11,792 个，差 0.19%
 
 ## 3. 哪些注意力头对译文影响较大？
 
-[代码](code/extension/head_ablation.py) · [108 次逐头结果](results/advanced/heads.csv) · [原始逐句译文](results/advanced/heads/)
+[独立重训与归档复核](README.md#单头消融复现) · [代码](code/extension/head_ablation.py) · [108 次逐头结果](results/advanced/heads.csv) · [原始逐句译文](results/advanced/heads/)
 
 每个种子用原联合 Transformer 验证 NLL 最优的五轮平均权重。在输出投影前将一个头的 64 维输出置零。每次只屏蔽一个头，完整前缀和增量解码使用同一干预。三种注意力各三层，每层四头。每次在完整验证集上重算真实前缀 NLL 和自由生成贪心 BLEU。三份基线为 42.5284、42.4407、42.4043，和原归档逐句相符。撤销屏蔽后，三份译文和 NLL 全部恢复。
 
@@ -87,12 +87,19 @@ BiGRU 有 6,303,728 个参数，较联合 Transformer 少 11,792 个，差 0.19%
 
 ## 核验与复现
 
-在含 main.py 的 code 目录运行。先用 `python main.py prepare` 准备数据。单头消融请直接使用 `python reproduce_heads.py` 独立重训，具体见[提交说明](../README.md)。下方 all 仅演示持有原检查点时的命令。训练以外的归档核验无需权重和 GPU。核验重算词面得分、固定模型配对区间、头消融 BLEU 和 Luong 逐句统计，检查云端结果文件哈希及已保存的逐句 BERTScore 均值。重新运行语义模型需要相应权重。日志中的训练统计、NLL 和梯度以实测记录为准。
+在 `Project4/` 下运行 `python main.py prepare` 准备数据，默认位于 `data/multi30k`。没有原始检查点时，运行 `python reproduce_heads.py` 即可独立重训并完成单头消融。复用自己训练的检查点、缩短试跑或单独核验归档的命令见[单头消融复现](README.md#单头消融复现)。
+
+第四批归档核验无需权重和 GPU。核验重算词面得分、固定模型配对区间、头消融 BLEU 和 Luong 逐句统计，检查云端结果文件哈希及已保存的逐句 BERTScore 均值。重新运行语义模型需要相应权重。日志中的训练统计、NLL 和梯度以实测记录为准。
 
 ```bash
 python advanced.py verify
 python advanced.py plot
-python advanced.py all --work work/repeat --joint work/unified/joint --dry-run
+```
+
+仅在持有与归档指纹一致的原始检查点时，才用以下命令预览第四批完整流程。将 `path/to/original_joint` 替换为原检查点目录：
+
+```bash
+python advanced.py all --work work/repeat --joint path/to/original_joint --dry-run
 ```
 
 去掉 dry-run 后会训练并评分。也可以单独运行 controls、feeding、heads、luong 四个阶段，使用同一个 --work，最后运行 export。补跑表复用前三批的固定归档。heads 要求 --joint 指向原联合 Transformer 的 15 份已核对检查点，或提前把 avg42、avg43、avg44 的 .pt 和 .json 存入工作目录的 staging 子目录。原检查点指纹不匹配时会拒绝冒充原模型。权重按作业包要求单独存放。读取新训练的 BiGRU 可执行以下命令。
