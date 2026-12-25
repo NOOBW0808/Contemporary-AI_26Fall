@@ -1,6 +1,6 @@
 # 追加实验运行说明
 
-所有命令在 Project4 根目录执行。建议使用 Python 3.11 以上，安装根目录 requirements.txt。正式训练使用 Python 3.14、PyTorch 2.11.0+cu128、SentencePiece 0.2.3、SacreBLEU 2.5.1。原先 16 次运行对应 code 顶层四份源码。追加实验独立放在 code/extension，沿用原有手写编码器与解码器模块。
+所有命令在 Project4 根目录执行。建议使用 Python 3.11 以上，安装提交包中的 ../requirements.txt。正式训练使用 Python 3.14、PyTorch 2.11.0+cu128、SentencePiece 0.2.3、SacreBLEU 2.5.1。原先 16 次运行对应 code 顶层四份源码。追加实验独立放在 code/extension，沿用原有手写编码器与解码器模块。
 
 ## 复核已归档结果
 
